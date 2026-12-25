@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><title>Ashby style</title><h1>Designer</h1><form onsubmit="event.preventDefault();err.hidden=false">
+<div class=_fieldEntry_1><label class="_label _required_1" for=_systemfield_name>Legal Name</label><input id=_systemfield_name required></div>
+<div class=_fieldEntry_1><label class="_label _required_1" for=_systemfield_email>Email</label><input id=_systemfield_email required></div>
+<div class=_fieldEntry_1><label class="_label _required_1">Are you able to work from our office three days a week?</label><div role=group class=_yesno_1><button type=button>Yes</button><button type=button>No</button><input type=checkbox name=office tabindex=-1 style="display:none"></div></div>
+<p role=alert id=err hidden>Please verify your email address</p><button type=submit>Submit Application</button></form>
+<script>document.querySelectorAll('._yesno_1 button').forEach(b=>b.onclick=()=>{b.parentElement.querySelectorAll('button').forEach(x=>x.className='');b.className='_active_1'})</script>

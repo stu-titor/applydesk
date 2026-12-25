@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Applydesk</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><strong>Applydesk</strong>
+<nav aria-label="Sections"><button data-tab="apps" aria-current="page">Applications</button><button data-tab="profile">Profile</button><button data-tab="memory">Saved answers</button></nav></header>
+<main>
+<section id="apps">
+  <aside>
+    <form id="add"><label for="urls">Add job links</label>
+      <textarea id="urls" rows="3" placeholder="One application link per line"></textarea>
+      <button class="primary">Fill applications</button><div id="add-msg" role="status"></div></form>
+    <ul id="list"></ul><p id="stats"></p>
+  </aside>
+  <article id="detail"></article>
+</section>
+<section id="profile" hidden></section>
+<section id="memory" hidden></section>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+</body></html>

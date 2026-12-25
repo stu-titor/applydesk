@@ -1,0 +1,8321 @@
+[
+{
+"q": "First Name",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Last Name",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "Email",
+"o": [],
+"i": "email"
+},
+{
+"q": "Phone",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Resume/CV",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Cover Letter",
+"o": [],
+"i": "cover_letter"
+},
+{
+"q": "Please select the country where you currently reside.",
+"o": [
+"Australia",
+"Belgium",
+"Brazil",
+"Canada"
+],
+"i": "country"
+},
+{
+"q": "Please select the country or countries you anticipate working in for the role in which you are applying.",
+"o": [
+"Australia",
+"Belgium",
+"Brazil",
+"Canada"
+],
+"i": "other"
+},
+{
+"q": "Are you authorized to work in the location(s) you selected in your previous response?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you require Stripe to sponsor you for a work permit now or in the future for the location(s) you selected in in your previous response?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "If this role offers the option to work from a remote location, do you plan to work remotely?",
+"o": [
+"Yes, I intend to work remotely.",
+"No, I intend to work from an office location."
+],
+"i": "other"
+},
+{
+"q": "Have you ever been employed by Stripe or a Stripe affiliate?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Who is your current or previous employer?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "What is your current or previous job title?",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Do you opt-in to receive WhatsApp messages from Stripe Recruiting?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "If located in the US, in what city and state do you reside?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Location",
+"o": [],
+"i": "location"
+},
+{
+"q": "VeteranStatus",
+"o": [
+"I don't wish to answer",
+"I identify as one or more of the classifications of a protected veteran",
+"I am not a protected veteran"
+],
+"i": "veteran"
+},
+{
+"q": "Race",
+"o": [
+"Decline To Self Identify",
+"Two or More Races",
+"Native Hawaiian or Other Pacific Islander",
+"White"
+],
+"i": "race"
+},
+{
+"q": "Gender",
+"o": [
+"Decline To Self Identify",
+"Female",
+"Male"
+],
+"i": "gender"
+},
+{
+"q": "LinkedIn Profile, Github, or Personal Website",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Please include a link to your portfolio and any passwords.",
+"o": [],
+"i": "website"
+},
+{
+"q": "Please select the country you are currently located in.",
+"o": [
+"Australia",
+"Belgium",
+"Brazil",
+"Canada"
+],
+"i": "country"
+},
+{
+"q": "Are you located in New York City or the San Francisco Bay Area, or have a willingness to relocate to these locations?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Preferred First Name",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "To ensure we can focus fully on our conversation, we use BrightHire to record and transcribe interviews. This helps us get to know you better without the distraction of note-taking. We also use BrightHire to help us analyze interview notes and for internal Stripe interview quality training and assurance purposes. After the recruitment process ends, recordings may be shared internally for recruiter and interviewer training to help us improve our interview processes. Please confirm if you consent to BrightHire being enabled for this interview and for your personal data to be collected and processed for the purposes mentioned above, by responding below",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "(Optional) Personal Preferences",
+"o": [],
+"i": "other"
+},
+{
+"q": "Website",
+"o": [],
+"i": "website"
+},
+{
+"q": "Are you open to working in-person in one of our offices 25% of the time?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "When is the earliest you would want to start working with us?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Do you have any deadlines or timeline considerations we should be aware of?",
+"o": [],
+"i": "other"
+},
+{
+"q": "AI Policy for Application",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Why Anthropic?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you require visa sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Will you now or will you in the future require employment visa sponsorship to work in the country in which the job you're applying for is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Additional Information",
+"o": [],
+"i": "other"
+},
+{
+"q": "LinkedIn Profile",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Are you open to relocation for this role?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "What is the address from which you plan on working? If you would need to relocate, please type \"relocating\".",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Have you ever interviewed at Anthropic before?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_applied"
+},
+{
+"q": "Please read the arbitration agreement below",
+"o": [
+"I will read the arbitration agreement below."
+],
+"i": "consent"
+},
+{
+"q": "Agreement to Arbitrate",
+"o": [
+"I understand and agree to the terms of the Agreement to Arbitrate set forth above."
+],
+"i": "consent"
+},
+{
+"q": "Publications (e.g. Google Scholar) URL",
+"o": [],
+"i": "other"
+},
+{
+"q": "GitHub URL",
+"o": [],
+"i": "github"
+},
+{
+"q": "In a paragraph or two, why do you want to work on AI safety at Anthropic?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Given your understanding of our team’s priorities, what are three projects you’d be excited about working on at Anthropic that are aligned with those priorities? (1-2 sentences each)",
+"o": [],
+"i": "other"
+},
+{
+"q": "Share a link to the piece of work you've done that is most relevant to the Alignment Science team, along with a brief description of the work and its relevance.",
+"o": [],
+"i": "other"
+},
+{
+"q": "What’s your ideal breakdown of your time in a working week, in terms of hours or % per week spent on meetings, coding, reading papers, etc.?",
+"o": [],
+"i": "other"
+},
+{
+"q": "In one paragraph, provide an example of something meaningful that you have done in line with your values. Examples could include past work, volunteering, civic engagement, community organizing, donations, family support, etc.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Team Matching",
+"o": [
+"Pre-training — The Pre-training team trains large language models that are used by our product, alignment, and interpretability teams. Some projects include figuring out the optimal dataset, architecture, hyper-parameters, and scaling and managing large training runs on our cluster.",
+"AI Alignment Research — the Alignment team works to train more aligned (helpful, honest, and harmless) models and does “alignment science” to understand how alignment techniques work and try to extrapolate to uncover and address new failure modes.",
+"Reinforcement Learning – Reinforcement Learning is used by a variety of different teams, both for alignment and to teach models to be more capable at specific tasks.",
+"Platform – The Platform team builds shared infrastructure used by Anthropic's research and product teams. Areas of ownership include: the inference service that generates predictions from language models; extensive continuous integration and testing infrastructure; several very large supercomputing clusters and the associated tooling."
+],
+"i": "other"
+},
+{
+"q": "How did you hear about this job?",
+"o": [],
+"i": "hear_about"
+},
+{
+"q": "Are you legally authorized to work in the country in which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now or will you in the future need sponsorship for employment visa status in the country in which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you currently or have you previously worked for Databricks in the past?",
+"o": [
+"No",
+"Yes - I currently work at Databricks",
+"Yes - Previous Full-Time Employee",
+"Yes - Previous Contractor"
+],
+"i": "prev_employed"
+},
+{
+"q": "Please confirm whether any of the below applies to you. Select all that apply. Note: This information will only be used to ensure compliance with U.S. sanctions and export controls.",
+"o": [
+"Citizen or permanent resident of Cuba, Iran, North Korea, or Syria",
+"Ordinarily a resident of Cuba, Iran, North Korea, Syria or the Crimea, Donetsk, Luhansk, Zaporizhzhia, or Kherson regions of Ukraine",
+"Ordinarily a resident of Russia or Belarus and not willing to relocate for a Databricks role",
+"None of the above"
+],
+"i": "citizenship"
+},
+{
+"q": "If you selected a response to the prior question other than “none of the above,” please confirm whether any of the following also applies to you. Select all that apply.",
+"o": [
+"U.S. citizen",
+"U.S. non-citizen national",
+"U.S. permanent resident (Green Card holder)",
+"Individual granted asylum in the U.S."
+],
+"i": "other"
+},
+{
+"q": "Tell us about an AI project you’re proud of.",
+"o": [],
+"i": "other"
+},
+{
+"q": "What was one failure you encountered when deploying an LLM application, and how did you diagnose and resolve it?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you willing and able to travel to customer sites approximately once every 4–8 weeks, as business needs require?",
+"o": [
+"Yes",
+"No"
+],
+"i": "travel"
+},
+{
+"q": "Have you personally deployed and supported an AI/ML or GenAI system in a live production environment?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "LinkedIn Profile URL",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "GitHub Profile URL",
+"o": [],
+"i": "github"
+},
+{
+"q": "Pronouns",
+"o": [
+"she/her/hers",
+"he/him/his",
+"they/them/theirs",
+"self-describe"
+],
+"i": "pronouns"
+},
+{
+"q": "Other Website",
+"o": [],
+"i": "website"
+},
+{
+"q": "Why do you want to join Figma?",
+"o": [],
+"i": "other"
+},
+{
+"q": "From where do you intend to work?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you authorized to work in the country for which you applied?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Have you ever worked for Figma before, as an employee or a contractor/consultant?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Tell us about a time you used an AI tool (for example, a vibe coding tool or an AI design feature) in your design or build workflow. What worked, and what didn't?",
+"o": [],
+"i": "other"
+},
+{
+"q": "This role requires you to work from 9:00 a.m. to 5:00 p.m. U.S. Pacific Time on your scheduled workdays. Are you able to consistently work this schedule?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you fluent in German?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "Why do you want to work at Discord?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the United States for our Company?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Are you currently located in the US?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you currently based in or willing to relocate to the Bay Area or NY for this position?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Race and Ethnicity",
+"o": [
+"American Indian or Alaska Native",
+"I don't wish to answer",
+"Asian",
+"Black or African American"
+],
+"i": "race"
+},
+{
+"q": "Veteran Status",
+"o": [
+"I am not a protected veteran",
+"I identify as one or more of the classifications of a protected veteran",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Disability Status",
+"o": [
+"Yes, I have a disability, or have had one in the past",
+"No, I do not have a disability and have not had one in the past",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Gender Identity (optional)",
+"o": [
+"Man",
+"Woman",
+"Non-binary or third gender",
+"Genderqueer"
+],
+"i": "gender"
+},
+{
+"q": "Race or Ethnicity (optional)",
+"o": [
+"Black or of African descent",
+"East Asian",
+"Hispanic, Latine or of Spanish Origin",
+"Indigenous, American Indian or Alaska Native"
+],
+"i": "race"
+},
+{
+"q": "I consider myself a member of the LGBTQ+ community. (optional)",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "Are you currently based in or willing to relocate to the Bay Area for this position?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Why have you chosen to apply to Airbnb?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you based in Tokyo, Japan",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "What is your level of Japanese proficiency?",
+"o": [
+"No proficiency",
+"Conversational",
+"Fluent — able to interview in Japanese",
+"Native or bilingual — able to interview in Japanese"
+],
+"i": "language"
+},
+{
+"q": "What is your level of English proficiency?",
+"o": [
+"No proficiency",
+"Conversational",
+"Fluent — able to interview in English",
+"Native or bilingual — able to interview in English"
+],
+"i": "language"
+},
+{
+"q": "Consent to Privacy Notice (Japan)",
+"o": [
+"I have read and consent to the Privacy Notice."
+],
+"i": "consent"
+},
+{
+"q": "Are you legally authorized to work in the country where the job is located?",
+"o": [
+"Yes, I am currently legally authorized to work in the country where the job is located.",
+"No, I am not currently legally authorized to work in the country where the job is located."
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require company sponsorship to retain or extend your work authorization in the country where the job is located?",
+"o": [
+"Yes, I will require immigration sponsorship now to legally work in the country where the job is located.",
+"Yes, I will require immigration sponsorship in the future to legally work in the country where the job is located.",
+"No, I do not and will not require immigration sponsorship to legally work in the country where the job is located."
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you currently subject to any non-compete or non-solicitation agreement that would impact your ability to work at Airbnb or prevent you from accepting a job offer from Airbnb?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "Are you currently or have you ever worked for Airbnb in any capacity? This could include, but is not limited to, a full-time employee, intern, apprentice, or contingent worker.",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Candidate AI Usage Attestation:",
+"o": [
+"I agree"
+],
+"i": "consent"
+},
+{
+"q": "What city are you based? Are you willing to come to the office 2 x a week in Barcelona/Madrid at your own cost?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "Are you fluent in both Spanish & English (oral and written)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "How many years of post-graduate work experience do you have?",
+"o": [
+"5 years or more",
+"Less than 5 years"
+],
+"i": "years_experience"
+},
+{
+"q": "Before submitting your application please review the points below:",
+"o": [
+"I acknowledge receipt of the Airbnb Candidate Data Privacy Notice"
+],
+"i": "consent"
+},
+{
+"q": "Are you based in Sydney, Australia?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Consent to Privacy Notice (Australia)",
+"o": [
+"I have read and consent to the Privacy Notice."
+],
+"i": "consent"
+},
+{
+"q": "Gender (Australia)",
+"o": [
+"Male",
+"Female",
+"Other",
+"Decline to Self Identify"
+],
+"i": "gender"
+},
+{
+"q": "Most recent employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Are you currently based in Paris, or within commuting distance?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you fluent in both French and English? (Written and oral)",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "What city are you based? Are you willing to come to the office 2 x a week in Barcelona at your own cost?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "What is your legal first name?",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "What are your personal pronouns?",
+"o": [
+"She / Her / Hers",
+"He / Him / His",
+"They / Them / Their",
+"Zie / Ze / Zir / Hir / Zir"
+],
+"i": "pronouns"
+},
+{
+"q": "Current Location",
+"o": [
+"Australia",
+"Canada - Alberta",
+"Canada - British Columbia",
+"Canada - Ontario"
+],
+"i": "location"
+},
+{
+"q": "Please provide the zip code of your primary residence.",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Will you now or in the future require sponsorship or a visa transfer for employment visa status (ie: H-1B visa)?",
+"o": [
+"No, I can work for any US employer without sponsorship (eg: US citizen, permanent resident, EAD, etc.)",
+"Yes, I require sponsorship or a visa transfer (eg: J-1, F-1 CPT/OPT, H-1B, TN, etc.)"
+],
+"i": "sponsorship"
+},
+{
+"q": "How did you hear about this role? (Please select all that apply)",
+"o": [
+"BuiltIn",
+"Contacted by Recruiter",
+"Dropbox Career Site",
+"Dropbox Talent Community"
+],
+"i": "hear_about"
+},
+{
+"q": "Have you previously worked for Dropbox?",
+"o": [
+"Yes, former employee",
+"Yes, former contingent worker or vendor",
+"No, I have not previously worked for Dropbox"
+],
+"i": "prev_employed"
+},
+{
+"q": "Please email me about future job openings",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Do you have at least 5 years of experience owning a project or workstream that improved Order to Cash, Tax, or another Finance process, where you tracked milestones and dependencies through delivery?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Location Cost Tier",
+"o": [
+"High Cost",
+"Mid Cost",
+"Low Cost",
+"Unknown"
+],
+"i": "other"
+},
+{
+"q": "Fingerprint",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you worked with Finance and partners outside Finance to map a process, document what needed to change, and agree on how to tell whether the solution met their needs?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you personally built or configured a workflow, automation, or self service solution in a business tool to solve a specific business problem?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you reconciled data, designed checks to verify accuracy, and documented the results so business partners could assess whether the output was reliable?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you used an AI tool for a business task and checked its output against source data or business rules to decide whether it was reliable or needed technical review?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you now or in the future require sponsorship for work authorization?",
+"o": [
+"No, I can work for any employer in the offer location without sponsorship",
+"Yes, I require sponsorship for work authorization in the offer location"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you have at least 2 years of full time relevant working experience?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have at least 10 years of experience in talent acquisition, recruiting strategy & operations, talent programs, program management, or a related field, with demonstrated ownership of complex, cross-functional initiatives?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have expertise in structured interviewing, hiring-manager partnerships, interviewer effectiveness, and hiring decision-making, with experience designing and improving programs that strengthen hiring quality?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you live in Mexico?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you have at least 4 years of full time relevant working experience?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have 8+ years of experience in business development, strategic partnerships, cloud infrastructure, developer platforms, enterprise software or a related commercial role.?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you based in the San Francisco Bay Area or are able to travel to SF for partner and company engagements?",
+"o": [
+"Yes",
+"No"
+],
+"i": "travel"
+},
+{
+"q": "Are you at least 18 years of age?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "Have you previously been employed by Coinbase in any capacity?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Please confirm receipt of the above linked Global Data Privacy Notice and US Arbitration Agreement.",
+"o": [
+"Confirmed"
+],
+"i": "consent"
+},
+{
+"q": "I understand that Coinbase may use AI tools to assist in the application and interview process.",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "Which of the following best describes how you use AI tools today?",
+"o": [
+"I am opposed to using AI tools in my workflow and prefer traditional/manual workflows.",
+"I do not use AI tools for my work but I am not against it.",
+"I have experimented with AI tools (professionally and/or personally).",
+"I regularly use AI tools to speed up existing tasks (e.g., drafting, summarizing, debugging, basic analysis)."
+],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the country where this position is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you require sponsorship for employment visa status now or in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you a current government official or were you a government official in the last five years (e.g., employee of a government agency or a government owned/controlled company, holder of public office or a civil service position)?",
+"o": [
+"No, I am not a current or former Government Official",
+"Yes, I am a current Government Official",
+"Yes, I am a former Government Official"
+],
+"i": "other"
+},
+{
+"q": "Are you a close relative of a government official (i.e., child/step-child, spouse/partner, parent/guardian, aunt/uncle, first cousin, in-law)?",
+"o": [
+"Yes, I am a relative of a government official.",
+"No, I am not a relative of a government official."
+],
+"i": "other"
+},
+{
+"q": "To your knowledge, do you or a close relative currently hold a role, have a significant financial interest in, or maintain a close personal relationship with a senior leader at a company connected to Coinbase that could create an actual or perceived conflict of interest?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "To your knowledge, were you referred to this position by a senior leader or decision‑maker at a current or prospective institutional client, business partner, or vendor of Coinbase?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "What Mobile Application are you most proud of building and why?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have 7 or more years of experience in program management, customer experience, or product operations?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have 5 or more years of experience in a trading or brokerage environment?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "I am available to begin a potential full-time role before September 2028",
+"o": [
+"Yes",
+"No"
+],
+"i": "start_date"
+},
+{
+"q": "Have you used Robinhood?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you ever worked for Robinhood as an employee, intern or contractor? Note that providing false or misleading information may result in disqualification from the hiring process.",
+"o": [
+"I currently work at Robinhood as a full-time employee or intern",
+"I have previously worked at Robinhood as a full-time employee or intern (Hoodie Alumni)",
+"I currently work at Robinhood in a contractor role",
+"I have previously worked at Robinhood in a contractor role"
+],
+"i": "prev_employed"
+},
+{
+"q": "Are you legally work authorized to work in the US?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now (or in the future) require visa sponsorship in order to work in the US?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you willing to work from the office(s) listed on the job description?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Do you have: a) any Personal/Familial Relationships (current Robinhood employees or employees of Robinhood’s vendors); b) any Outside Business Activities that you wish to continue; c) any investment that is greater than 5% of the outstanding shares of a publicly-traded company; d) any investment in a private company that has a business relationship or that is a current competitor of Robinhood; or e) any Intellectual Property Ownership (patents, trademarks, copyrights) that you wish to retain and/or create/develop while at Robinhood?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "If you answered \"Yes\" to the above question, please provide additional information here:",
+"o": [],
+"i": "other"
+},
+{
+"q": "Robinhood adheres to applicable laws and regulations in relation to government officials given inherent bribery and/or corruption risk. A government official is any person that performs a public function on any level or acts in any official capacity on behalf of a government or government owned entity. a) Do you currently hold or have you held, within the last 5 years, a position as a government official? b) Have you been referred or recommended for this position by a government official? c) Are you related to or have a close personal relationship with a government official?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Please indicate the job code number in the job posting here.",
+"o": [],
+"i": "other"
+},
+{
+"q": "What is your race or ethnicity?",
+"o": [
+"American Indian or Alaskan Native",
+"Black or African American",
+"East Asian",
+"Hispanic or Latino"
+],
+"i": "race"
+},
+{
+"q": "What is your military status?",
+"o": [
+"I am on active duty",
+"I am part of the national guard or on reserve",
+"I have never served in the military",
+"I identify as a protected veteran"
+],
+"i": "veteran"
+},
+{
+"q": "What is your disability status?",
+"o": [
+"Yes, I have a disability",
+"No, I don't have a disability",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Do you identify as part of the LGBTQ+ community?",
+"o": [
+"Yes",
+"No",
+"Questioning",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "In your most recent role, what was the total annual spend you personally sourced and negotiated (not your team's total)? What categories did you own?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Describe the largest deal you led end to end.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have past internship or project experience with iOS/Swift development listed on your resume? This can include past app launches, iOS internships, or iOS-specific projects.",
+"o": [
+"Yes",
+"No"
+],
+"i": "resume"
+},
+{
+"q": "Are you legally entitled to work in Canada?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Which state or province do you currently live in?",
+"o": [
+"(US) Alabama",
+"(US) Alaska",
+"(US) Arizona",
+"(US) Arkansas"
+],
+"i": "state"
+},
+{
+"q": "Are you currently, or have you previously, worked at Instacart?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "What is your gender or gender identity?",
+"o": [
+"Woman",
+"Man",
+"Non-Conforming/Non-Binary/Third Gender",
+"Not Listed"
+],
+"i": "gender"
+},
+{
+"q": "Do you identify as a member of the 2SLGBTQIA+ community?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "Please indicate which best describes your race/ethnicity/national heritage and/or cultural background. Check all that apply.",
+"o": [
+"White / Caucasian (A person having origins in any of the original peoples of Europe, the Middle East, or North Africa)",
+"Hispanic or Latinx (A person of Cuban, Mexican, Puerto Rican, South or Central American or other Spanish culture or origin regardless of race)",
+"Black or African Heritage (A person of African, Caribbean, West Indian descent)",
+"Asian or Asian-American (A person having origins in any of the original peoples of Asia and the Indian subcontinent including all 48 Asian countries - ie. Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, Vietnam)"
+],
+"i": "race"
+},
+{
+"q": "Do you identify as a Person of Colour?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "race"
+},
+{
+"q": "Are you a Canadian Armed Forces Veteran/Reservist or the spouse of a Canadian Armed Forces Veteran/Reservist?",
+"o": [
+"Yes - I am a Canadian Armed Forces Veteran/Reservist",
+"Yes - I am the spouse of a Canadian Armed Forces Veteran/Reservist",
+"Yes - I am both the spouse and a Canada Armed Forces Veteran/Reservist",
+"Yes - I am veteran or spouse of a veteran (non-Canadian Armed Services)"
+],
+"i": "veteran"
+},
+{
+"q": "Are you currently, or have you previously, worked for Instacart?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Are you authorized to work in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require immigration sponsorship to work for Instacart?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you identify as a member of the LGBT2QIA+ community?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "What is your race and/or ethnicity? Please check all that apply.",
+"o": [
+"White / Caucasian (A person having origins in any of the original peoples of Europe, the Middle East, or North Africa)",
+"Hispanic or Latinx (A person of Cuban, Mexican, Puerto Rican, South or Central American or other Spanish culture or origin regardless of race)",
+"Black or African-American (A person of African, Caribbean, West Indian descent)",
+"Asian or Asian-American (A person having origins in any of the original peoples of Asia and the Indian subcontinent including all 48 Asian countries - ie. Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, Vietnam)"
+],
+"i": "race"
+},
+{
+"q": "Military Veteran Status",
+"o": [
+"I am not a Protected Veteran",
+"I am a Protected Veteran",
+"I am an Active Military Person",
+"I identify as One or More of the Classifications of a Protected Veteran"
+],
+"i": "veteran"
+},
+{
+"q": "Do you have at least 2 years of experience shipping LLM or agent applications to production, not only prototypes?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have experience shipping real AI use cases for Finance or Accounting initiatives?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have at least 6 years of product management experience building consumer-facing products?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Website(s)",
+"o": [],
+"i": "website"
+},
+{
+"q": "Do you have at least 2 years of experience in a Security Incident Management engineering, incident response, or security TPM role?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Work Authorization",
+"o": [
+"I am authorized to work for any employer in the country in which this position is based.",
+"I require/will require Lyft's sponsorship to obtain work authorization in the country in which this position is based (e.g. H-1B, TN, etc.)",
+"My status to work in the country in which this position is based is unknown."
+],
+"i": "work_auth"
+},
+{
+"q": "Work Experience: Current/Previous Employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "How did you first hear about this opportunity?",
+"o": [
+"LinkedIn",
+"Glassdoor",
+"Twitter",
+"Instagram"
+],
+"i": "hear_about"
+},
+{
+"q": "What U.S State do you currently reside in?",
+"o": [
+"Alaska",
+"Arizona",
+"Arkansas",
+"California"
+],
+"i": "state"
+},
+{
+"q": "Are you legally authorized to work in the country in which you are applying for a position?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require employer sponsorship or other employer assistance to obtain, extend, or maintain authorization to work in the country in which you are applying for a position?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "If you do require employee sponsorship or assistance for work authorization, please list the type of support you may require.",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Race/Ethnicity",
+"o": [
+"American Indian or Alaskan Native",
+"Asian",
+"Black or African American",
+"Hispanic or Latino"
+],
+"i": "race"
+},
+{
+"q": "Please select your country of residence from the list below. Pinterest typically requires employees to work and reside in the country of their employment. Certain geographies may also have provincial requirements.",
+"o": [
+"Australia",
+"Brazil",
+"Canada",
+"France"
+],
+"i": "country"
+},
+{
+"q": "Education: Last University Attended",
+"o": [],
+"i": "school"
+},
+{
+"q": "Please provide the name of your current (or most recent) company",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "The person in this role is required to live within 50 miles (80 km) commuting distance of the office where the role is listed. Are you currently based within 50 miles of the job location, or able to relocate there before your start date?",
+"o": [
+"Yes",
+"No"
+],
+"i": "start_date"
+},
+{
+"q": "If not, tell us a bit more about your location or relocation plans",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Are you currently authorized to work in this country?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now, or will you in the future, require immigration sponsorship to work at Reddit?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "By selecting \"I agree,\" I understand that the information I have provided as part of this job application will be processed in accordance with Reddit's Candidate Privacy Policy.",
+"o": [
+"I agree"
+],
+"i": "consent"
+},
+{
+"q": "Are you currently authorized to work in the U.S.?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "What gender identity do you most closely identify with?",
+"o": [
+"Agender",
+"Genderfluid",
+"Gender non-conforming",
+"Genderqueer"
+],
+"i": "gender"
+},
+{
+"q": "Are you a person of transgender experience?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "transgender"
+},
+{
+"q": "What sexual orientation do you most closely identify with?",
+"o": [
+"Asexual",
+"Bisexual",
+"Gay",
+"Heterosexual"
+],
+"i": "orientation"
+},
+{
+"q": "Do you live with a disability (as outlined by the ADA)?",
+"o": [
+"Yes, I have a disability, or have a history/record of having a disability",
+"No, I do not have a disability, or have a history/record of having a disability",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Are you a veteran/have you served in the military?",
+"o": [
+"Active Reserve",
+"Inactive Reserve",
+"Other Protected Veteran",
+"Retired"
+],
+"i": "veteran"
+},
+{
+"q": "Please select up to 2 ethnicities that you most closely identify with.",
+"o": [
+"American Indian or Alaska Native",
+"Black or African American",
+"East Asian",
+"South Asian"
+],
+"i": "race"
+},
+{
+"q": "[Optional] Preferred Full Name (The name that you would like to be referred to as. Please input your legal name in the first and last name fields above.)",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Current Company",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Current Title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Personal Website",
+"o": [],
+"i": "website"
+},
+{
+"q": "[Optional] Pronouns - how should we refer to you in the third person?",
+"o": [
+"she/her/hers",
+"he/him/his",
+"they/them/theirs",
+"other (my preference is not reflected by the options above)"
+],
+"i": "pronouns"
+},
+{
+"q": "[Optional, if \"other\" is selected above] My pronouns are",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Do you now, or will you in the future, require immigration sponsorship for work authorization to work in this location?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you been employed, or otherwise engaged, by an Asana entity in the past? (Previous independent contractors, select \"Yes.\")",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Asana is seeking the below information for the exclusive and limited purpose of complying with U.S. export control laws given that the position for which you are applying may require access to technology subject to those laws. We will not use the information that you provide for any other purpose. Are you a citizen or legal permanent resident of Cuba, Iran, North Korea, Syria or Ukraine (Crimea region)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "Do you currently work for or have you ever worked for a U.S. government entity, either as a contractor or employee?",
+"o": [
+"Yes, I do work/have worked for a U.S. government entity.",
+"No, I have never."
+],
+"i": "other"
+},
+{
+"q": "If you answered “Yes,” please list the U.S. government entity you worked for. If not applicable, type 'N/A.'",
+"o": [],
+"i": "other"
+},
+{
+"q": "By agreeing here: (1) I certify that the information I provided to Asana in connection with my application for employment is accurate and truthful; and (2) I acknowledge and agree that I have carefully read the mutual Applicant Arbitration Agreement set out below and agree to be bound by it",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Please identify your sex.",
+"o": [
+"Female",
+"Male",
+"Other",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "Please identify your race.",
+"o": [
+"Native American or Alaska Native",
+"Asian",
+"Black or African American",
+"Native Hawaiian or Other Pacific Islander"
+],
+"i": "race"
+},
+{
+"q": "Please identify your ethnicity.",
+"o": [
+"Hispanic or Latino",
+"Not Hispanic or Latino",
+"I don't wish to answer"
+],
+"i": "race"
+},
+{
+"q": "Please identify your veteran status.",
+"o": [
+"I am not a veteran (I did not serve in the military)",
+"I am a veteran and I belong to a classification of protected veterans",
+"I am a veteran and I do NOT belong to a classification of protected veterans",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Website Password",
+"o": [],
+"i": "website"
+},
+{
+"q": "I acknowledge this role follows an office-centric hybrid schedule that requires in-office work on Monday, Tuesday, and Thursday in Warsaw.",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Gender Identity Options",
+"o": [
+"Female",
+"Male",
+"Other",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "Github Profile",
+"o": [],
+"i": "github"
+},
+{
+"q": "Website or GitHub",
+"o": [],
+"i": "github"
+},
+{
+"q": "What are your preferred gender pronouns? (She/Her/Hers; He/Him/His; They/Them/Theirs, etc.)",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "How did you hear about us?",
+"o": [
+"Career Page",
+"Referral",
+"LinkedIn",
+"Social Media (Instagram, X)"
+],
+"i": "hear_about"
+},
+{
+"q": "If you heard about us through a referral, please state the Brex employee's name.",
+"o": [],
+"i": "referral"
+},
+{
+"q": "What country are you based in?",
+"o": [
+"Brazil",
+"Canada",
+"USA",
+"Netherlands"
+],
+"i": "country"
+},
+{
+"q": "Are you authorized to work in the stated location of this role?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "If you're not authorized to work at the stated location, what sponsorship would you require for the role?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Do you currently live in, or plan to relocate to, the specified location to meet this in-office requirement?",
+"o": [
+"Yes, I live here",
+"Yes, I plan to relocate",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Do you consent to Brex processing your personal information for the purpose of assessing your candidacy for this position in accordance with Brex’s Applicant Privacy Policy?",
+"o": [
+"Consent"
+],
+"i": "consent"
+},
+{
+"q": "This role requires in-office work three days per week (Mon, Wed, Thurs). Do you acknowledge and agree to this requirement?",
+"o": [
+"Yes, I’m currently located here",
+"Yes, I’d relocate prior to the start of the role",
+"No, I’m not located nearby"
+],
+"i": "onsite"
+},
+{
+"q": "Do you currently, or have you previously, worked at Capital One or a company acquired by Capital One as an employee, contractor, consultant, or temp? (For example Capital One Bank, N.A., Capital One Services, Inc., Chevy Chase Bank, Discover, Hibernia, ING Direct, North Fork Bank)",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "If you currently work, or have previously worked, at Capital One or a company acquired by Capital One, please provide your Employee ID (EID). This information is required for former/current employees.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you previously worked at Brex?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "Preferred Name",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Name Pronunciation",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "Do you require immigration sponsorship to work for Affirm in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Will you require immigration sponsorship at any point in the future to maintain authorization to work in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Which U.S. State or Canadian Province do you reside in?",
+"o": [
+"Alabama",
+"Alaska",
+"Arizona",
+"Arkansas"
+],
+"i": "state"
+},
+{
+"q": "How did you first learn about Affirm as an employer?",
+"o": [
+"Affirm blog",
+"Affirm Recruiting Team reached out",
+"Affirm’s Career Site",
+"AfroTech"
+],
+"i": "hear_about"
+},
+{
+"q": "GitHub",
+"o": [],
+"i": "github"
+},
+{
+"q": "Twitter",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "Other Links",
+"o": [],
+"i": "website"
+},
+{
+"q": "Have you previously been employed at Affirm for any length of time?",
+"o": [
+"I have not previously been employed at Affirm",
+"I have been employed at Affirm as a full-time employee",
+"I have been employed at Affirm as a part-time employee",
+"I have been employed at Affirm as an intern"
+],
+"i": "prev_employed"
+},
+{
+"q": "How do you identify? (gender identity)",
+"o": [
+"Female",
+"Male",
+"Non-binary",
+"I prefer not to say"
+],
+"i": "gender"
+},
+{
+"q": "How do you identify? (race/ethnicity)",
+"o": [
+"Black/African American",
+"East Asian",
+"Latinx",
+"Middle Eastern"
+],
+"i": "race"
+},
+{
+"q": "Do you now or in the future require sponsorship for employment visa status in Poland?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you an EU citizen (a citizen of European Union Member State)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "Do you now, or will you in the future, require immigration sponsorship to work for Affirm in Canada?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Country",
+"o": [
+"United States of America",
+"Canada",
+"Afghanistan",
+"Albania"
+],
+"i": "country"
+},
+{
+"q": "Are you currently eligible to work legally in the United States of America?",
+"o": [
+"No",
+"Yes"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now or in the future require immigration support or visa sponsorship to continue working in the United States?",
+"o": [
+"No",
+"Yes"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you acknowledge that this is a hybrid role based in San Francisco, New York and/or Chicago and you will be required to come into the office four days a week?",
+"o": [
+"No",
+"Yes"
+],
+"i": "relocate"
+},
+{
+"q": "Are you currently subject to any agreement with a former employer/third party (such as a non-solicitation or non-compete agreement) that may potentially limit your ability to perform the duties of the position you are applying for? If yes, you may be asked to provide a copy for review. Please note, answering \"yes\" will not disqualify your application from consideration.",
+"o": [
+"No",
+"Yes"
+],
+"i": "noncompete"
+},
+{
+"q": "I identify my gender as:",
+"o": [
+"Man",
+"Non-binary/third gender (Inclusive of bigender, agender, androgynous, gender fluid, gender non-conforming)",
+"Woman",
+"I prefer to self-describe"
+],
+"i": "gender"
+},
+{
+"q": "I identify as:",
+"o": [
+"Cisgender",
+"Transgender",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "other"
+},
+{
+"q": "I identify my sexual orientation as:",
+"o": [
+"Asexual",
+"Bisexual",
+"Gay or Lesbian",
+"Queer"
+],
+"i": "orientation"
+},
+{
+"q": "I have a disability:",
+"o": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "I identify my race/ethnicity as (please mark all that apply):",
+"o": [
+"Alaskan Native / American Indian / Indigenous American / Native American (A person having origins in any of the original peoples of North and South America (including Central America), and who maintain tribal affiliation or community attachment.)",
+"Black / Of African descent (A person having origins in any of the Black racial groups of Africa.)",
+"Central Asian (inclusive  of the peoples of Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, or Uzbekistan)",
+"East Asian (inclusive of Chinese, Japanese, Korean, Mongolian, Tibetan, and Taiwanese)"
+],
+"i": "race"
+},
+{
+"q": "Do you acknowledge that this is a hybrid role based in San Francisco and you will be required to come into the office four days a week?",
+"o": [
+"No",
+"Yes"
+],
+"i": "onsite"
+},
+{
+"q": "I certify that the information provided in this application is true and correct to the best of my knowledge. I understand that any false statements or omissions may result in disqualification from employment consideration or, if employed, in termination.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "I understand my application will be processed in accordance with Datadog’s Candidate Privacy Policy.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Are you legally authorised to work full-time in the country where this job is based?",
+"o": [
+"Yes, no restriction.",
+"Yes, but I will need sponsorship in the future.",
+"No, I need sponsorship now."
+],
+"i": "work_auth"
+},
+{
+"q": "In what location(s) are you available to work?",
+"o": [
+"Amsterdam",
+"Atlanta",
+"Bangalore",
+"Barcelona"
+],
+"i": "other"
+},
+{
+"q": "How did you hear about this opportunity?",
+"o": [
+"Advisor or Faculty referral",
+"AfroTech",
+"Angelist",
+"Attended a talk or conference"
+],
+"i": "hear_about"
+},
+{
+"q": "In what cities are you available to work?",
+"o": [
+"Amsterdam",
+"Atlanta",
+"Bangalore",
+"Barcelona"
+],
+"i": "other"
+},
+{
+"q": "Please select all the languages you speak fluently.",
+"o": [
+"Arabic",
+"Bahasa Indonesia",
+"Bulgarian",
+"Cantonese"
+],
+"i": "language"
+},
+{
+"q": "名",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "姓",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "希望名",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "電子メール",
+"o": [],
+"i": "email"
+},
+{
+"q": "電話",
+"o": [],
+"i": "phone"
+},
+{
+"q": "履歴書/CV",
+"o": [],
+"i": "resume"
+},
+{
+"q": "性自認を1つ選んでください",
+"o": [
+"女性",
+"男性",
+"ノンバイナリー / 第3の性",
+"自分で記述する"
+],
+"i": "gender"
+},
+{
+"q": "What is your experience with large-scale distributed systems? Please focus on experience building distributed systems, rather than making use of off-the-shelf services. Please also highlight any experience with concurrency constructs and consensus algorithms.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Gender Pronouns (She/Her/Hers, He/Him/His, They/Them/Theirs, etc.)",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Professional Profile (LinkedIn, Github, Website, etc)",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Will you require Elastic's sponsorship to continue or extend your work authorization status?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "In what countries do you have the unrestricted right to work?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Are you located in one of the following countries or regions: Belarus, Cuba, Iran, North Korea (DPRK), Syria, or Russia, including the Ukrainian territories annexed by Russia (The Crimea region of Ukraine, The Donetsk People's Republic (DNR), The Luhansk People's Republic (LNR), Kherson or Zaporizhzhia)",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Is your most recent country of citizenship one of the following countries: Cuba, Iran, North Korea (DPRK), or Syria?",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "Is your most recent legal permanent residency in one of the following countries: Cuba, Iran, North Korea (DPRK), or Syria?",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "By selecting 'I acknowledge' and submitting this application, you confirm that you have read Elastic's Candidate Privacy Statement and understand how your data will be processed to evaluate your candidacy. In jurisdictions where consent is legally required, your submission constitutes express consent to the processing of your personal data for recruitment purposes.",
+"o": [
+"I acknowledge"
+],
+"i": "consent"
+},
+{
+"q": "How should we communicate with you?",
+"o": [
+"Email",
+"Phone Call",
+"Text Message",
+"WhatsApp"
+],
+"i": "other"
+},
+{
+"q": "What is your experience with search and vector search systems? Please focus on your experience building or extending search internals (indexing, retrieval, ranking, or similarity algorithms like HNSW or IVF), rather than making use of off-the-shelf services. Please also highlight any experience contributing to or working close to open source query engines, database, or search projects.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Would you like to stay up to date with MongoDB Culture and Careers content?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "How did you learn about this job?",
+"o": [
+"AfroTech / Blavity",
+"Black is Tech",
+"Built in Austin",
+"College Careers Page / Event"
+],
+"i": "hear_about"
+},
+{
+"q": "If you answered MongoDB Employee, MongoDB Event, or Other, please specify here:",
+"o": [],
+"i": "other"
+},
+{
+"q": "Receive alerts for similar jobs?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Will you now or in the future require employment sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you ever worked at MongoDB before?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Gender Identity (Select one)",
+"o": [
+"Female",
+"Male",
+"Non Binary",
+"I want to self describe"
+],
+"i": "gender"
+},
+{
+"q": "StackExchange",
+"o": [],
+"i": "other"
+},
+{
+"q": "Gender Identity",
+"o": [
+"Woman",
+"Man",
+"Non Binary",
+"I want to self describe"
+],
+"i": "gender"
+},
+{
+"q": "Are you Hispanic/Latino?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "hispanic"
+},
+{
+"q": "What are your pronouns?",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "What college/university do you attend?",
+"o": [],
+"i": "school"
+},
+{
+"q": "What is your expected graduation date?",
+"o": [
+"Fall 2026",
+"Spring 2027",
+"Summer 2027",
+"Fall 2027"
+],
+"i": "grad_date"
+},
+{
+"q": "If you answered \"Other\" above, please note your graduation date.",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Are you available to work full-time for 10 weeks in Summer 2027?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Why do you want to work at MongoDB?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What's the name you'd prefer us to use throughout the interview process?",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Please choose the country in which you are located.",
+"o": [
+"Afghanistan",
+"Albania",
+"Algeria",
+"Andorra"
+],
+"i": "country"
+},
+{
+"q": "Are you subject to any employment agreements and/or post-employment restrictions with your current employer or a past employer?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "It is important to us to create an accessible and inclusive interview experience. Please let us know if there are any adjustments we can make to assist you during the hiring and interview process.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Will you now or in the future require sponsorship for a visa to remain in your current location?",
+"o": [
+"No",
+"Yes, Netherlands Highly Skilled Migrant Visa",
+"Yes, Ireland Highly Skilled Worker Visa",
+"Yes, EU Blue Card"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you previously worked at or consulted for GitLab?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "What is your current country of residence?",
+"o": [
+"Afghanistan",
+"Albania",
+"Algeria",
+"Andorra"
+],
+"i": "country"
+},
+{
+"q": "Do you have experience recruiting for a Tech and / or SaaS company?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "What is your GitLab username?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you reside in the United States or Canada?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "GitLab employs team members in Poland on permanent, full-time employment contracts. We are not able to engage team members on B2B or contractor arrangements for this role. Are you open to being employed on a permanent, full-time contract?",
+"o": [
+"Yes, I'm open to a permanent full-time employment contract",
+"No, I can only work on a B2B contract"
+],
+"i": "other"
+},
+{
+"q": "Are you located in Poland?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Please share links of any open source projects you own or have made contributions to",
+"o": [],
+"i": "other"
+},
+{
+"q": "What is your primary programming language and/or framework?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you currently based in Bangalore or open to relocate?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Do you have programming experience in Golang or Python?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have hands on experience in LLM APIs or agent frameworks (LangChain, LangGraph, agent SDKs)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "How many years of experience you have in vulnerability research, malware analysis, pen-testing and security tooling?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How did you hear about Twilio?",
+"o": [
+"Careers Website",
+"LinkedIn",
+"Twitter",
+"Glassdoor"
+],
+"i": "hear_about"
+},
+{
+"q": "Are you legally authorized to work in the country in which this role is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "What is the source of your right to work where this role is listed?",
+"o": [
+"Citizen or permanent resident where this role is listed",
+"Citizen of a country with an unlimited right to work where this role is listed",
+"Valid visa with permission to work with any employer where this role is listed",
+"I do not currently have an unlimited right to work where this role is listed and will require sponsorship"
+],
+"i": "other"
+},
+{
+"q": "By clicking the \"Acknowledge\" button, you acknowledge that Twilio processes data in accordance with the Twilio Applicant Privacy Policy.",
+"o": [
+"Acknowledge"
+],
+"i": "consent"
+},
+{
+"q": "By checking this box, I confirm I have read, reviewed and understood the guidelines outlined in the Candidate AI Responsible Use Policy. I affirm that all the information and materials I submit throughout my application and candidacy will reflect my own work and experience.",
+"o": [
+"Acknowledge"
+],
+"i": "consent"
+},
+{
+"q": "Voluntary Self-Identification of Gender",
+"o": [
+"Male",
+"Female",
+"Transgender",
+"Gender Nonconforming "
+],
+"i": "gender"
+},
+{
+"q": "Are you legally authorized to work in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B visa status)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Please indicate whether you are either a citizen or resident of any of the following countries: Cuba, Iran, North Korea, Syria or Crimea Region of Ukraine.",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "Voluntary Self-Identification of Race/Ethnicity",
+"o": [
+"Native American or Alaska Native",
+"Asian",
+"Black or African American",
+"Hispanic or Latino"
+],
+"i": "race"
+},
+{
+"q": "Protected Veteran Status",
+"o": [
+"I am not a protected veteran",
+"I identify as one or more of the classifications of a protected veteran",
+"I identify as a veteran but not a protected veteran",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Voluntary Self-Identification of Sexual Orientation",
+"o": [
+"Bisexual",
+"Heterosexual",
+"Homosexual",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "Will you now or in the future require Visa Sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you open to working in person in our San Francisco or New York office 3 times a week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you currently bound by any agreements with a current or former employer that may restrict your ability to work for Scale AI or perform the duties of the position for which you are applying? This includes, but is not limited to, non-compete agreements, non-solicitation agreements, confidentiality or non-disclosure agreements, or any other contractual obligations that could limit your employment activities.",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "If yes, please provide further explanation below.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Who is your current or most recent employer?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "What is your current or most recent job title?",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Are you open to working in person in our San Francisco, New York, or DC office 2-3 times a week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Tell us something you want us to know about yourself. It can be anything. Please answer in less than 200 words",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you fluent or proficient in Arabic?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "Are you currently located in UAE?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you open to travel as needed?",
+"o": [
+"Yes",
+"No"
+],
+"i": "travel"
+},
+{
+"q": "Do you have hands-on experience with any GCC country immigration and visa processes?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "How many years of relevant experience do you have?",
+"o": [
+"Less than 4 years",
+"4+ years of experience",
+"15+ years of experience"
+],
+"i": "years_experience"
+},
+{
+"q": "What is your current or more recent job title?",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Are you open to working in person in our San Francisco office 3 times a week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "I confirm that my graduation date will be either Fall 2026 or Spring 2027",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you now or at any point in the future require employer visa sponsorship (e.g., H-1B, TN, O-1)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "How did you first hear about Flexport?",
+"o": [
+"Campus",
+"Career Platform (LinkedIn, Glassdoor, BuiltIn, etc.)",
+"I am a current Flexport contractor",
+"Event (Tech Talks at Sea, Conference, Meetup, etc.)"
+],
+"i": "hear_about"
+},
+{
+"q": "Let us know which specific channel/event/medium/etc you heard about us:",
+"o": [],
+"i": "hear_about"
+},
+{
+"q": "Will you now or in the future require Flexport to commence (\"sponsor\") an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)? This is sometimes called \"sponsorship\" for an employment-based visa status.",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you authorized to work lawfully in the United States for Flexport?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Have you previously been employed by Flexport or any of its entities; or by an agency representing Flexport?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Let us know specifically how you heard about us:",
+"o": [],
+"i": "hear_about"
+},
+{
+"q": "This role is 5 days per week onsite into our Chicago Office. Can you confirm you can be onsite 5 days per week into our Chicago Office?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Application consent for Flexport",
+"o": [
+"I Accept"
+],
+"i": "consent"
+},
+{
+"q": "Do you require a visa sponsorship to work in Belgium?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "What is your Dutch language level proficiency?",
+"o": [
+"A0-A2",
+"B1-B2",
+"C1-C2",
+"Native speaker"
+],
+"i": "language"
+},
+{
+"q": "Are you currently residing within the EU?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Will you be able to work from our office in Amsterdam 3 times per week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "When are you available to start with Flexport?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Do you require a visa sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Please select your current province of residence. Select “Not in Canada” if you reside outside of Canada. This information helps us understand our talent pool and ensures we provide accurate resources throughout the hiring process.",
+"o": [
+"Alberta",
+"British Columbia",
+"Manitoba",
+"New Brunswick"
+],
+"i": "state"
+},
+{
+"q": "This role will be in-office on a hybrid schedule, can you commit to being in-office three days per week at the location where this position is posted?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Before seeing this job posting, how familiar were you with Faire as a company? (Your response will not impact your application)",
+"o": [
+"Never heard of it before",
+"Had heard of it but knew little about it",
+"Somewhat familiar",
+"Very familiar"
+],
+"i": "other"
+},
+{
+"q": "How did you hear about Faire? (Select all that apply)",
+"o": [
+"Answered “unaware” to previous question",
+"Online advertisement (social media, display ads, etc.)",
+"Billboard or outdoor advertising",
+"Faire's website"
+],
+"i": "hear_about"
+},
+{
+"q": "Which categories describe you? Select all that apply to you:",
+"o": [
+"First Nations, Metis or Inuit",
+"Black/of African origin",
+"East Asian (for example - Chinese, Korean, Japanese)",
+"Hispanic, Latinx or Spanish origin"
+],
+"i": "other"
+},
+{
+"q": "How do you currently describe your gender identity?",
+"o": [
+"Man, male or masculine",
+"Non-binary/third gender (For example - bigender, gender non-conforming, androgynous) ",
+"Transgender man, male, or masculine",
+"Transgender woman, female or feminine"
+],
+"i": "gender"
+},
+{
+"q": "Please select your current state of residence. Select “Not in the US” if you reside outside the United States. This information helps us understand our talent pool and ensures we provide accurate resources throughout the hiring process.",
+"o": [
+"Alabama",
+"Alaska",
+"Arizona",
+"Arkansas"
+],
+"i": "state"
+},
+{
+"q": "Do you consider yourself a member of the LGBTQIA+ community?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "orientation"
+},
+{
+"q": "Do you identify as a military veteran or service member?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Are you a person living with a disability?",
+"o": [
+"Blindness",
+"Chronic illness or pain",
+"Deaf or hard of hearing",
+"Wheelchair user"
+],
+"i": "disability"
+},
+{
+"q": "How do you pronounce your name? (e.g., 'An-na' or 'Ah-na')",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "This role requires working from a Duolingo office four days per week. Please select all office locations where you would be willing to work. (Note: some roles may be limited to specific offices)",
+"o": [
+"Detroit, MI",
+"New York, NY",
+"Pittsburgh, PA",
+"Seattle, WA"
+],
+"i": "onsite"
+},
+{
+"q": "Are you authorized to work lawfully in the United States for Duolingo?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now, or in the future, require sponsorship (i.e. H-1B visa, etc.) to legally work in the U.S.?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "If so, are you eligible or currently in a period of Optional Practical Training (OPT)?",
+"o": [
+"Yes",
+"No",
+"NA"
+],
+"i": "other"
+},
+{
+"q": "After the OPT, are you eligible for a 24-month OPT extension or are currently in a 24-month OPT extension based upon a degree from a qualifying U.S. institution in Science, Technology, Engineering, or Mathematics after the Optional Practical Training (OPT)?",
+"o": [
+"Yes",
+"No",
+"NA"
+],
+"i": "other"
+},
+{
+"q": "If you're less than 3 years out of school, what is your undergraduate GPA?",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "Where did you hear about this job?",
+"o": [
+"LinkedIn",
+"Glassdoor",
+"Blind",
+"TikTok"
+],
+"i": "hear_about"
+},
+{
+"q": "How has AI changed the way you approach your work?",
+"o": [],
+"i": "other"
+},
+{
+"q": "How would you describe your current level of experience using AI tools or technologies in your work? Select the option that best fits.",
+"o": [
+"I haven't used AI tools in my work yet.",
+"I'm starting to explore AI and how it might fit into my workflow.",
+"I use AI occasionally to support or enhance parts of my work.",
+"I regularly use AI tools as part of my core responsibilities."
+],
+"i": "other"
+},
+{
+"q": "As part of the interview process, you will go through a series of technical assessments. What is your preferred coding language?",
+"o": [
+"Python",
+"Java",
+"JavaScript",
+"Swift"
+],
+"i": "referral"
+},
+{
+"q": "How would you describe your gender identity? (mark all that apply)",
+"o": [
+"Man ",
+"Non-binary ",
+"Woman",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "How would you describe your racial/ethnic background? (mark all that apply)",
+"o": [
+"Black or of African descent",
+"East Asian",
+"Hispanic, Latinx or of Spanish Origin",
+"Indigenous, American Indian or Alaska Native"
+],
+"i": "race"
+},
+{
+"q": "How would you describe your sexual orientation? (mark all that apply)",
+"o": [
+"Asexual",
+"Bisexual and/or pansexual",
+"Gay",
+"Heterosexual"
+],
+"i": "orientation"
+},
+{
+"q": "Do you identify as transgender?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer",
+"I prefer to self-describe"
+],
+"i": "transgender"
+},
+{
+"q": "Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), & learning",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer",
+"I prefer to self-describe"
+],
+"i": "disability"
+},
+{
+"q": "Are you a veteran or active member of the United States Armed Forces?",
+"o": [
+"I am a veteran or active member",
+"No, I am not a veteran or active member",
+"I don't wish to answer",
+"I prefer to self-describe"
+],
+"i": "veteran"
+},
+{
+"q": "Are you willing to work from the office location of the job?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you legally authorized to work in China?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Please select the one that applies to you:",
+"o": [
+"The People's Republic of China Passport Holder",
+"Hong Kong Special Administrative Region Passport Holder",
+"Macao Special Administrative Region Passport Holder",
+"Republic of China Passport Holder"
+],
+"i": "other"
+},
+{
+"q": "Please upload a copy of your most up-to-date college transcripts.",
+"o": [],
+"i": "school"
+},
+{
+"q": "What is your expected graduation timeline?",
+"o": [
+"Anything before Fall/Winter 2026",
+"Fall/Winter 2026",
+"Spring/Summer 2027",
+"Fall/Winter 2027"
+],
+"i": "grad_date"
+},
+{
+"q": "Undergraduate GPA",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "This role requires working from the Duolingo Pittsburgh office four days per week. Are you willing to work from the Pittsburgh office location for the job?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Do you have a Duolingo account? If yes, what is your username?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Why are you interested in Duolingo?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What have you made that you are most proud of? This can be pre-college.",
+"o": [],
+"i": "school"
+},
+{
+"q": "How will your personal experiences make an impact at Duolingo?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Why are you interested in Creative Technology? Tell us about your journey so far.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Is there anything else not listed on your resume that you would like to share with us?",
+"o": [],
+"i": "resume"
+},
+{
+"q": "What Duolingo sponsored conferences have you attended and/or organizations are you a part of?",
+"o": [
+"Rewriting the Code",
+"ColorStack"
+],
+"i": "sponsorship"
+},
+{
+"q": "Alternate Email",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the country where this position is located? Note: If hired, a right to work check such as US Form I-9 Employment Eligibility Verification must be completed at the start of employment.",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now or could you in the future require Peloton to sponsor you for a visa to work in the country where this position is located? Note: Answer yes if you are on an employer-sponsored visa or some other visa which may require sponsorship in the future.",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "PELOTON EEA AND UK RECRUITMENT PRIVACY NOTICE Last updated: 5 November 2020",
+"o": [
+"Acknowledge/Confirm"
+],
+"i": "consent"
+},
+{
+"q": "Have you previously been employed by Peloton?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Please indicate 'Yes' if you have read and agree to the following statement: As an applicant for employment at Peloton, I acknowledge and agree that I have not, and I will not, use AI tools during the application and interview process for Peloton employment unless specifically asked or approved by Peloton to do so. My violation of this rule on AI tools is grounds for disqualification of my candidacy and/or disciplinary action if discovered after I have been hired.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "This position does not offer relocation assistance. By selecting 'Yes,' you confirm that you currently reside in the United Kingdom or are prepared to commute or relocate at your own expense.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Can you work 24hrs per week, across Fri, Sat, Sun specifically?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you now or in the future require Peloton to file, sponsor, or support any immigration petition, application, or employer documentation to obtain, transfer, extend, or maintain your authorization to work for Peloton? This includes, for example: H-1B petitions (including H-1B transfers or \"portability\"); TN, E-3, O-1, or L-1 status; STEM OPT extensions (including the employer training plan); and green card sponsorship (PERM/I-140). Answer \"No\" only if your ability to work for Peloton does not depend on any filing, signature, or action by Peloton.",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "I understand that Peloton relies on my answers about work authorization and sponsorship. If any answer is inaccurate or incomplete, Peloton may stop considering my application, withdraw any offer, or end my employment.",
+"o": [
+"I acknowledge and agree",
+"I do not agree"
+],
+"i": "consent"
+},
+{
+"q": "Do you speak German fluently?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "Can you write in German fluently?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "This is a hybrid role. Are you able to commute and work within the New York HQ office (located at 441 9th Avenue, New York, NY) on Tuesdays, Wednesdays and Thursdays?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "This position does not offer relocation assistance. By selecting 'Yes,' you confirm that you currently reside in the New York, NY area or are prepared to commute or relocate at your own expense.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Legal First Name",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Legal Last Name",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "When will you be eligible to start a SkillBridge Assignment?",
+"o": [],
+"i": "other"
+},
+{
+"q": "CLEARANCE ELIGIBILITY - This position requires eligibility to obtain and maintain a U.S. security clearance.",
+"o": [
+"Yes, I hold an active U.S. security clearance",
+"Yes, I am eligible for a U.S. security clearance",
+"No"
+],
+"i": "clearance"
+},
+{
+"q": "If you have held a U.S. security clearance in the past, what clearance level have you held?",
+"o": [
+"N/A - have never held U.S. security clearance",
+"Confidential",
+"Secret",
+"Top Secret"
+],
+"i": "clearance"
+},
+{
+"q": "EXPORT CONTROLS - This position requires access to information and technology that is subject to U.S. export controls. Your responses to the questions below will be used solely to determine your eligibility under U.S. law to receive information and materials subject to U.S. export controls.",
+"o": [
+"A United States citizen or national",
+"A person lawfully admitted for permanent residence of the United States (i.e., “Green Card” holder)",
+"A person admitted as a refugee to the United States under 8 U.S.C. 1157",
+"A person admitted as an asylee to the United States under 8 U.S.C. 1158"
+],
+"i": "citizenship"
+},
+{
+"q": "U.S. WORK AUTHORIZATION",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you require sponsorship from Anduril for employment now or in the future (e.g, H1B visa)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "HISTORY WITH ANDURIL",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Have you ever been employed by Anduril or any company that Anduril has acquired?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "CONFLICT OF INTEREST",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "How did you hear about Anduril?",
+"o": [
+"Google job search",
+"News coverage of Anduril",
+"Don't Work at Anduril campaign",
+"Friend/know someone at the company"
+],
+"i": "hear_about"
+},
+{
+"q": "If other, please specify",
+"o": [],
+"i": "other"
+},
+{
+"q": "Please confirm you live within a reasonable commuting distance to Costa Mesa, CA, Ashville, OH or Waltham, MA and you're committed to 4 days a week in-office.",
+"o": [
+"I live within a reasonable commuting distance and I'm committed to 4 days a week minimum in office.",
+"I do not live in those areas but I'm open to relocation",
+"I do not live in those areas and can not relocate at this time"
+],
+"i": "relocate"
+},
+{
+"q": "Please select your location",
+"o": [
+"Costa Mesa, CA",
+"Ashville, OH",
+"Waltham, MA",
+"None of the above"
+],
+"i": "location"
+},
+{
+"q": "What client groups have you provided in depth People/HR BP support?",
+"o": [
+"Engineering - SDE/SWE , Technical Product Managers",
+"GTM/Sales",
+"G&A",
+"Manufacturing & Production - (Hourly Population)"
+],
+"i": "other"
+},
+{
+"q": "How many years of progressive HR experience do you have in dynamic, high-growth environments?",
+"o": [
+"No Experience",
+"Less than 3",
+"3-5 Years Experience",
+"5-8 Years Experience"
+],
+"i": "years_experience"
+},
+{
+"q": "What's the largest client group size you've consistently supported?",
+"o": [
+"I don't have experience providing People Business Partnering support to client groups",
+"under 100 employees",
+"100-250 employees",
+"250-500 employees"
+],
+"i": "other"
+},
+{
+"q": "Are you subject to any active non-compete, non-solicitation, or similar restrictive agreement with a current or former employer?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "Please review and acknowledge our Candidate Privacy Policy linked below:",
+"o": [
+"I acknowledge that I have read and understood the terms of the Waymo Applicant and Candidate Privacy Policy."
+],
+"i": "consent"
+},
+{
+"q": "Are you a current or former Alphabet employee, intern, vendor, contractor, or temp (including Google and other Alphabet subsidiaries)?",
+"o": [
+"Current Alphabet Employee or Intern",
+"Former Alphabet Employee or Intern",
+"Current or Former member of Alphabet extended workforce",
+"Never worked at Alphabet"
+],
+"i": "prev_employed"
+},
+{
+"q": "If yes, please provide your LDAP.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Please provide your full legal name as it appears on your government ID",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "To ensure a fair and accurate assessment of each candidate's unique capabilities, Waymo prohibits the use of unauthorized outside assistance during the interview process. This includes, but is not limited to, artificial intelligence (AI) tools, generative software, or third-party resources, unless explicitly authorized by the hiring team. By submitting this application, you acknowledge and agree to adhere to these guidelines.",
+"o": [
+"I acknowledge the above policies"
+],
+"i": "consent"
+},
+{
+"q": "Please provide the state/region in which you currently reside.",
+"o": [
+"New York",
+"Illinois",
+"Another State in the US",
+"APAC"
+],
+"i": "state"
+},
+{
+"q": "Please indicate your gender",
+"o": [
+"Male",
+"Female",
+"Non-Binary",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "Please indicate your race / ethnic group (choose all that apply)",
+"o": [
+"American Indian or Alaska Native",
+"Asian",
+"Black or African American",
+"Hispanic or Latino"
+],
+"i": "race"
+},
+{
+"q": "Please indicate if you are a veteran or active member of the United States Armed Forces.",
+"o": [
+"Yes, I am a veteran or active member",
+"No, I am not a veteran or active member",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Are you authorized to work in the country in which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now, or will you in the future, require sponsorship for employment in the country which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "This position is hybrid and requires 4 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 3 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "This position is onsite and requires 4 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 3 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "This position is hybrid and requires 3 days a week in office, including Thursdays in our Mountain View, CA headquarters and the remaining 2 days in either Mountain View or our San Francisco, CA office. Are you able to meet this requirement?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Legal Name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "LinkedIn URL",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "At the time of application, are you 18+ years of age?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "Are you legally authorized to work in the US?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Have you ever worked for or provided services to Roblox, Inc. or any of its subsidiaries as a full-time employee, part-time employee, contractor, intern, or agency worker?",
+"o": [
+"Yes, currently employed or contracted",
+"Yes, formerly employed or contracted",
+"No, I have never worked or contracted for Roblox in any capacity"
+],
+"i": "prev_employed"
+},
+{
+"q": "Please review and acknowledge Roblox's Job Applicant Privacy Notice",
+"o": [
+"I acknowledge that I have read and understood Roblox's Job Applicant Privacy Notice."
+],
+"i": "consent"
+},
+{
+"q": "Please review and acknowledge Roblox's Candidate Arbitration Agreement",
+"o": [
+"I acknowledge that I received and had the opportunity to review Roblox's Candidate Arbitration Agreement, and I agree to be bound by its terms."
+],
+"i": "consent"
+},
+{
+"q": "How would you describe your gender identity?",
+"o": [
+"Man",
+"Non-binary",
+"Woman",
+"I prefer to self-describe"
+],
+"i": "gender"
+},
+{
+"q": "Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, other) that substantially limits 1 or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?",
+"o": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Are you a veteran, active member or reservist of the United States Armed Forces?",
+"o": [
+"Yes, I am a veteran, active member or reservist",
+"No, I am not a veteran, active member or reservist",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "Roblox Username",
+"o": [],
+"i": "other"
+},
+{
+"q": "How did you first hear about this role?",
+"o": [
+"Roblox Careers Site",
+"Roblox Early Career Newsletter",
+"Campus Ambassador",
+"Conference"
+],
+"i": "hear_about"
+},
+{
+"q": "This role requires you to work a hybrid schedule (3+ days in office) at our San Mateo, CA HQ. Will this schedule work for you and are you currently located or willing to relocate to San Francisco Bay Area for this job?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Current Job Title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Current Employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Website / Portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "Have you previously worked for Epic Games or any of its subsidiaries in any capacity (e.g., full-time employee, contractor, intern, etc.)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "How did you hear about this job posting?",
+"o": [
+"ArtStation",
+"College/Campus Event",
+"Company Website",
+"Employee Referral"
+],
+"i": "hear_about"
+},
+{
+"q": "Do you now, or will you in the future, require sponsorship for employment authorization in order to legally work in the location associated with this job posting?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "I acknowledge that I have read and understand the Epic Games Candidate Privacy Notice.",
+"o": [
+"I Acknowledge / I Agree"
+],
+"i": "consent"
+},
+{
+"q": "I confirm all answers provided by me within this application are true and correct.",
+"o": [
+"I Acknowledge / I Agree"
+],
+"i": "consent"
+},
+{
+"q": "Transgender Status",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "transgender"
+},
+{
+"q": "How would you describe your experience with Twitch? (Select one)",
+"o": [
+"Viewer - I primarily watch content with minimal chat participation",
+"Chatter - I actively participate in stream chats and/or communities",
+"Affiliate - I'm a creator who has achieved Affiliate status",
+"Partner - I'm a creator who has achieved Partner status"
+],
+"i": "other"
+},
+{
+"q": "How many years have you been active on the platform?",
+"o": [
+"Less than 6 months",
+"6 months - 1 year",
+"1-2 years",
+"3-5 years"
+],
+"i": "years_experience"
+},
+{
+"q": "Do you have experience in the Creator Economy beyond Twitch?",
+"o": [
+"TikTok",
+"Meta / Instagram / Facebook",
+"WhatNot",
+"YouTube"
+],
+"i": "other"
+},
+{
+"q": "Are you currently a Twitch employee?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Are you open to relocation?",
+"o": [
+"No",
+"No, but I'm open to a remote position",
+"San Francisco, CA",
+"Irvine, CA"
+],
+"i": "relocate"
+},
+{
+"q": "Are you a current employee with Amazon or any Amazon subsidiary (outside of Twitch)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Have you previously applied to Amazon or any Amazon subsidiary?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_applied"
+},
+{
+"q": "Have you previously been employed by Amazon or any Amazon subsidiary?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Are you subject to a non-competition agreement or other agreement that would preclude or restrict your employment at Amazon?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "If offered employment by Amazon, would you be legally eligible to begin employment immediately?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Your response is mandatory when applying for a U.S.-based position. Do you need, or will you need in the future, any immigration related support or sponsorship from Amazon in order to begin or continue employment with Amazon?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you held H-1B status, or had an H-1B petition approved on your behalf, within the preceding 6 years for an employer other than a cap exempt institution?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "In which country/region do you have citizenship?",
+"o": [
+"Afghanistan",
+"Albania",
+"Algeria",
+"Andorra"
+],
+"i": "citizenship"
+},
+{
+"q": "Since obtaining your most recent citizenship, did you afterwards become a permanent resident in any other country/region? This does not include temporary statuses such as student visas or time-limited work permits.",
+"o": [
+"Yes",
+"No"
+],
+"i": "citizenship"
+},
+{
+"q": "For the sole purpose of determining export licensing requirements, please provide your country of citizenship or legal permanent residence, whichever was obtained last.",
+"o": [
+"Afghanistan",
+"Albania",
+"Algeria",
+"Andorra"
+],
+"i": "citizenship"
+},
+{
+"q": "What is your expected total base pay compensation for your next role. Please do not disclose current or past compensation.",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Would you like to be considered for future opportunities at Twitch when you apply?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Will you require Visa Sponsorship now, or in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you currently based in any of these countries? Please note these are the only countries where we are accepting applications",
+"o": [
+"United States",
+"Germany",
+"United Kingdom",
+"Argentina"
+],
+"i": "located_in"
+},
+{
+"q": "By submitting my application, I acknowledge that I have read and understand Vercel’s Job Applicant Privacy Notice - https://vercel.com/legal/job-applicant-privacy-notice",
+"o": [
+"Acknowledge/Confirm"
+],
+"i": "consent"
+},
+{
+"q": "Please double-check all the information provided above. Ensuring accuracy is crucial, as any errors or omissions may impact the review of your application.",
+"o": [
+"I have reviewed and confirmed that all the information provided is accurate and complete."
+],
+"i": "consent"
+},
+{
+"q": "By selecting YES, I consent to receive recruiting SMS messages from Vercel at the phone number provided above.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Your authorization to work in the country where you live. Please choose the option that describes your work authorization.",
+"o": [
+"I am authorized to work in the country due to my nationality",
+"I am authorized to work in the country based on a valid work permit and do not need a company to sponsor my visa",
+"I am authorized to work in the country based on a valid work permit which needs to be sponsored by the company I work for",
+"I am not authorized to work in the country and need visa support"
+],
+"i": "work_auth"
+},
+{
+"q": "Are you currently based in Berlin?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Where did you first hear about this role?",
+"o": [
+"Events",
+"Built In",
+"LinkedIn",
+"Google Search"
+],
+"i": "hear_about"
+},
+{
+"q": "Do you have a disability or chronic condition (physical, visual, auditory, cognitive, mental, emotional, or other) that substantially limits one or more of your major life activities, including mobility, communication (seeing, hearing, speaking), and learning?",
+"o": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Full Address (including country)",
+"o": [],
+"i": "address"
+},
+{
+"q": "Are you currently based in any of these countries:",
+"o": [
+"United States",
+"Germany",
+"United Kingdom",
+"Argentina"
+],
+"i": "located_in"
+},
+{
+"q": "Desired Salary",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Potential Start Date",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Where did you hear about us?",
+"o": [
+"Facebook",
+"Twitter",
+"LinkedIn",
+"AfroTech"
+],
+"i": "hear_about"
+},
+{
+"q": "Do you live in one of the following states? Alabama, Alaska, Delaware, Kansas, Maine, Mississippi, Montana, Nebraska, New Mexico, North Dakota, South Dakota, West Virginia, or Wyoming.",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you now or in the future require visa sponsorship to continue working in your country of residence?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "How did you hear about this opportunity at Grafana?",
+"o": [
+"Built-In",
+"Company Website",
+"Grafana Event",
+"Grot Community"
+],
+"i": "hear_about"
+},
+{
+"q": "Which race and ethnicity group or groups do you identify with?",
+"o": [
+"Asian: East Asian",
+"Asian: South Asian",
+"Asian: South East Asian",
+"Asian: Central Asian"
+],
+"i": "race"
+},
+{
+"q": "Do you have a visible or non-visible disability?",
+"o": [
+"Yes, visible disability",
+"Yes, non-visible disability",
+"No",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Are you based and plan to work from Sweden?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Please share any public artifacts (code, docs, write-ups, blog posts or even social media discussions) that demonstrate your practical experience with LLMs, evaluation pipelines, or GenAI tooling. If your work is not public, a brief written summary of a key project and your role is welcome.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you currently eligible to work in your country of residence?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Anything else you'd like to share with our hiring team?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Which of the following best describes you?",
+"o": [
+"I am an AI or automated program",
+"I am a human being"
+],
+"i": "other"
+},
+{
+"q": "Current company (if applicable)",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Are you based in the UK?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "What country and time zone are you based in?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have at lest 2 years of experience with Go?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have experience supporting large-scale production systems, including on-call? Please provide details.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you based and plan to work from Ireland?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Website / GitHub:",
+"o": [],
+"i": "github"
+},
+{
+"q": "Please confirm you live near our NYC office location and understand the in-office expectation of Mondays, Tuesdays and Thursdays.",
+"o": [
+"Yes",
+"No",
+"Open to Relocating to NYC within 3 months of starting"
+],
+"i": "located_in"
+},
+{
+"q": "How did you first hear about Cockroach Labs?",
+"o": [
+"Built In",
+"Campus Event",
+"Company Website",
+"Facebook"
+],
+"i": "hear_about"
+},
+{
+"q": "What was the largest influence on your decision to apply?",
+"o": [
+"Benefits & Perks",
+"Company leadership",
+"Company vision/mission",
+"Culture/Values"
+],
+"i": "other"
+},
+{
+"q": "Have you been employed by Cockroach Labs in the past?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "What are your salary expectations?",
+"o": [],
+"i": "salary"
+},
+{
+"q": "What additional accommodations do you need to feel comfortable during your interview process? All responses will be kept private.",
+"o": [],
+"i": "other"
+},
+{
+"q": "What type of role are you interested in?",
+"o": [
+"G&A - Finance",
+"G&A - Legal",
+"G&A - People",
+"Marketing - Content"
+],
+"i": "other"
+},
+{
+"q": "Where are you currently located?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Where is your desired work location (if different than current location)?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Would you like to opt into receiving occasional content from the People team?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Please confirm you are located in the London area and that you're willing to go into our office Mondays, Tuesdays & Thursdays.",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Please confirm you live a commutable distance from NYC or San Mateo.",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "This role offers the flexibility to work from our New York City, San Mateo, or Toronto office, or remotely. Office-based employees work in person three days per week: Monday, Tuesday, and Thursday. Which work location would you prefer?",
+"o": [
+"New York City",
+"San Mateo",
+"Toronto",
+"Remote"
+],
+"i": "relocate"
+},
+{
+"q": "Which of the following best describes your most recent hands-on storage engineering experience?",
+"o": [
+"Blob or object storage (e.g., S3-compatible systems, Azure Blob, internal cloud storage)",
+"Storage layer of a cloud or distributed database (e.g., RocksDB-backed, LSM-based)",
+"File system or disk-level storage (e.g., NVMe, block storage)",
+"General backend or infrastructure engineering — not primarily storage-focused"
+],
+"i": "other"
+},
+{
+"q": "How many years have you worked on a team whose primary charter was storage systems?",
+"o": [
+"Less than 1 year",
+"1–2 years",
+"2–5 years",
+"5+ years"
+],
+"i": "years_experience"
+},
+{
+"q": "Have you worked professionally on the storage or data layer of a distributed database or large-scale distributed system?",
+"o": [
+"Yes, as a core part of my role",
+"Yes, as a secondary or minor part of my role",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Which of the following have you worked with professionally? (Select all that apply)",
+"o": [
+"LSM trees / compaction (e.g., RocksDB, LevelDB, Pebble)",
+"Blob or object storage systems",
+"NVMe or disk-layer storage",
+"Tiered or hot-cold storage systems"
+],
+"i": "other"
+},
+{
+"q": "Is there anything else you’d like us to know about you or your interest in this role? (optional)",
+"o": [],
+"i": "other"
+},
+{
+"q": "Where are you based?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Where are you located?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Address Line 1",
+"o": [],
+"i": "address"
+},
+{
+"q": "Address Line 2 (Optional)",
+"o": [],
+"i": "address"
+},
+{
+"q": "Postal/Zip Code",
+"o": [],
+"i": "zip"
+},
+{
+"q": "What is your Preferred Pronoun?",
+"o": [
+"He, Him",
+"She, Her",
+"They, Them",
+"No Preference"
+],
+"i": "pronouns"
+},
+{
+"q": "How did you hear about Fivetran + dbt Labs?",
+"o": [
+"Afrotech",
+"Built In Colorado",
+"Built In SF",
+"Career fair"
+],
+"i": "hear_about"
+},
+{
+"q": "Are you currently or have you ever provided services to Fivetran (or any of its global subsidiaries or affiliated entities) as a consultant or independent contractor, or through an employment agency or placement firm of any kind?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "By submitting this application, I acknowledge that I have read and understand Fivetran's Applicant Privacy Notice regarding the collection, use, and sharing of my personal information for recruitment and hiring purposes.",
+"o": [
+"Acknowledge/Confirm"
+],
+"i": "consent"
+},
+{
+"q": "City",
+"o": [],
+"i": "city"
+},
+{
+"q": "Do you have the right to work in the country for which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "If you were referred for this role, please share the name of the employee that referred you",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Province/State",
+"o": [],
+"i": "state"
+},
+{
+"q": "Will you now or in the future require sponsorship for an employment visa in order to work in the country for which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you currently subject to a non-compete agreement or an agreement not to solicit customers with your current or prior employer which may prevent you from performing the job for which you are applying?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "What gender do you identify as?",
+"o": [
+"Male",
+"Female",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "To be considered, candidates must reside within the greater Austin, TX OR Denver, CO area. Do you meet these requirements?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "How did you hear about Mixpanel as an Employer?",
+"o": [
+"LinkedIn",
+"Social Media (Twitter, Facebook, etc.)",
+"Glassdoor",
+"Indeed"
+],
+"i": "hear_about"
+},
+{
+"q": "Are you currently authorized to work in the country outlined for this job (e.g. H-1B status)?",
+"o": [
+"I am authorized to work for any employer in the country outlined in this role (ie: citizen, permanent resident, etc.)",
+"My current work authorization requires a renewal or sponsorship now or in the future (ie: H1-B, OPT, TN, etc.)",
+"My status to work in the country in this role's location is unknown"
+],
+"i": "work_auth"
+},
+{
+"q": "Name (the name you go by)",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Pronouns (the pronouns you use)",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Please acknowledge that you've read and understand Mixpanel's Recruitment Privacy Policy",
+"o": [
+"Acknowledge/Confirm"
+],
+"i": "consent"
+},
+{
+"q": "Do you have experience selling to the DACH region?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you consider yourself a member of the Lesbian, Gay, Bisexual, Transgender, Queer/Questioning Community?",
+"o": [
+"Yes",
+"No",
+"No, but I identify as an Ally",
+"Prefer not to say"
+],
+"i": "transgender"
+},
+{
+"q": "How did you initially hear about this job?",
+"o": [
+"Advertising",
+"Black Tech Sales Network",
+"Blind",
+"Built In"
+],
+"i": "hear_about"
+},
+{
+"q": "If you chose Braze Employee, Conference / Event / Career Fair, or Other, please specify here:",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the country where this job is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Select ‘Yes’ to join Braze’s Talent Community and receive newsletters to help you stay up to date on career-related news, events and opportunities at Braze.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Will you be able to regularly commute and work in an office in job posting location?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Voluntary Self-Identification of Race/Ethnicity (Check all that apply)",
+"o": [
+"American Indian/Alaska Native",
+"Asian/Asian American/Asian British (Bangladeshi/Chinese/Indian/Malay/Pakistani/Peranakan)",
+"Black/African American/Black British",
+"Latina/Latino/Latinx"
+],
+"i": "race"
+},
+{
+"q": "Voluntary Self-Identification of Gender and Gender Identity (Select one)",
+"o": [
+"Agender",
+"Bigender",
+"Female",
+"Genderfluid"
+],
+"i": "gender"
+},
+{
+"q": "Voluntary Self-Identification of Veteran Status (Select one)",
+"o": [
+"  I IDENTIFY AS ONE OR MORE OF THE CLASSIFICATIONS OF PROTECTED VETERAN LISTED BELOW",
+"I AM NOT A PROTECTED VETERAN",
+"I don't wish to answer"
+],
+"i": "veteran"
+},
+{
+"q": "How many years of experience do you have conducting research that informs product strategy and business decisions?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years of experience do you have in management consulting or strategy consulting?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years of experience do you have working at a B2B SaaS or product-led growth company?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How have you leveraged AI tools to improve or accelerate your research?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you authorized to work lawfully in the United States for Calendly?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require Calendly to commence (“sponsor”) an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)? This is sometimes called “sponsorship” for an employment-based visa status.",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Calendly is registered as an employer in many, but not all, states. If you are not located in or able to work from a state where Calendly is registered, you will not be eligible for employment. Please select the state where you will reside and work.",
+"o": [
+"Alabama",
+"Alaska",
+"Arizona",
+"Arkansas"
+],
+"i": "other"
+},
+{
+"q": "Zip Code of Residence:",
+"o": [],
+"i": "zip"
+},
+{
+"q": "In addition to email and phone communications, would you also like to receive communications via SMS from Calendly concerning the status of or next steps in the recruitment process?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "If you are invited to an interview, the interview may be recorded/transcribed. Interviews are confidential and privacy is very important to us. Opting out will not impact your application in any way. Please make a selection:",
+"o": [
+"Yes, I opt-in and agree to a recorded meeting.",
+"No, I opt-out and do not consent to a recorded interview"
+],
+"i": "consent"
+},
+{
+"q": "I identify my race as",
+"o": [
+"American Indian/Alaskan Native",
+"Asian",
+"Black or African American",
+"Hispanic or Latino"
+],
+"i": "race"
+},
+{
+"q": "I have a physical disability",
+"o": [
+"No",
+"Yes",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "In order to provide a great interview experience, we record and transcribe interviews using Calendly Notetaker. If you prefer not to be recorded, please inform the host at the start of the meeting.",
+"o": [
+"Acknowledged"
+],
+"i": "consent"
+},
+{
+"q": "Do you now, or will you ever, require employment sponsorship to work in the country where this job is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "By selecting \"I agree\", I understand that the information I have provided as part of this job application will be processed in accordance with Toast's Applicant Privacy Statement.",
+"o": [
+"I agree"
+],
+"i": "consent"
+},
+{
+"q": "What is your postal code?",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Race/Ethnicity (Select all that apply)",
+"o": [
+"American Indian or Alaska Native",
+"Asian",
+"Black or African American",
+"Hispanic, Latinx, or Spanish Origin"
+],
+"i": "race"
+},
+{
+"q": "What timezone do you live in?",
+"o": [
+"MST",
+"EST",
+"PST",
+"CST"
+],
+"i": "time_zone"
+},
+{
+"q": "Would you be willing to manage a sales territory that may shift and include different time zones?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "What's your postal code?",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Are you legally authorised to work in Ireland where this job is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now, or will you ever, require employment sponsorship to work in Ireland where this job is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you currently based/living in the Republic of Ireland?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Today's Date of Application (MM/DD/YY Format)",
+"o": [],
+"i": "other"
+},
+{
+"q": "Will you now or in the future require SoFi to commence (“sponsor”) an immigration case in order to employ you?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you worked at or been a consultant for SoFi or any company subsequently acquired by a SoFi entity (including Galileo Financial Technologies, Technisys, Wyndham Capital Mortgage, Zenbanx, 8 Securities, and/or Golden Pacific Bancorp, Clara Lending)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Would you like to receive marketing communications about careers at SoFi and SoFi Tech Solutions?",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Preferred Name (if different from legal name)",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Are you authorized to lawfully work in the country where this role is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Are you currently a SoFi or SoFi Tech Solutions (formerly Galileo) employee?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "I acknowledge that by providing my phone number, I agree to receive text messages from SoFi Technologies in relation to this job application. Message frequency varies. Reply STOP to opt-out of future messaging. Reply HELP for help. Message and data rates may apply.",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "Are you currently employed with or have been employed by Deloitte? Deloitte is our external financial auditor and due diligence may be performed prior to employment to ensure independence requirements are met. If you indicate yes, you agree that certain information may need to be disclosed to Deloitte before employment to confirm independence.",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Do you currently hold, or intend to hold, any FINRA licenses if employed by SoFi? (i.e., Series 7, Series 24, Series 27, Series 99, etc.)",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "What FINRA license(s), if any, do you currently hold?",
+"o": [
+"N/A",
+"Series 3 (S3)",
+"Series 4 (S4)",
+"Series 6 (S6)"
+],
+"i": "other"
+},
+{
+"q": "Are you currently located within, or planning to relocate to be within, a reasonable commute of any of this job's listed hiring locations?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Home Address Line 1",
+"o": [],
+"i": "address"
+},
+{
+"q": "Home Address Line 2",
+"o": [],
+"i": "address"
+},
+{
+"q": "Home Address City",
+"o": [],
+"i": "city"
+},
+{
+"q": "Home Address State",
+"o": [],
+"i": "state"
+},
+{
+"q": "Home Address Zip Code",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Home Address Country",
+"o": [
+"United States of America",
+"Argentina",
+"Mexico",
+"Brazil"
+],
+"i": "country"
+},
+{
+"q": "Home Address CEP (Brazil Only)",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Are you located in Utah? Able to commute?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you located in Jacksonville? Able to commute?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you have 4+ years of hands-on data engineering experience working with SQL, Python, and cloud data warehouses?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you built and maintained production data pipelines using dbt, Airflow, or similar tools, including data modeling and data quality testing?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Race: Please select the racial category with which you most closely identify with.",
+"o": [
+"American Indian or Alaskan Native",
+"Asian",
+"Black or African American",
+"Hispanic or LatinX"
+],
+"i": "race"
+},
+{
+"q": "If you selected \"Two or more races\", please check all racial categories with which you identify with.",
+"o": [
+"American Indian or Alaskan Native: A person having origins in any of the original peoples of North and South America (including Central America), and who maintains tribal affiliation or community attachment",
+"Asian: A person having origins in any of the original peoples of the Far East, Southeast Asia, or the Indian subcontinent including, for example, Cambodia, China, India, Japan, Korea, Malaysia, Pakistan, the Philippine Islands, Thailand, and Vietnam",
+"Black or African American: A person having origins in any of the black racial groups of Africa",
+"Native Hawaiian or Other Pacific Islander: A person having origins in any of the original peoples of Hawaii, Guam, Samoa, or other Pacific Islands"
+],
+"i": "race"
+},
+{
+"q": "To help protect candidates, SoFi, and our members from identity theft, impersonation, and other fraud, SoFi conducts an identity and fraud prevention review. You may opt out of this review at the application stage; however, if you advance to the offer stage, successfully completing a thorough background check is a required part of our onboarding.",
+"o": [
+"I acknowledge",
+"I choose to opt out of a fraud review at application"
+],
+"i": "other"
+},
+{
+"q": "Do you now, or will you in the future, require sponsorship for employment visa status? (e.g. H1-B, TN, E3, CPT, OPT, or other employment based visa)",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you currently based in the NYC metro area?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "If you are NOT currently based in the NYC metro area, do you have plans to relocate in the next 90 days?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Is there anything else we should know about you?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Please share your pronouns (optional).",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "What is your full legal name?",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "I certify that the information provided in this application is true, complete, and accurate to the best of my knowledge. I understand that any misrepresentation, falsification, or omission of facts may result in the rejection of my application, withdrawal of an offer, and/or disqualification from future employment opportunities.",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "Are you currently eligible to work in the country where this position is located for any employer?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now or in the future require visa sponsorship to continue working in the country where this position is located?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you worked for Carta at any other time previously?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "We work on a hybrid schedule where we come into office 3x/week and work remotely the remaining 2 days. In office schedules are set by location and team. Please confirm you can work in person at the location(s) of the job listed above per this schedule.",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "We work on a hybrid schedule where we come into office 3x/week and work remotely the remaining 2 days. In office schedule is Tuesday to Thursday. Please confirm you can work in person per this schedule.",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Which is your preferred office location(s)?",
+"o": [
+"Sydney, Australia",
+"Rio de Janeiro, Brazil",
+"Kitchener-Waterloo, Canada",
+"Copenhagen, Denmark"
+],
+"i": "referral"
+},
+{
+"q": "Do you now or in the future require visa sponsorship to continue working in the country where this position is located? (e.g., H-1B visa status, etc.)",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you admitted to the bar in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Which jurisdictions are you licensed to practice law in?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Other",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you authorized to work lawfully in the United States for Oscar?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Do you now, or will you in the future, require sponsorship for employment visa status (e.g., H-1B visa status, etc.) to work legally for Oscar in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you acknowledge the work location expectations listed on this job posting?",
+"o": [
+"Yes, I acknowledge the work location expectations for this role.",
+"No, I do not acknowledge the work location expectation for this role."
+],
+"i": "onsite"
+},
+{
+"q": "Please include a link to your portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "Please provide a password for your portfolio, if applicable.",
+"o": [],
+"i": "website"
+},
+{
+"q": "Are you legally eligible to work in the United States for Formlabs?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require visa sponsorship for employment at Formlabs?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Please describe your most complex project.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Website/Portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "If your portfolio is not available online, please attach it here",
+"o": [],
+"i": "website"
+},
+{
+"q": "Do you have a 3.0 or higher GPA?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Tell us about a SLA Material that you would want to develop, and how would you do it?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Will you require any visa support by Formlabs to work in Germany?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Which languages are you fluent in? (both oral and written)",
+"o": [
+"English",
+"German",
+"French",
+"Hungarian"
+],
+"i": "language"
+},
+{
+"q": "Do you now or will you in the future need employer sponsorship for a visa to work in the country where the job is open?",
+"o": [
+"Yes, I will need sponsorship support now",
+"Yes, but not until the future",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you ever been employed by or performed services for Ginkgo Bioworks Inc., a current subsidiary of Ginkgo Bioworks or a company acquired by Ginkgo Bioworks?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Including your current position, have you ever been employed by the U.S. Federal Government, a contractor (including subsidiaries, parents, and affiliates) that performed work for the U.S. Federal Government, served in the Military, and/or were a Political Appointee?",
+"o": [
+"No",
+"Yes, Employed by the U.S. Federal Government",
+"Yes, Served in the Military",
+"Yes, Political Appointee"
+],
+"i": "other"
+},
+{
+"q": "Do you have any relatives that are currently employed by the Federal Government, a contractor (including subsidiaries, parents, and affiliates) that performs work for the U.S. Department of Health and Human Services (or any of its sub-agencies, including CDC, for example) or the U.S. Department of Defense (or any of its sub-agencies), serves in the Military, and/or is a Political Appointee?",
+"o": [
+"No",
+"Yes, Employed by the Federal Government",
+"Yes, Performs work for the US Dept of Health and Human Services (or sub-agencies)",
+"Yes, Performs work for the US Dept of Defense"
+],
+"i": "other"
+},
+{
+"q": "Salary Expectations",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Do you reside in the location for this job posting or within commutable distance?",
+"o": [
+"Yes",
+"Yes, if I am offered relocation.",
+"No, I am not willing or able to relocate."
+],
+"i": "located_in"
+},
+{
+"q": "Are you 18 or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "Have you previously worked at Natera?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Do you have any family members or relatives currently employed by Natera? If yes, please provide the following information: Name of the family member, Relationship to you, and Department or role (if known)",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you now or will you in the future require sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you signed a non-compete with your current employer?",
+"o": [
+"Yes",
+"No"
+],
+"i": "noncompete"
+},
+{
+"q": "Please provide your current permanent residence street address?",
+"o": [],
+"i": "address"
+},
+{
+"q": "What city do you currently live in?",
+"o": [],
+"i": "city"
+},
+{
+"q": "What state do you currently live in?",
+"o": [
+"AL",
+"AK",
+"AZ",
+"AR"
+],
+"i": "state"
+},
+{
+"q": "Postal Code",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Who is your most recent/current employer?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Will you now require immigration sponsorship by our company to attain or maintain your employment eligibility (e.g., H-1B, E-3, TN, O-1, STEM OPT, or any immigration work authorization requiring a written submission from the company to a government agency)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Will you in the future require immigration sponsorship by our company to attain or maintain your employment eligibility (e.g., H-1B, E-3, TN, O-1, STEM OPT, or any immigration work authorization requiring a written submission from the company to a government agency)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you worked at DoorDash?",
+"o": [
+"I am a previous employee",
+"I am a previous contractor",
+"I am a previous DoorDash Dasher",
+"I am a current contractor"
+],
+"i": "prev_employed"
+},
+{
+"q": "How much did content from the Studio Design Site influence your decision to apply for this role?",
+"o": [
+"Did not visit the Studio Design site.",
+"Visited, but no effect on application",
+"Visited, reinforced existing interest",
+"Visited, a key reason I applied"
+],
+"i": "other"
+},
+{
+"q": "Please provide a link to your portfolio. If the file is password protected, please also provide your password.",
+"o": [],
+"i": "website"
+},
+{
+"q": "Please select and confirm your anticipated graduation date (Please note you must be currently enrolled in a program).",
+"o": [
+"Before September 2026",
+"December 2026 - August 2027",
+"December 2027 or later"
+],
+"i": "grad_date"
+},
+{
+"q": "Select the earliest start date availability to begin employment (Please note you must be graduated in order to start employment).",
+"o": [
+"January 2027",
+"June 2027",
+"August 2027"
+],
+"i": "start_date"
+},
+{
+"q": "Select all locations you would be open to being placed for an in-person internship",
+"o": [
+"San Francisco",
+"New York"
+],
+"i": "other"
+},
+{
+"q": "Please select your top preferred location",
+"o": [
+"San Francisco",
+"New York"
+],
+"i": "referral"
+},
+{
+"q": "Have you previously completed at least 1 internship or have relevant full-time experience?",
+"o": [
+"yes",
+"no"
+],
+"i": "other"
+},
+{
+"q": "Applicant Privacy Acknowledgement",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Would you like to receive communications via SMS and/or WhatsApp to the number provided [above or during the application process] about your application process? Message & data rates may apply and message frequency may vary. If you select no, we will only communicate with you via email and/or telephone calls. If you select yes and change your mind, you can always reply STOP to opt out.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "How would you describe your gender?",
+"o": [
+"Man",
+"Woman",
+"I Use Another Term",
+"I don't wish to answer"
+],
+"i": "gender"
+},
+{
+"q": "Race (*Please select one option that best describes how you identify*)",
+"o": [
+"Asian: East Asian",
+"Asian: South Asian",
+"White",
+"Asian: Southeast Asian"
+],
+"i": "race"
+},
+{
+"q": "Would you say you have a disability?",
+"o": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"i": "disability"
+},
+{
+"q": "Are you 18 years or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "Are you 21 years or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you be able to perform the essential functions of this job, including the physical requirements, with or without an accommodation?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Select all days you are available to work",
+"o": [
+"Weekdays (Monday-Friday)",
+"Weekends (Saturday - Sunday)",
+"Open Schedule (Monday - Sunday)",
+"Flexible schedule needed"
+],
+"i": "other"
+},
+{
+"q": "Select all shifts you are available to work. Exact shift lengths and start times may vary based on role.",
+"o": [
+"Day Shift",
+"Swing Shift",
+"Night Shift",
+"Overnight Shift"
+],
+"i": "other"
+},
+{
+"q": "If you are local to the listed work location(s) are you able to commute on a regular basis for this position?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you have an immediate family member who works at this location (not including dashers)? Immediate family members include spouse, domestic partner, children or step-children, parents, siblings, aunts, uncles, cousins, in-laws, or step-relatives.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you in the future require immigration require immigration sponsorship by our company to attain or maintain your employment eligibility (e.g., H-1B, E-3, TN, O-1, STEM OPT, or any immigration work authorization requiring a written submission from the company to a government agency)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you currently reside within 50 miles of the Atlanta office (1055 Howell Mill Rd NW Atlanta, GA 30318), and are willing to come into the Atlanta office two days per week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you now, or in the future, require sponsorship to work for PagerDuty?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "While we offer workplace flexibility, we are currently unable to employ candidates residing in select provinces or states (see below). Do you reside in one of these regions?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you have experience with: Incident management, DevOps or IT operations, how many years?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "Do you have experience with international clients, what is your level of conversational English?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you worked with Salesforce, ticketing system, tableau, excel, other operating systems?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have experience in sales, customer retention, and portfolio management? How many clients have you managed simultaneously, and how did you prioritize their needs?",
+"o": [],
+"i": "website"
+},
+{
+"q": "Are you within an 80 KM radius of our Toronto office and able to come in at least 2 times per week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you currently located within 50 miles of New York, NY?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you live within 80 km of the PagerDuty London office (2-3 Eldon Street London EC2m 7LS) and are willing to work onsite or at the client site at least 2 days a week?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you legally authorized to work in Costa Rica now and for the duration of employment, without requiring employer sponsorship for a work permit or residency?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you have 2+ years of relevant experience?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have hands-on professional experience with log analytics, security intelligence, or observability platforms such as Sumo Logic, Splunk, Datadog, New Relic, or Grafana?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "How many years of experience you have?",
+"o": [
+"0-4",
+"4-8",
+"8-12"
+],
+"i": "years_experience"
+},
+{
+"q": "How long is the official notice period?",
+"o": [
+"Immediate joiner",
+"30 days",
+"45 days",
+"60 days"
+],
+"i": "start_date"
+},
+{
+"q": "Current CTC ( Fixed, Variable, Stocks)",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "Expected CTC",
+"o": [],
+"i": "salary"
+},
+{
+"q": "What is your current location?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Are you open to work from Noida?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Share your experience briefly in cost optimisation or FinOps?",
+"o": [],
+"i": "other"
+},
+{
+"q": "How many years of total experience do you have?",
+"o": [
+"Less than 2 Years",
+"1-3 Years",
+"3-5 Years",
+"5-7 Years"
+],
+"i": "years_experience"
+},
+{
+"q": "What is your relevant experience as a Product Manager?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have hands-on Product Management experience owning SIEM/SOAR products or building threat detection, incident response, and response automation capabilities, including automation foundations evolving towards agentic response and more integrated security operations experiences?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What is your current CTC?",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "What is your expected CTC?",
+"o": [],
+"i": "salary"
+},
+{
+"q": "What is your Notice Period?",
+"o": [
+"Immediate",
+"15 Days",
+"30 Days",
+"45 Days"
+],
+"i": "start_date"
+},
+{
+"q": "Are you open to Noida/Bengaluru work location?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "If yes, will you now or in the future require employer sponsorship for visa status (e.g., nonimmigrant status such as H-1B, TN, O-1, etc.) to obtain or continue your work authorization in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "What is your Legal Name?",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Please Review the NDA and indicate your agreement by typing your full name below",
+"o": [],
+"i": "other"
+},
+{
+"q": "How many years of work experience do you have?",
+"o": [
+"0 - 1 Years",
+"1 - 2 Years",
+"2 - 3 Years",
+"3 - 4 Years"
+],
+"i": "years_experience"
+},
+{
+"q": "I acknowledge that I have read Rubrik’s Candidate Privacy Notice and understand that the information I submit as part of this application will be used in accordance with this policy.",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "What is your current job title?",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "What is the name of your current employer?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Are you currently or have you ever been employed by Rubrik or contracted to provide services to Rubrik?",
+"o": [
+"I have never been employed by Rubrik or contracted to provide services to Rubrik",
+"I am currently a full/part-time employee for Rubrik",
+"I am a currently a contractor for Rubrik",
+"I was previously a full/part-time employee for Rubrik"
+],
+"i": "prev_employed"
+},
+{
+"q": "Will you now or in the future require sponsorship for an employment visa?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you previously worked for Everpure (formerly Pure Storage)?",
+"o": [
+"No",
+"Yes",
+"Current Contractor",
+"Former Contractor"
+],
+"i": "prev_employed"
+},
+{
+"q": "Who is your current (or most recent) employer?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "What is your current (or most recent) title?",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Personal Information Policy",
+"o": [
+"Acknowledge/Confirm"
+],
+"i": "consent"
+},
+{
+"q": "Does the deemed export rule affect your employment by Everpure?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you authorized to work in the country you are applying to work in?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require sponsorship for employment visa status?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Where do you currently reside?",
+"o": [
+"Alabama",
+"Alaska",
+"Arizona",
+"Arizona - Phoenix Metro"
+],
+"i": "state"
+},
+{
+"q": "Please be aware that this position is based out of our Los Angeles office and will require up to 3 days per week in-office attendance. Are you currently located in the Los Angeles area and willing to come in to the office on the required days?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "If you answered \"no\" to the previous question, do you have plans to relocate to the Los Angeles area?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "This role will require you to work hybrid (Tuesday-Thursday) in our Dallas office. Can you commit to that schedule?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Please note that this a fully remote role with a strong preference for candidates based in Minneapolis, MN. Are you currently based in the Minneapolis area?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "If you answered \"no\" to the previous question, do you have plans to relocate to the Minneapolis, MN area?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Are you legally authorized to work in the United States for any US employer now and in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Will you now or in the future require sponsorship for employment in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Can you provide verification of both your identity and authorization to work in the United States, to the extent required by law?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you an alien who has been admitted to the United States under a nonimmigrant visa? (i.e. H-1B, TN, F1)",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you under indictment or information in any court for a felony, or any other crime for which the judge could imprison you for more than one year, or are you a current member of the military who has been charged with violation(s) of the Uniform Code of Military Justice and whose charge(s) have been referred to a general court-martial?",
+"o": [
+"Yes",
+"No"
+],
+"i": "conviction"
+},
+{
+"q": "Have you ever been convicted in any court of a misdemeanor crime of domestic violence, or are you or have you ever been a member of the military and been convicted of a crime that included, as an element, the use of force against a person as identified in the instructions?",
+"o": [
+"Yes",
+"No"
+],
+"i": "conviction"
+},
+{
+"q": "Have you ever renounced your United States citizenship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "What city do you currently reside in?",
+"o": [],
+"i": "city"
+},
+{
+"q": "Are you comfortable with our hybrid in-office requirement?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Do you have experience directly advising product or technology teams on legal and regulatory risk associated with products, features, or technology offerings?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Based on the below information, would you meet the requirements for a deemed export license in order to access EAR - controlled technology?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you have any contractual obligations, agreements, relationships, or commitments to another person or entity that would impact, impede or interfere with your ability to join Axon?",
+"o": [
+"Yes",
+"No",
+"Maybe / Would like to discuss"
+],
+"i": "other"
+},
+{
+"q": "ACKNOWLEDGMENT OF RECEIPT AND REVIEW I acknowledge that I received a copy of Axon’s Prohibited Possessor Questionnaire (“Questionnaire”) and that I read it, understood it, and answered the questions truthfully and accurately. I understand that Axon has the maximum discretion permitted by law to interpret, administer, change, modify, or delete this Questionnaire at any time with or without notice. I understand that neither this Questionnaire nor any other communication by a recruiter, hiring manager, supervisor, manager, Axon’s People Operations, or any other Axon employee, whether oral or written, is intended in any way to create a contract of employment. I understand that Axon will keep this information secure and confidential and will not use any such information for any unlawful purpose or in any unlawful way. Finally, I again represent that all the information provided herein is truthful and accurate.",
+"o": [
+"Acknowledge"
+],
+"i": "consent"
+},
+{
+"q": "Are you a fugitive from justice?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you an alien illegally or unlawfully in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you an unlawful user of, or addicted to, marijuana or any depressant, stimulant, narcotic drug, or any other controlled substance?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you subject to a court order, including a Military Protection Order issued by a military judge or magistrate, restraining you from harassing, stalking, or threatening your child or an intimate partner or child of such partner?",
+"o": [
+"Yes",
+"No"
+],
+"i": "veteran"
+},
+{
+"q": "Federal Firearms Licensee Employee Accessor Questionnaire",
+"o": [
+"Acknowledge"
+],
+"i": "other"
+},
+{
+"q": "Have you ever been adjudicated as a mental defective OR have you ever been committed to a mental institution?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you ever been convicted in any court, including a military court, of a felony, or any other crime for which the judge could have imprisoned you for more than one year, even if you received a shorter sentence including probation?",
+"o": [
+"Yes",
+"No"
+],
+"i": "conviction"
+},
+{
+"q": "Have you ever been discharged from the Armed Forces under dishonorable conditions?",
+"o": [
+"Yes",
+"No"
+],
+"i": "veteran"
+},
+{
+"q": "Are you able to work onsite Tuesday-Friday at a listed Axon Hub (Locations listed in job description)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you legally authorized to work in Belgium for any Belgium employer now and in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you now or in the future require sponsorship for employment in Belgium?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Can you provide verification of both your identity and authorization to work in Belgium, to the extent required by law?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Do you speak fluent Dutch and English?",
+"o": [
+"Yes",
+"No"
+],
+"i": "language"
+},
+{
+"q": "This role requires a hybrid work schedule Tuesday - Friday in office, are you comfortable with that?",
+"o": [
+"Yes",
+"No"
+],
+"i": "onsite"
+},
+{
+"q": "Are you currently eligible to work in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Would you now or in future require visa sponsorship to be eligible to work in the United States?",
+"o": [
+"Yes, now",
+"Yes, in the future",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Are you 18 years of age or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "Please share your availability to work from Monday-Sunday and be as detailed as possible (more context the better!).",
+"o": [],
+"i": "other"
+},
+{
+"q": "How soon are you available to start working?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Are you 16 years of age or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "LinkedIn Profile (please write N/A if you do not have one)",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Will you require U.S. work authorization (e.g., visa sponsorship) now or at any point in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Have you previously worked at Glossier in any capacity (i.e. contractor, freelance, retail, corporate)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "How would you like to be addressed (e.g. your pronouns)?",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "I identify as transgender:",
+"o": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"i": "transgender"
+},
+{
+"q": "I identify my ethnicity as (mark all that apply):",
+"o": [
+"Alaskan Native / American Indian / Indigenous American / Native American",
+"Black / of African Descent",
+"East Asian (inclusive of Chinese, Japanese, Korean, Mongolian, Tibetan, and Taiwanese)",
+"Latinx"
+],
+"i": "race"
+},
+{
+"q": "This is a seasonal position with an expected duration of 90 days. Are you aware this is not a permanent role, and are you still interested in being considered? Please note: If permanent opportunities become available at the end of the seasonal period, you are welcome to apply and will be considered at that time.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you able to commit to a minimum of 8 hours per week, with an average of 20 to 25 hours scheduled per week (based on business needs)? Note: Part time employees are required to have full weekend and holiday availability with the addition of one week day availability.",
+"o": [
+"Yes",
+"N/A"
+],
+"i": "other"
+},
+{
+"q": "Are you able to work evening shifts (not overnight shifts)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you able to work weekends? Please note, both full-time and part-time employees are required to be able to work weekends.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you able to work holidays? Please note, both full-time and part-time employees are required to be able to work holidays.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are there any days you absolutely cannot work? Please highlight any partial availability (e.g., can work Mondays after 12pm).",
+"o": [],
+"i": "other"
+},
+{
+"q": "Tell us about your favorite food memory!",
+"o": [],
+"i": "other"
+},
+{
+"q": "How do you demonstrate leadership to your team?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Please tell us how you would describe great customer service.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Did one of our amazing employees refer you? If so, give them a shout out! Please let us know the name of the person that referred you.",
+"o": [],
+"i": "referral"
+},
+{
+"q": "What do you love about sweetgreen?",
+"o": [],
+"i": "other"
+},
+{
+"q": "This job requires you to be 18 years old or older. Are you 18 years or older?",
+"o": [
+"Yes",
+"No"
+],
+"i": "over_18"
+},
+{
+"q": "What is your desired salary?",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Are you a current sweetgreen employee?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Having a valid ServSafe/Food Handler Card is a required condition of employment. Do you currently have, or will you be able to obtain a ServSafe/Food Handler Card within 30 days of employment?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Have you ever worked for sweetgreen in the past?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "Federal law and our policies, as a condition of employment, require employees show proof of legal eligibility to work in the United States. Are you authorized to work in the United States?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Have you read and do you agree to the Application Arbitration Agreement linked below?",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "During the interview process, we may collect personal information, including the video recording itself (“sensory data”), your name and other identifiers, work experience and other employment-related information, as well as any other personal information you include in your recorded responses. You are free to block or cover your video camera: we only consider your oral responses. We’ll use this information to evaluate your application, to administer and improve the interview process, and for other recruiting-related purposes. We will also use artificial intelligence (“A.I.”) tools in assessing your fitness for the position by analyzing your responses to see how well you align with the key traits and other criteria listed in the job description. These tools are designed to help us administer and improve the interview process; however, people ultimately make hiring decisions. We will retain your personal information during the application process (or employment relationship, if you join our team) and thereafter, as permitted or required by applicable law. We don’t sell or disclose any applicant’s personal information for advertising purposes. California residents can find more information on how we collect and handle your personal information in our Privacy Notice for California Candidates.",
+"o": [
+"I consent to the video interview process and handling of my personal information described above."
+],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the country which you reside?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Will you require sponsorship to work in the country with which you reside now or in the future?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Please note that sponsorship is not allowed for this role. Also, if you are an international candidate, please confirm that your work authorization allows you to work as an independent contractor or your own business entity. Please confirm your knowledge of this by selecting 'Yes'.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Please note this role is a contract position. Contract roles are not eligible for benefits outside of the required, local statutory benefits (as applicable). Please confirm your knowledge of this by selecting 'Yes'.",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Are you considered a business entity?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Please select your country of residence",
+"o": [
+"Afghanistan",
+"Åland Islands",
+"Albania",
+"Algeria"
+],
+"i": "country"
+},
+{
+"q": "What is your time zone?",
+"o": [
+"UTC-12: Baker Island, Howland Island",
+"UTC-11: American Samoa, Niue",
+"UTC-10: Hawaii, Aleutian Islands",
+"UTC-9: Alaska"
+],
+"i": "time_zone"
+},
+{
+"q": "If you are based in the U.S. please provide your zipcode:",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Are you currently an active member or contributor to any of our communities?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "I understand that if my application proceeds to the final round, it will be subject to further review via a formal background check including employment verification before a final offer can be made, as appropriate under applicable law",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "I certify that the information in this application is true and correct to the best of my knowledge. I understand that providing false information is grounds for denial of employment, or termination of employment should I be hired. Please type your name to electronically sign this document.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "I understand that the following questions below are intended for U.S.-based applicants only and are voluntary.",
+"o": [
+"Yes",
+"No"
+],
+"i": "consent"
+},
+{
+"q": "Having read the job description, what do you see as the most interesting challenge of this role, and what would you be excited to contribute toward addressing it? Please respond in no more than 100 words.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you legally authorized to work in the country with which you reside?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "What high-scale data platform have you worked on that presented a unique challenge? How did you solve that challenge?",
+"o": [],
+"i": "other"
+},
+{
+"q": "How many direct reports have you managed in past roles? Describe your team setup.",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you been employed by Mozilla before?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "If referred by a current Mozilla employee, please tell us who.",
+"o": [],
+"i": "referral"
+},
+{
+"q": "If offered this position would you be able to fill the position in one of the countries listed on the job posting without relocation assistance from Mozilla?",
+"o": [
+"Yes",
+"No"
+],
+"i": "relocate"
+},
+{
+"q": "Are you authorized to work lawfully in the country to which you are applying for Mozilla?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "(Skip this question if you are applying to work in Canada or the UK). Do you now or in the future require sponsorship?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Applicant Privacy Notice",
+"o": [
+"Yes"
+],
+"i": "consent"
+},
+{
+"q": "This job posting is open in the United Kingdom, do you currently live in the United Kingdom?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Are you currently located in Netherlands?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "What is the programming language you use most in your professional work?",
+"o": [],
+"i": "other"
+},
+{
+"q": "How many years of professional software engineering experience do you have?",
+"o": [
+"Less than 3 years",
+"3–4 years",
+"5–7 years",
+"8+ years"
+],
+"i": "years_experience"
+},
+{
+"q": "Which statement best describes your Windows development experience?",
+"o": [
+"I have developed or maintained Windows desktop software using C++ and native Windows APIs or frameworks.",
+"I have developed Windows desktop software, primarily using other languages or frameworks.",
+"I have built cross-platform software and personally investigated or fixed Windows-specific issues.",
+"I use Windows as a development environment but have not worked on Windows-specific functionality."
+],
+"i": "state"
+},
+{
+"q": "Which operating systems have you developed or debugged desktop applications on using C or C++?",
+"o": [
+"Windows",
+"macOS",
+"Linux",
+"None of the above"
+],
+"i": "other"
+},
+{
+"q": "Are you currently located in Germany?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "What are your strongest programming languages (what you use in your professional work)?",
+"o": [],
+"i": "other"
+},
+{
+"q": "This job posting is open in Belgium, do you currently live in Belgium?",
+"o": [
+"Yes",
+"No"
+],
+"i": "located_in"
+},
+{
+"q": "Do you have authorization to work in the United States without restriction?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "Please share a brief assessment of Today, Explained, in 3-4 paragraphs. What's working, what's missing, and how would you improve and expand it?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you currently employed by Vox Media?",
+"o": [
+"Yes",
+"No"
+],
+"i": "prev_employed"
+},
+{
+"q": "I identify my gender identity as:",
+"o": [
+"Female",
+"Male",
+"Non-binary",
+"Other gender"
+],
+"i": "gender"
+},
+{
+"q": "I identify my race or ethnicity as:",
+"o": [
+"Afro Latinx (a/e/o)",
+"Arab, Middle Eastern, or North African",
+"Asian or Asian American",
+"Black or African American"
+],
+"i": "race"
+},
+{
+"q": "Do you identify as a member of the LGBTQ+ community?",
+"o": [
+"Yes",
+"No",
+"Unsure",
+"I prefer not to disclose"
+],
+"i": "orientation"
+},
+{
+"q": "Do you identify as a veteran?",
+"o": [
+"Yes",
+"No",
+"I prefer not to disclose"
+],
+"i": "veteran"
+},
+{
+"q": "Do you identify as a person living with a disability?",
+"o": [
+"Yes",
+"No",
+"I prefer not to disclose"
+],
+"i": "disability"
+},
+{
+"q": "Which of our networks and/or verticals are most interesting to you?",
+"o": [
+"Analytics",
+"Curbed",
+"Design",
+"Eater"
+],
+"i": "other"
+},
+{
+"q": "What type of employment are you interested in?",
+"o": [
+"Permanent",
+"Temporary",
+"Both"
+],
+"i": "employment_type"
+},
+{
+"q": "Are you interested in contract opportunities with us?",
+"o": [
+"Yes",
+"No"
+],
+"i": "other"
+},
+{
+"q": "Vox Media does not currently operate in certain states and therefore is unable to consider remote candidates who primarily reside or are physically based in those states (restricted states vary from time to time). Please indicate the state where you intend to perform work for the company.",
+"o": [
+"Alabama",
+"Alaska",
+"Arizona",
+"Arkansas"
+],
+"i": "other"
+},
+{
+"q": "Privacy Notice",
+"o": [
+"I agree"
+],
+"i": "consent"
+},
+{
+"q": "Will you now or in the future require sponsorship for employment status (for example, H-1B visa status)?",
+"o": [
+"Yes",
+"No"
+],
+"i": "sponsorship"
+},
+{
+"q": "Do you have the present ability to work permanently in the U.S. for any U.S. employer?",
+"o": [
+"Yes",
+"No"
+],
+"i": "work_auth"
+},
+{
+"q": "What is your preferred name?",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Given name",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "First",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Forename",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Legal first name",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "firstName",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Your first name",
+"o": [],
+"i": "first_name"
+},
+{
+"q": "Surname",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "Family name",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "Last",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "Legal last name",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "lastName",
+"o": [],
+"i": "last_name"
+},
+{
+"q": "Name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Full name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Your name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Full legal name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Name (first and last)",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Candidate name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Applicant name",
+"o": [],
+"i": "full_name"
+},
+{
+"q": "Preferred name",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Preferred first name",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "What name do you go by?",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Nickname",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "What should we call you?",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Name you prefer to be called",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Preferred full name",
+"o": [],
+"i": "preferred_name"
+},
+{
+"q": "Email address",
+"o": [],
+"i": "email"
+},
+{
+"q": "E-mail",
+"o": [],
+"i": "email"
+},
+{
+"q": "Your email",
+"o": [],
+"i": "email"
+},
+{
+"q": "Contact email",
+"o": [],
+"i": "email"
+},
+{
+"q": "Confirm email",
+"o": [],
+"i": "email"
+},
+{
+"q": "Phone number",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Mobile number",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Cell phone",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Telephone",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Contact number",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Mobile phone",
+"o": [],
+"i": "phone"
+},
+{
+"q": "Street address",
+"o": [],
+"i": "address"
+},
+{
+"q": "Address",
+"o": [],
+"i": "address"
+},
+{
+"q": "Address line 1",
+"o": [],
+"i": "address"
+},
+{
+"q": "Mailing address",
+"o": [],
+"i": "address"
+},
+{
+"q": "Home address",
+"o": [],
+"i": "address"
+},
+{
+"q": "Residential address",
+"o": [],
+"i": "address"
+},
+{
+"q": "City",
+"o": [],
+"i": "city"
+},
+{
+"q": "City of residence",
+"o": [],
+"i": "city"
+},
+{
+"q": "Town/City",
+"o": [],
+"i": "city"
+},
+{
+"q": "What city do you live in?",
+"o": [],
+"i": "city"
+},
+{
+"q": "Current city",
+"o": [],
+"i": "city"
+},
+{
+"q": "State",
+"o": [],
+"i": "state"
+},
+{
+"q": "Province",
+"o": [],
+"i": "state"
+},
+{
+"q": "State/Province",
+"o": [],
+"i": "state"
+},
+{
+"q": "Region",
+"o": [],
+"i": "state"
+},
+{
+"q": "What state do you live in?",
+"o": [],
+"i": "state"
+},
+{
+"q": "Which state are you in?",
+"o": [],
+"i": "state"
+},
+{
+"q": "Zip code",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Postal code",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Postcode",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Zip",
+"o": [],
+"i": "zip"
+},
+{
+"q": "ZIP/Postal",
+"o": [],
+"i": "zip"
+},
+{
+"q": "Country",
+"o": [],
+"i": "country"
+},
+{
+"q": "Country of residence",
+"o": [],
+"i": "country"
+},
+{
+"q": "What country do you live in?",
+"o": [],
+"i": "country"
+},
+{
+"q": "Which country are you based in?",
+"o": [],
+"i": "country"
+},
+{
+"q": "Country/Region",
+"o": [],
+"i": "country"
+},
+{
+"q": "Location",
+"o": [],
+"i": "location"
+},
+{
+"q": "Current location",
+"o": [],
+"i": "location"
+},
+{
+"q": "Location (City)",
+"o": [],
+"i": "location"
+},
+{
+"q": "City, State",
+"o": [],
+"i": "location"
+},
+{
+"q": "Where are you based?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Where do you live?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Where are you located?",
+"o": [],
+"i": "location"
+},
+{
+"q": "Current city and state",
+"o": [],
+"i": "location"
+},
+{
+"q": "Please list your current city and country",
+"o": [],
+"i": "location"
+},
+{
+"q": "LinkedIn",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "LinkedIn URL",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Linkedin profile link",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "Link to your LinkedIn",
+"o": [],
+"i": "linkedin"
+},
+{
+"q": "GitHub",
+"o": [],
+"i": "github"
+},
+{
+"q": "GitHub URL",
+"o": [],
+"i": "github"
+},
+{
+"q": "GitHub profile",
+"o": [],
+"i": "github"
+},
+{
+"q": "Github username or link",
+"o": [],
+"i": "github"
+},
+{
+"q": "Website",
+"o": [],
+"i": "website"
+},
+{
+"q": "Portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "Portfolio URL",
+"o": [],
+"i": "website"
+},
+{
+"q": "Personal website",
+"o": [],
+"i": "website"
+},
+{
+"q": "Link to portfolio",
+"o": [],
+"i": "website"
+},
+{
+"q": "Blog or personal site",
+"o": [],
+"i": "website"
+},
+{
+"q": "Portfolio link or work samples",
+"o": [],
+"i": "website"
+},
+{
+"q": "Other website",
+"o": [],
+"i": "website"
+},
+{
+"q": "Resume",
+"o": [],
+"i": "resume"
+},
+{
+"q": "CV",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Resume/CV",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Upload your resume",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Attach resume",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Curriculum vitae",
+"o": [],
+"i": "resume"
+},
+{
+"q": "Cover letter",
+"o": [],
+"i": "cover_letter"
+},
+{
+"q": "Upload cover letter",
+"o": [],
+"i": "cover_letter"
+},
+{
+"q": "Attach a cover letter",
+"o": [],
+"i": "cover_letter"
+},
+{
+"q": "Letter of motivation",
+"o": [],
+"i": "cover_letter"
+},
+{
+"q": "Current company",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Current employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Most recent employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Company name",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Who do you work for now?",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Present or last employer",
+"o": [],
+"i": "current_company"
+},
+{
+"q": "Current title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Job title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Most recent job title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Current role title",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "Your current position",
+"o": [],
+"i": "current_title"
+},
+{
+"q": "School",
+"o": [],
+"i": "school"
+},
+{
+"q": "University",
+"o": [],
+"i": "school"
+},
+{
+"q": "College or university",
+"o": [],
+"i": "school"
+},
+{
+"q": "Name of school",
+"o": [],
+"i": "school"
+},
+{
+"q": "Which university do you attend?",
+"o": [],
+"i": "school"
+},
+{
+"q": "Most recent school attended",
+"o": [],
+"i": "school"
+},
+{
+"q": "Educational institution",
+"o": [],
+"i": "school"
+},
+{
+"q": "Which school did you last attend?",
+"o": [],
+"i": "school"
+},
+{
+"q": "Degree",
+"o": [],
+"i": "degree"
+},
+{
+"q": "Highest degree obtained",
+"o": [],
+"i": "degree"
+},
+{
+"q": "Highest level of education",
+"o": [],
+"i": "degree"
+},
+{
+"q": "Level of education completed",
+"o": [],
+"i": "degree"
+},
+{
+"q": "What is your highest degree?",
+"o": [],
+"i": "degree"
+},
+{
+"q": "Degree type",
+"o": [],
+"i": "degree"
+},
+{
+"q": "Major",
+"o": [],
+"i": "major"
+},
+{
+"q": "Field of study",
+"o": [],
+"i": "major"
+},
+{
+"q": "Discipline",
+"o": [],
+"i": "major"
+},
+{
+"q": "Area of study",
+"o": [],
+"i": "major"
+},
+{
+"q": "What was your major?",
+"o": [],
+"i": "major"
+},
+{
+"q": "Course of study",
+"o": [],
+"i": "major"
+},
+{
+"q": "Major/minor",
+"o": [],
+"i": "major"
+},
+{
+"q": "GPA",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "Cumulative GPA",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "What is your GPA?",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "Undergraduate GPA",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "Grade point average",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "GPA (Undergrad)",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "GPA out of 4.0",
+"o": [],
+"i": "gpa"
+},
+{
+"q": "Graduation date",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Expected graduation date",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Graduation year",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "When do you graduate?",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Anticipated graduation (month/year)",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Year degree was awarded",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "What year did you complete your degree?",
+"o": [],
+"i": "grad_date"
+},
+{
+"q": "Desired salary",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Salary expectations",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Expected compensation",
+"o": [],
+"i": "salary"
+},
+{
+"q": "What are your salary requirements?",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Desired pay rate",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Target compensation",
+"o": [],
+"i": "salary"
+},
+{
+"q": "What base salary are you looking for?",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Expected salary range",
+"o": [],
+"i": "salary"
+},
+{
+"q": "Earliest start date",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "When can you start?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Available start date",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "What is your notice period?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "How soon can you start?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Notice period",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "How much notice do you need to give?",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Date available",
+"o": [],
+"i": "start_date"
+},
+{
+"q": "Are you willing to relocate?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Are you open to relocation?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Would you relocate for this role?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Are you based in or willing to move to this city?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Do you live in or would you relocate to the job location?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "If not local, would you consider relocating?",
+"o": [],
+"i": "relocate"
+},
+{
+"q": "Are you willing to travel?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "Can you travel up to 25% of the time?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "Are you comfortable with travel for this role?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "This role requires 50% travel. Is that acceptable?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "How much are you willing to travel?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "Are you able to travel to client sites?",
+"o": [],
+"i": "travel"
+},
+{
+"q": "Referred by",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Who referred you?",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Referral name",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Name of the employee who referred you",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Were you referred by an employee?",
+"o": [],
+"i": "referral"
+},
+{
+"q": "If you were referred, please give the employee's name",
+"o": [],
+"i": "referral"
+},
+{
+"q": "Have you applied here before?",
+"o": [],
+"i": "prev_applied"
+},
+{
+"q": "Have you previously applied to our company?",
+"o": [],
+"i": "prev_applied"
+},
+{
+"q": "Have you interviewed with us before?",
+"o": [],
+"i": "prev_applied"
+},
+{
+"q": "Have you ever applied for a job with us?",
+"o": [],
+"i": "prev_applied"
+},
+{
+"q": "Have you ever worked here before?",
+"o": [],
+"i": "prev_employed"
+},
+{
+"q": "Are you a former employee?",
+"o": [],
+"i": "prev_employed"
+},
+{
+"q": "Are you a current employee of this company?",
+"o": [],
+"i": "prev_employed"
+},
+{
+"q": "Have you worked for us before, as an employee or contractor?",
+"o": [],
+"i": "prev_employed"
+},
+{
+"q": "Employment history with our company",
+"o": [],
+"i": "prev_employed"
+},
+{
+"q": "Years of experience",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years of experience do you have?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years have you worked with Python?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "Total years of professional experience",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years of relevant experience do you have?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years experience using Kubernetes?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "How many years of sales experience do you have?",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "Years of management experience",
+"o": [],
+"i": "years_experience"
+},
+{
+"q": "What languages do you speak?",
+"o": [],
+"i": "language"
+},
+{
+"q": "Are you fluent in Spanish?",
+"o": [],
+"i": "language"
+},
+{
+"q": "Language proficiency",
+"o": [],
+"i": "language"
+},
+{
+"q": "Rate your English proficiency",
+"o": [],
+"i": "language"
+},
+{
+"q": "Languages spoken",
+"o": [],
+"i": "language"
+},
+{
+"q": "Do you speak Mandarin?",
+"o": [],
+"i": "language"
+},
+{
+"q": "List any languages other than English you speak",
+"o": [],
+"i": "language"
+},
+{
+"q": "Do you have the right to work in this country?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Are you eligible to work in the United States?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Are you legally permitted to work in Canada?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Do you have legal authorization to work here?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Do you have unrestricted right to work in the US?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Right to work in the UK",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Do you hold valid work authorization?",
+"o": [],
+"i": "work_auth"
+},
+{
+"q": "Do you need a visa?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Will you need us to sponsor a visa?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Do you require a work permit to work here?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Will you need immigration support now or in the future?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Do you need H-1B sponsorship?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Would you need the company to file an immigration petition for you?",
+"o": [],
+"i": "sponsorship"
+},
+{
+"q": "Are you 18 or over?",
+"o": [],
+"i": "over_18"
+},
+{
+"q": "Are you at least 18?",
+"o": [],
+"i": "over_18"
+},
+{
+"q": "Are you of legal working age (18+)?",
+"o": [],
+"i": "over_18"
+},
+{
+"q": "Hispanic or Latino?",
+"o": [],
+"i": "hispanic"
+},
+{
+"q": "Are you Hispanic or Latino?",
+"o": [],
+"i": "hispanic"
+},
+{
+"q": "Hispanic/Latinx ethnicity",
+"o": [],
+"i": "hispanic"
+},
+{
+"q": "Do you identify as Hispanic or Latino?",
+"o": [],
+"i": "hispanic"
+},
+{
+"q": "Are you of Hispanic, Latino or Spanish origin?",
+"o": [],
+"i": "hispanic"
+},
+{
+"q": "Are you a veteran?",
+"o": [],
+"i": "veteran"
+},
+{
+"q": "Protected veteran status",
+"o": [],
+"i": "veteran"
+},
+{
+"q": "Have you served in the military?",
+"o": [],
+"i": "veteran"
+},
+{
+"q": "Military service",
+"o": [],
+"i": "veteran"
+},
+{
+"q": "Do you identify as a protected veteran?",
+"o": [],
+"i": "veteran"
+},
+{
+"q": "Disability status",
+"o": [],
+"i": "disability"
+},
+{
+"q": "Do you have a disability?",
+"o": [],
+"i": "disability"
+},
+{
+"q": "Voluntary self-identification of disability",
+"o": [],
+"i": "disability"
+},
+{
+"q": "Do you identify as having a disability?",
+"o": [],
+"i": "disability"
+},
+{
+"q": "Do you identify as transgender?",
+"o": [],
+"i": "transgender"
+},
+{
+"q": "Transgender status",
+"o": [],
+"i": "transgender"
+},
+{
+"q": "Are you transgender?",
+"o": [],
+"i": "transgender"
+},
+{
+"q": "Do you have a transgender history?",
+"o": [],
+"i": "transgender"
+},
+{
+"q": "Gender",
+"o": [],
+"i": "gender"
+},
+{
+"q": "Sex",
+"o": [],
+"i": "gender"
+},
+{
+"q": "What is your gender?",
+"o": [],
+"i": "gender"
+},
+{
+"q": "Gender identity",
+"o": [],
+"i": "gender"
+},
+{
+"q": "Pronouns",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Your pronouns",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Which pronouns do you use?",
+"o": [],
+"i": "pronouns"
+},
+{
+"q": "Sexual orientation",
+"o": [],
+"i": "orientation"
+},
+{
+"q": "What is your sexual orientation?",
+"o": [],
+"i": "orientation"
+},
+{
+"q": "Are you a member of the LGBTQ+ community?",
+"o": [],
+"i": "orientation"
+},
+{
+"q": "Are you located in California?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Do you live in the United States?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Are you based in London?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Do you live within commuting distance of our office?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Are you a resident of New York?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Do you currently live in one of these states?",
+"o": [],
+"i": "located_in"
+},
+{
+"q": "Can you work on site?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "Are you able to work from our office three days a week?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "Are you comfortable with a hybrid schedule?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "Are you willing to work in person?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "Can you commute to the office daily?",
+"o": [],
+"i": "onsite"
+},
+{
+"q": "I agree to the terms",
+"o": [],
+"i": "consent"
+},
+{
+"q": "I have read the privacy policy",
+"o": [],
+"i": "consent"
+},
+{
+"q": "I certify that my answers are true",
+"o": [],
+"i": "consent"
+},
+{
+"q": "Do you consent to receive text messages?",
+"o": [],
+"i": "consent"
+},
+{
+"q": "Do you consent to the interview being recorded?",
+"o": [],
+"i": "consent"
+},
+{
+"q": "May we keep your data on file for future roles?",
+"o": [],
+"i": "consent"
+},
+{
+"q": "Electronic signature agreement",
+"o": [],
+"i": "consent"
+},
+{
+"q": "Terms and conditions",
+"o": [],
+"i": "consent"
+},
+{
+"q": "What is your current salary?",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "Current compensation",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "If yes, please explain",
+"o": [],
+"i": "other"
+},
+{
+"q": "If so, please specify",
+"o": [],
+"i": "other"
+},
+{
+"q": "Please explain",
+"o": [],
+"i": "other"
+},
+{
+"q": "If you answered yes, give details",
+"o": [],
+"i": "other"
+},
+{
+"q": "Why do you want to work here?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Tell us about yourself",
+"o": [],
+"i": "other"
+},
+{
+"q": "Why are you interested in this role?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have at least 3 years of experience with Java?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have 5+ years of sales experience?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have experience with AWS?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you been convicted of a felony?",
+"o": [],
+"i": "conviction"
+},
+{
+"q": "Do you have a security clearance?",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Do you have any relatives who work here?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you bound by a non-compete agreement?",
+"o": [],
+"i": "noncompete"
+},
+{
+"q": "What is your citizenship?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a U.S. citizen?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Do you require relocation assistance?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you need an accommodation for the interview?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Can you perform the essential functions of the job?",
+"o": [],
+"i": "other"
+},
+{
+"q": "SAT score",
+"o": [],
+"i": "other"
+},
+{
+"q": "Password",
+"o": [],
+"i": "other"
+},
+{
+"q": "Portfolio password",
+"o": [],
+"i": "other"
+},
+{
+"q": "How do you pronounce your name?",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "May we contact your current employer?",
+"o": [],
+"i": "contact_employer"
+},
+{
+"q": "Describe a challenging project",
+"o": [],
+"i": "other"
+},
+{
+"q": "Date",
+"o": [],
+"i": "other"
+},
+{
+"q": "Signature",
+"o": [],
+"i": "other"
+},
+{
+"q": "Which office do you prefer?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What shift can you work?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Are you related to a current employee?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have a driver's license?",
+"o": [],
+"i": "driver_license"
+},
+{
+"q": "Emergency contact",
+"o": [],
+"i": "other"
+},
+{
+"q": "Reference name",
+"o": [],
+"i": "other"
+},
+{
+"q": "Reference phone number",
+"o": [],
+"i": "other"
+},
+{
+"q": "Manager's name",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you accept the listed salary range?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Desired location",
+"o": [],
+"i": "other"
+},
+{
+"q": "Anything else you would like to share?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you worked for one of our competitors?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Which programming languages do you know?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What type of employment are you interested in?",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Twitter",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "Are you currently employed?",
+"o": [],
+"i": "employed_now"
+},
+{
+"q": "Reason for leaving",
+"o": [],
+"i": "other"
+},
+{
+"q": "National ID number",
+"o": [],
+"i": "other"
+},
+{
+"q": "Social security number",
+"o": [],
+"i": "other"
+},
+{
+"q": "Date of birth",
+"o": [],
+"i": "other"
+},
+{
+"q": "Citizenship",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a citizen of the United States?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a US citizen?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "U.S. citizen?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Country of citizenship",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Nationality",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a U.S. citizen or permanent resident?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a lawful permanent resident of the United States?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Do you hold a green card?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Citizenship status",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a U.S. person as defined by export control regulations?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Which countries are you a citizen of?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Are you a Canadian citizen?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Do you hold US citizenship?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "What is your country of citizenship?",
+"o": [],
+"i": "citizenship"
+},
+{
+"q": "Security clearance",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Active security clearance",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "What level of security clearance do you hold?",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Do you currently hold a U.S. government clearance?",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Clearance level",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Do you have an active Secret or Top Secret clearance?",
+"o": [],
+"i": "clearance"
+},
+{
+"q": "Do you have a non-compete agreement?",
+"o": [],
+"i": "noncompete"
+},
+{
+"q": "Are you bound by any restrictive covenants?",
+"o": [],
+"i": "noncompete"
+},
+{
+"q": "Have you ever been convicted of a crime?",
+"o": [],
+"i": "conviction"
+},
+{
+"q": "Do you have a criminal record?",
+"o": [],
+"i": "conviction"
+},
+{
+"q": "Have you been convicted of a felony or misdemeanor?",
+"o": [],
+"i": "conviction"
+},
+{
+"q": "Criminal history",
+"o": [],
+"i": "conviction"
+},
+{
+"q": "Do you have a valid driver's license?",
+"o": [],
+"i": "driver_license"
+},
+{
+"q": "Do you hold a current driving licence?",
+"o": [],
+"i": "driver_license"
+},
+{
+"q": "Driver's license",
+"o": [],
+"i": "driver_license"
+},
+{
+"q": "Do you possess a valid driver license?",
+"o": [],
+"i": "driver_license"
+},
+{
+"q": "Are you currently working?",
+"o": [],
+"i": "employed_now"
+},
+{
+"q": "Are you employed at present?",
+"o": [],
+"i": "employed_now"
+},
+{
+"q": "Current employment status",
+"o": [],
+"i": "employed_now"
+},
+{
+"q": "Do you currently have a job?",
+"o": [],
+"i": "employed_now"
+},
+{
+"q": "Can we contact your present employer?",
+"o": [],
+"i": "contact_employer"
+},
+{
+"q": "May we reach out to your current employer?",
+"o": [],
+"i": "contact_employer"
+},
+{
+"q": "Permission to contact current employer",
+"o": [],
+"i": "contact_employer"
+},
+{
+"q": "Current salary",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "Current base pay",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "What is your present compensation?",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "How much do you currently earn?",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "Current annual salary",
+"o": [],
+"i": "current_salary"
+},
+{
+"q": "Employment type",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Desired job type",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Are you looking for full-time or part-time work?",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Preferred employment type",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Full-time, part-time or contract?",
+"o": [],
+"i": "employment_type"
+},
+{
+"q": "Time zone",
+"o": [],
+"i": "time_zone"
+},
+{
+"q": "What time zone are you in?",
+"o": [],
+"i": "time_zone"
+},
+{
+"q": "Your timezone",
+"o": [],
+"i": "time_zone"
+},
+{
+"q": "Which time zone do you work in?",
+"o": [],
+"i": "time_zone"
+},
+{
+"q": "Name pronunciation",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "Phonetic spelling of your name",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "How is your name pronounced?",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "Pronunciation of name",
+"o": [],
+"i": "pronunciation"
+},
+{
+"q": "Twitter URL",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "Twitter profile",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "X (Twitter) handle",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "Twitter / X link",
+"o": [],
+"i": "twitter"
+},
+{
+"q": "Have you ever renounced your citizenship?",
+"o": [],
+"i": "other"
+},
+{
+"q": "What countries have you visited?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Which clearance can you obtain?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have a professional license?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Can you work across time zones?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Have you worked for the federal government?",
+"o": [],
+"i": "other"
+},
+{
+"q": "Do you have a relative in government?",
+"o": [],
+"i": "other"
+}
+]

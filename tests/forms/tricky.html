@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>Tricky</title><h1>Analyst</h1><form>
+<div class=field><label for=email>Email*</label><input id=email required></div>
+<div class=field><label for=pay>Salary expectations*</label><input id=pay type=number required></div>
+<div class=field><label for=extra>Do you have a portfolio to share?*</label><select id=extra required><option value="">Select</option><option>Yes</option><option>No</option></select></div>
+<div id=more></div>
+<fieldset><label><input type=checkbox name=terms required> I agree to the terms</label><label><input type=checkbox name=news> I agree to receive news</label></fieldset>
+<p class=error-hint>Fields marked * are required</p>
+<button type=button onclick="setTimeout(()=>document.body.innerHTML='<h1>Application submitted</h1>',3500)">Submit application</button></form>
+<script>extra.onchange=()=>more.innerHTML=extra.value=='Yes'?'<div class=field><label for=link>Describe the portfolio*</label><input id=link required></div>':''</script>

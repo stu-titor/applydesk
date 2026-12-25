@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf-8><title>Engineer</title>
+<script type="application/ld+json">{"@type":"JobPosting","title":"Platform Engineer","hiringOrganization":{"name":"Acme"},"jobLocation":{"address":{"addressLocality":"Austin","addressRegion":"TX"}}}</script>
+<style>.menu{border:1px solid;max-height:120px;overflow:auto}.hp{position:absolute;left:-5000px}</style>
+<h1>Platform Engineer</h1><p>Thank you for your interest in Acme.</p>
+<form id=f>
+<div class=field-wrapper><label for=first_name>First Name*</label><input id=first_name aria-required=true></div>
+<div class=field-wrapper><label for=last_name>Last Name*</label><input id=last_name aria-required=true></div>
+<div class=field-wrapper><label for=email>Email*</label><input id=email aria-required=true></div>
+<div class=field-wrapper><label for=phone>Phone*</label><input type=tel id=phone aria-required=true></div>
+<div class=hp><label for=fax>Email confirm</label><input id=fax></div>
+<div class=field-wrapper><div>Resume/CV*</div><label for=resume style="width:60px;display:block">Attach</label><input type=file id=resume aria-required=true style="opacity:0;width:1px;height:1px;position:absolute"></div>
+<div class=cb data-id=auth data-req=1 data-label="Are you legally authorized to work in the United States?" data-opts="Yes|No"></div>
+<div class=cb data-id=visa data-req=1 data-label="Will you now or in the future require sponsorship to work in the United States?" data-opts="Yes|No"></div>
+<div class=cb data-id=state data-req=1 data-label="Which U.S. state do you live in?" data-opts="Arkansas|Kansas|Texas|West Virginia|Virginia"></div>
+<div class=cb data-id=priv data-req=1 data-label="I acknowledge the candidate privacy notice" data-opts="I acknowledge"></div>
+<div class=cb data-id=gender data-label="Gender" data-opts="Male|Female|Decline To Self Identify"></div>
+<div class=cb data-id=refer data-req=1 data-label="Have you ever worked for Acme before?" data-opts="Yes|No"></div>
+<div class=field-wrapper><label for=why>Why do you want to work at Acme?*</label><textarea id=why aria-required=true></textarea></div>
+<div class=cb data-id=country data-req=1 data-label="Country" data-opts="Canada +1|United States +1|Uruguay +598"></div>
+<div class=cb data-id=school data-req=1 data-lazy=1 data-label="School" data-opts="Abilene Christian University|University of Texas - Austin|University of Texas - Dallas"></div>
+<div id=more></div>
+<button type=submit>Submit application</button></form>
+<script>
+const val={};
+document.querySelectorAll('.cb').forEach(d=>{const o=d.dataset.opts.split('|'),id=d.dataset.id;
+ d.className='field-wrapper';d.innerHTML=`<div class="select-shell"><label id="${id}-l" for="${id}">${d.dataset.label}${d.dataset.req?'*':''}</label><div class="select__control"><span class="select__single-value"></span><input id="${id}" role=combobox aria-autocomplete=list aria-labelledby="${id}-l" ${d.dataset.req?'aria-required=true':''} autocomplete=off></div></div>`;
+ const i=d.querySelector('input'),sv=d.querySelector('span');let m;
+ const close=()=>{if(m)m.remove();m=null;i.removeAttribute('aria-controls')};
+ const open=()=>{close();m=document.createElement('div');m.className='menu';m.id=id+'-lb';m.setAttribute('role','listbox');i.setAttribute('aria-controls',m.id);
+  (d.dataset.lazy&&!i.value?o.slice(0,1):o).filter(x=>x.toLowerCase().includes(i.value.toLowerCase())).forEach(x=>{const e=document.createElement('div');e.setAttribute('role','option');e.textContent=x;e.onmousedown=v=>v.preventDefault();e.onclick=()=>{val[id]=x;sv.textContent=x.replace(/^.* (?=\+)/,'');i.value='';i.style.opacity=0;close();if(id=='refer')more.innerHTML='<div class=field-wrapper><label for=team>Which team interests you most?*</label><input id=team aria-required=true></div>'};m.append(e)});document.body.append(m)};
+ i.onmousedown=()=>open();i.oninput=open;i.onkeydown=e=>{if(e.key=='Escape')close();if(e.key=='Backspace'&&!i.value){delete val[id];sv.textContent=''}};i.onblur=()=>{i.value='';close()}});
+document.getElementById('resume').onchange=()=>setTimeout(()=>{first_name.value='PARSED WRONG'},300);
+f.onsubmit=e=>{e.preventDefault();const d={...val};document.querySelectorAll('input:not([role]):not([type=file]),textarea').forEach(x=>d[x.id]=x.value);d.resume=(document.getElementById('resume').files[0]||{}).name;
+ fetch('/submit',{method:'POST',body:JSON.stringify(d)}).then(()=>{document.body.innerHTML='<h1>Thank you for applying</h1>'})}
+</script>

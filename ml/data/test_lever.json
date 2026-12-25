@@ -1,0 +1,1605 @@
+[
+{
+"company": "palantir",
+"label": "Full name",
+"type": "text",
+"options": [],
+"intent": "full_name"
+},
+{
+"company": "palantir",
+"label": "Portfolio URL",
+"type": "text",
+"options": [],
+"intent": "website"
+},
+{
+"company": "palantir",
+"label": "Language Skill(s) (Check all that apply)",
+"type": "text",
+"options": [],
+"intent": "language"
+},
+{
+"company": "palantir",
+"label": "Preferred Name | What would you like us to call you?",
+"type": "text",
+"options": [],
+"intent": "preferred_name"
+},
+{
+"company": "palantir",
+"label": "Name Pronunciation | How do you pronounce your name?",
+"type": "text",
+"options": [],
+"intent": "pronunciation"
+},
+{
+"company": "palantir",
+"label": "Are you legally authorized to work in the country for which you are applying?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "palantir",
+"label": "Will you now or in the future require sponsorship for employment visa status (e.g., H-1B, etc.)?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "palantir",
+"label": "Which university are you currently attending or did you last attend? Please select \"Other (School Not Listed)\" if your school is not listed.",
+"type": "text",
+"options": [],
+"intent": "school"
+},
+{
+"company": "palantir",
+"label": "Please tell us how you heard about this opportunity.",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "palantir",
+"label": "What has been your favorite project or proudest accomplishment? Why?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "palantir",
+"label": "Why do you want to work at Palantir?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "palantir",
+"label": "As part of our interview process, we may use AI notetakers to transcribe conversations for accuracy and efficiency. Please see our candidate privacy policy for more information on how we process your data. Your decision to opt in or out of this tooling will not impact your candidacy.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "palantir",
+"label": "Are you a Singapore citizen?",
+"type": "text",
+"options": [],
+"intent": "citizenship"
+},
+{
+"company": "palantir",
+"label": "Are you a Singapore permanent resident?",
+"type": "text",
+"options": [],
+"intent": "citizenship"
+},
+{
+"company": "palantir",
+"label": "Name",
+"type": "text",
+"options": [],
+"intent": "full_name"
+},
+{
+"company": "palantir",
+"label": "Date",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "palantir",
+"label": "Do you currently hold an active US security clearance?",
+"type": "text",
+"options": [],
+"intent": "clearance"
+},
+{
+"company": "palantir",
+"label": "Are you eligible to obtain the security clearance specified in the job description? Please see https://state.gov/security-clearances for further details on security clearance requirements.",
+"type": "text",
+"options": [],
+"intent": "clearance"
+},
+{
+"company": "palantir",
+"label": "Are you actively interviewing? If so, please share what stage you are in with your other considerations, as well as your ideal timeline to have a final decision made.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "palantir",
+"label": "Do you actively hold a clearance? Are you interested / eligible to pursue upper levels of clearance?",
+"type": "text",
+"options": [],
+"intent": "clearance"
+},
+{
+"company": "palantir",
+"label": "Are you supportive of the travel % advertised on the mentioned role posting you are applying to?",
+"type": "text",
+"options": [],
+"intent": "travel"
+},
+{
+"company": "palantir",
+"label": "Do you currently reside in the location of the role you are applying to? If not, are you open to relocation?",
+"type": "text",
+"options": [],
+"intent": "relocate"
+},
+{
+"company": "palantir",
+"label": "Do you have interest in relocating to one of the locations under the ‘IndoPacific’ section of our careers page in the next 3-5 years? If so, which locations would you prioritize? (Please see https://www.palantir.com/careers/)",
+"type": "text",
+"options": [],
+"intent": "relocate"
+},
+{
+"company": "palantir",
+"label": "Are you comfortable with the compensation range advertised on the role posting?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "palantir",
+"label": "Are you supportive of frequent business travel to international locations in Europe or the IndoPacific?",
+"type": "text",
+"options": [],
+"intent": "travel"
+},
+{
+"company": "palantir",
+"label": "Please share my resume and contact information with external Palantir partners for job seeking purposes.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "palantir",
+"label": "Are you a resident of California?",
+"type": "text",
+"options": [],
+"intent": "located_in"
+},
+{
+"company": "binance",
+"label": "Which location are you applying for?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "binance",
+"label": "LinkedIn account or any other links URL",
+"type": "text",
+"options": [],
+"intent": "linkedin"
+},
+{
+"company": "binance",
+"label": "What is your nationality?",
+"type": "text",
+"options": [],
+"intent": "citizenship"
+},
+{
+"company": "binance",
+"label": "How did you hear about our job opening? Please select one of the following options:",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "binance",
+"label": "Language 1",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "binance",
+"label": "Language 2",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "binance",
+"label": "Language 3",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "zoox",
+"label": "What is your preferred first name and last name? If your legal first and last name is your preferred name, you do not need to respond.",
+"type": "text",
+"options": [],
+"intent": "preferred_name"
+},
+{
+"company": "zoox",
+"label": "Export Control and Compliance: For the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+"type": "text",
+"options": [],
+"intent": "citizenship"
+},
+{
+"company": "zoox",
+"label": "Sponsorship: Do you require sponsorship, or will you require sponsorship in the future for employment authorization in the United States?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "zoox",
+"label": "If you attended an on-campus or virtual event, which did you attend?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "zoox",
+"label": "Export Control & Compliance: for the sole purpose of determining export licensing requirements, please list any countries of which you are a citizen or legal permanent resident, and when you obtained such status.",
+"type": "text",
+"options": [],
+"intent": "citizenship"
+},
+{
+"company": "zoox",
+"label": "Which school do you attend?",
+"type": "text",
+"options": [],
+"intent": "school"
+},
+{
+"company": "zoox",
+"label": "When are you graduating? Please list the full month and year (e.g. December 2025).",
+"type": "text",
+"options": [],
+"intent": "grad_date"
+},
+{
+"company": "matchgroup",
+"label": "Where did you first hear about this job?",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "matchgroup",
+"label": "Will you require a reasonable accommodation to complete the hiring process which may include technical testing, virtual and in-person style interviews?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "matchgroup",
+"label": "Are you located in the NYC area?",
+"type": "text",
+"options": [],
+"intent": "located_in"
+},
+{
+"company": "matchgroup",
+"label": "If you answered no to the above question, are you open to relocating?",
+"type": "text",
+"options": [],
+"intent": "relocate"
+},
+{
+"company": "matchgroup",
+"label": "Are you willing to come into the NYC office during the week (3 days) according to our hybrid policy?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "matchgroup",
+"label": "Will you now or in the future require our company to file a petition or application for employment - based immigration status on your behalf to begin or continue employment with our company? If you currently have nonimmigrant status, for example F-1 or H-1, your answer to this question should be \"yes.\"",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "matchgroup",
+"label": "I identify my ethnicity as",
+"type": "text",
+"options": [],
+"intent": "race"
+},
+{
+"company": "matchgroup",
+"label": "What gender do you most closely identify as?",
+"type": "text",
+"options": [],
+"intent": "gender"
+},
+{
+"company": "matchgroup",
+"label": "Do you identify as part of the LGBTQIA+ community?",
+"type": "text",
+"options": [],
+"intent": "orientation"
+},
+{
+"company": "matchgroup",
+"label": "Can you give an example of when you took something complicated and made it easier for others to understand or use? What was it, what did you do, and what happened as a result?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "veeva",
+"label": "Do you now, or will you in the future, require employment visa sponsorship to work in the United States? (For example, F-1, CPT/OPT, J-1, H-1B, TN, etc.)",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "veeva",
+"label": "Do you have the unrestricted right to work in the United States?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "veeva",
+"label": "Stay Connected | To ensure you receive status updates and interview invitations, please add [email protected] and the @veeva.com domain to your safe sender list and check your spam/junk folders regularly.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Do you now or in the future require sponsorship to work in the United States?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "ro",
+"label": "What is your expected compensation range?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "ro",
+"label": "This position is based in NYC. Are you located in the tri-state area and able to commute into the NYC office 2x a week?",
+"type": "text",
+"options": [],
+"intent": "located_in"
+},
+{
+"company": "ro",
+"label": "Do you have 5+ years of experience in Marketing Technology, Analytics Engineering, Data Analytics, Software Engineering, or a related technical field, including shipping production systems that other teams depend on?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Have you personally built something with an LLM that goes beyond a chat interface, such as structured outputs, tool use, or a way to evaluate model quality? If yes, briefly describe what you built.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Have you integrated a third-party platform via its API (e.g., an ad platform, CRM/ESP, or CDP)? If yes, which one(s)?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Have you built a tool used by non-technical teammates and been responsible for getting them to adopt it (scoping with them, training, documentation, tracking usage)",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Do you have experience using scripting, coding, APIs, or automation tools to support IT systems? Please briefly describe.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "ro",
+"label": "Do you have experience provisioning workloads on a major cloud provider (AWS, Azure, GCP) with Terraform?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "logrocket",
+"label": "Personal Website URL",
+"type": "text",
+"options": [],
+"intent": "website"
+},
+{
+"company": "metabase",
+"label": "(city, country)",
+"type": "text",
+"options": [],
+"intent": "location"
+},
+{
+"company": "metabase",
+"label": "If there's anything more you'd like to tell us about you or your interests, use this section. We are real humans looking at applications and we love to hear what you have to say!",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "swile",
+"label": "CPF",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "swile",
+"label": "RG",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "swile",
+"label": "What is your location?",
+"type": "text",
+"options": [],
+"intent": "location"
+},
+{
+"company": "swile",
+"label": "Gênero - Qual gênero você se identifica?",
+"type": "text",
+"options": [],
+"intent": "gender"
+},
+{
+"company": "swile",
+"label": "Raça - Você se autodeclara como uma pessoa:",
+"type": "text",
+"options": [],
+"intent": "race"
+},
+{
+"company": "swile",
+"label": "Como você descreve sua orientação afetivo-sexual?",
+"type": "text",
+"options": [],
+"intent": "orientation"
+},
+{
+"company": "swile",
+"label": "Você se identifica como pessoa com deficiência?",
+"type": "text",
+"options": [],
+"intent": "disability"
+},
+{
+"company": "swile",
+"label": "Caso sim, com qual condição você se identifica?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "swile",
+"label": "Você se identifica como pessoa neurodivergente?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "saviynt",
+"label": "Kindly confirm your current location",
+"type": "text",
+"options": [],
+"intent": "location"
+},
+{
+"company": "saviynt",
+"label": "What is your current notice period? Is it negotiable?",
+"type": "text",
+"options": [],
+"intent": "start_date"
+},
+{
+"company": "saviynt",
+"label": "What is your current CTC? And what is your expected CTC?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "saviynt",
+"label": "How did you learn about this position?",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "saviynt",
+"label": "Do you require work visa sponsorship (e.g., Employment Pass or S Pass) to work in Japan now or in the future?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "saviynt",
+"label": "What is your desired salary compensation?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "saviynt",
+"label": "What is the notice period in your current company ?",
+"type": "text",
+"options": [],
+"intent": "start_date"
+},
+{
+"company": "saviynt",
+"label": "Full Legal Name",
+"type": "text",
+"options": [],
+"intent": "full_name"
+},
+{
+"company": "saviynt",
+"label": "Please provide your mailing home address",
+"type": "text",
+"options": [],
+"intent": "address"
+},
+{
+"company": "saviynt",
+"label": "How did you find out about this position?",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "saviynt",
+"label": "If Referral, Please List Name of Saviynt Employee",
+"type": "text",
+"options": [],
+"intent": "referral"
+},
+{
+"company": "saviynt",
+"label": "Are you currently employed?",
+"type": "text",
+"options": [],
+"intent": "employed_now"
+},
+{
+"company": "saviynt",
+"label": "If no, please provide most recent employer",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "saviynt",
+"label": "I certify that all of the information furnished on this application and during the application process is true, complete and correct to the best of my knowledge. I understand that any misrepresentation or omission of facts called for may result in refusal to hire or, if hired, may result in my dismissal at any time regardless of when the false answer or omissions are discovered.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "saviynt",
+"label": "Upon future offer acceptance, I hereby authorize, to the extent allowed by applicable federal state and local laws, Saviynt to conduct its own investigation of my references, employment history and education and, further, authorize the references and prior employers I have listed to disclose to Saviynt information related to my employment history and qualifications for the position for which I am applying, without giving me prior notice of such disclosure.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "saviynt",
+"label": "I AGREE, AND IT IS MY INTENT, TO SIGN THIS EMPLOYMENT APPLICATION BY TYPING MY NAME IN THE BOX BELOW AND BY ELECTRONICALLY SUBMITTING THIS DOCUMENT TO THE COMPANY. I UNDERSTAND THAT MY SIGNING AND SUBMITTING THIS DOCUMENT IN THIS FASHION IS THE LEGAL EQUIVALENT OF HAVING PLACED MY HANDWRITTEN SIGNATURE ON THE SUBMITTED DOCUMENT.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "weride",
+"label": "This role is based in China and requires onsite attendance. Are you willing and able to work onsite in China?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "weride",
+"label": "Which of the following cities in China are you open to working in? (Select all that apply)",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "weride",
+"label": "When will you graduate? (expected month & year)",
+"type": "text",
+"options": [],
+"intent": "grad_date"
+},
+{
+"company": "pointclickcare",
+"label": "Are you comfortable with 25-50% client travel in this role?",
+"type": "text",
+"options": [],
+"intent": "travel"
+},
+{
+"company": "pointclickcare",
+"label": "Are you legally authorized to work in Canada for our company?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "pointclickcare",
+"label": "Would you require future sponsorship in order to work for our company in Canada?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "pointclickcare",
+"label": "Disability",
+"type": "text",
+"options": [],
+"intent": "disability"
+},
+{
+"company": "pointclickcare",
+"label": "This position is based Mississauga , ON. We use a hybrid work model (4-5 days/mo in the office and the rest of the time working from home). Are you comfortable with the arrangement? ?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "pointclickcare",
+"label": "Do you currently use AI tools in your workflows? If so which ones?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "pointclickcare",
+"label": "What percentage of the code you write is generated by AI?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "pointclickcare",
+"label": "How many years of handson experience do you have writing codes using Java?",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "pointclickcare",
+"label": "How many years experience using Springboot?",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "pointclickcare",
+"label": "Do you have experience working in react, Vue or Angular? if so, which one?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "sonatype",
+"label": "If you were referred by a current employee, please provide their full name.",
+"type": "text",
+"options": [],
+"intent": "referral"
+},
+{
+"company": "sonatype",
+"label": "What is your desired total compensation for this position? Please break it out by base salary and bonus/commission.",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "sonatype",
+"label": "Do you have experience selling within the DevSecOps, Open Source, or Cloud space?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "sonatype",
+"label": "Are you fluent in Spanish or Italian?",
+"type": "text",
+"options": [],
+"intent": "language"
+},
+{
+"company": "sonatype",
+"label": "Do you currently reside in England and are you legally authorized to work without sponsorship ?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "sonatype",
+"label": "Are you fluent in German, both written and verbal?",
+"type": "text",
+"options": [],
+"intent": "language"
+},
+{
+"company": "sonatype",
+"label": "What is the salary range you are targeting for this role?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "sonatype",
+"label": "Are you currently residing in India AND are legally authorized to work for any employer without sponsorship",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "sonatype",
+"label": "Are you currently located in Hyderabad, or are you willing to relocate to Hyderabad for this role?",
+"type": "text",
+"options": [],
+"intent": "relocate"
+},
+{
+"company": "sonatype",
+"label": "What is your Current Overall Compensation per Annum?",
+"type": "text",
+"options": [],
+"intent": "current_salary"
+},
+{
+"company": "sonatype",
+"label": "What is your Expected overall Compensation per Annum?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "sonatype",
+"label": "Please specify your actual notice period with your current employer. Note that we require the official notice period as per your contract, not a negotiable or estimated duration",
+"type": "text",
+"options": [],
+"intent": "start_date"
+},
+{
+"company": "egen",
+"label": "Are you a US citizen, permanent resident, on OPT, or do you require sponsorship to work in the US?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "egen",
+"label": "Please review the links you provided above - LinkedIn or GitHub. *NOTE: Incomplete or inaccurate profiles may disqualify you from consideration. If you don't have a LinkedIn or GitHub profile, please provide a link to your online portfolio or another relevant platform to showcase your skills.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "egen",
+"label": "What is your expected salary range?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "coupa",
+"label": "Do you have legal authorization to work in the country where this job is located?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "coupa",
+"label": "Will you require sponsorship or a visa for employment now or in the future?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "coupa",
+"label": "If your role requires it, would you be prepared to work in the office for 2-3 days per week?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "coupa",
+"label": "Are you fluent in any language other than English? Please specify.",
+"type": "text",
+"options": [],
+"intent": "language"
+},
+{
+"company": "coupa",
+"label": "Do you have any relatives, household members, or anyone with whom you have a close personal relationship currently employed at Coupa Software?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "If yes, please provide their name(s) and department(s) so we can ensure there are no potential conflicts of interest or reporting-line conflicts during the interview process.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "Are you currently employed by a Coupa partner?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "If yes, please specify the company.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "What is your age range?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "What is your highest level of education completed?",
+"type": "text",
+"options": [],
+"intent": "degree"
+},
+{
+"company": "coupa",
+"label": "How did you learn about this role?",
+"type": "text",
+"options": [],
+"intent": "hear_about"
+},
+{
+"company": "coupa",
+"label": "Have you previously been employed by Coupa?",
+"type": "text",
+"options": [],
+"intent": "prev_employed"
+},
+{
+"company": "coupa",
+"label": "What are your salary expectations (in local currency)?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "coupa",
+"label": "If your role requires it, would you be prepared to work in the office?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "coupa",
+"label": "If yes, how many days a week are you available to come into the office?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "coupa",
+"label": "For India-based roles: What is your notice period (in days)?",
+"type": "text",
+"options": [],
+"intent": "start_date"
+},
+{
+"company": "crypto",
+"label": "Do you agree to the Foris Limited Privacy Policy? https://crypto.com/privacy/job-applicant-privacy-notice-hk.pdf",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "crypto",
+"label": "What is your Expected Annual Salary (HKD)? Please put numbers only.",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "crypto",
+"label": "How long is your Notice Period?",
+"type": "text",
+"options": [],
+"intent": "start_date"
+},
+{
+"company": "crypto",
+"label": "Where are you currently based? (City)",
+"type": "text",
+"options": [],
+"intent": "location"
+},
+{
+"company": "crypto",
+"label": "Do you require a visa sponsorship to work in Hong Kong?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "crypto",
+"label": "Have you ever been convicted of a crime or been subject to any sanctions by a regulatory body?",
+"type": "text",
+"options": [],
+"intent": "conviction"
+},
+{
+"company": "crypto",
+"label": "Do you have any relatives currently employed by our company?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "crypto",
+"label": "How many years of relevant working experience do you have to the role?",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "crypto",
+"label": "Do you consent Crypto.com to review and save your personal data according to the GDPR regulations? (By clicking 'Yes' you are consenting to Crypto.com keeping your personal data for more than 6months and to only be used in accordance with our data privacy policy)",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "crypto",
+"label": "Do you agree to the Foris DAX MT Limited Privacy Policy? https://crypto.com/privacy/MTrecruitmentpolicy.pdf",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "crypto",
+"label": "What is your Expected Annual Salary (EUR, Gross Amount)? Please put numbers only.",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "crypto",
+"label": "Do you require a visa sponsorship to work in Malta?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "lendbuzz",
+"label": "Were you referred by a current Lendbuzz employee for this position?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "lendbuzz",
+"label": "If yes, please provide the name of the Lendbuzz employee who referred you:",
+"type": "text",
+"options": [],
+"intent": "referral"
+},
+{
+"company": "lendbuzz",
+"label": "Are you currently eligible to work in the United States of America?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "lendbuzz",
+"label": "Do you now or in the future require visa sponsorship to continue working in the United States?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "lendbuzz",
+"label": "Do you have a PhD in Computer Science or similar?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "lendbuzz",
+"label": "This position requires three (3) days per week in our Boston office. Are you comfortable with this hybrid work arrangement and able to meet the in-office requirement if hired?",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "includedhealth",
+"label": "Please enter your zip code:",
+"type": "text",
+"options": [],
+"intent": "zip"
+},
+{
+"company": "includedhealth",
+"label": "Will you now or in the future require sponsorship for employment visa status (e.g. H-1B status)?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "includedhealth",
+"label": "Have you previously worked for Grand Rounds, Included Health, or Doctor on Demand as a permanent or temporary employee?",
+"type": "text",
+"options": [],
+"intent": "prev_employed"
+},
+{
+"company": "includedhealth",
+"label": "Have you previously worked for FireFly as a permanent or temporary employee?",
+"type": "text",
+"options": [],
+"intent": "prev_employed"
+},
+{
+"company": "includedhealth",
+"label": "I acknowledge that all information regarding the company, including its business, products, services, financial data, and trade secrets, disclosed during the interview process is confidential. I agree not to disclose, use, or reproduce this information except to evaluate employment with the company. I understand and agree that this confidentiality obligation is legally binding and remains in effect indefinitely, regardless of whether I am offered or accept a position.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "includedhealth",
+"label": "Do you consent to receive text (SMS) communications from Included Health recruiters regarding this application and related job‑relevant updates? Opting in does not guarantee that you will be contacted via text. Message Frequency will vary. Msg & data rates may apply. Reply HELP for help or STOP to cancel.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "includedhealth",
+"label": "Have you used SQL professionally to query or transform data for business or client analytics?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Have you used Python professionally for data analysis, automation, or repeatable data workflows?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Have you built or maintained a reusable analytics solution—such as a data model, automated report, BI dashboard, or self-service dataset—that others relied on?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "What is your license type?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Additional Specialization (or license type, if you selected \"other\" above)",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Are you board certified?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Do you currently offer Telehealth Services?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "What State License(s) do you possess?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "What state do you reside in?",
+"type": "text",
+"options": [],
+"intent": "state"
+},
+{
+"company": "includedhealth",
+"label": "Employment Type interested in:",
+"type": "text",
+"options": [],
+"intent": "employment_type"
+},
+{
+"company": "includedhealth",
+"label": "What type of Nurse Practitioner license do you currently hold? (Select all that apply)",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Are you actively board certified by ANCC or AANP?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "What state do you reside in? (We are unable to hire in GA, TN, MO, AL, SC, MS.)",
+"type": "text",
+"options": [],
+"intent": "state"
+},
+{
+"company": "includedhealth",
+"label": "Which state(s) do you currently hold an active and unrestricted NP license in (mark all that apply)?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Do you currently have prescriptive authority in any U.S. state? If yes, please specify which state(s):",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Do you currently hold an active and unrestricted Registered Nurse (RN) license in your state of residence?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "What is your area of clinical experience or interest?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Additional area of expertise or interest (if you selected \"other\" above):",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Do you have experience offering telehealth services?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Do you hold an active RN compact license?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Are you comfortable treating the full lifespan (Newborn to Geriatrics)?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Which service line are you most interested in joining?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "How many years of urgent care experience do you have as a licensed NP?",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "includedhealth",
+"label": "How many years of outpatient primary care experience do you have as a licensed NP?",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "includedhealth",
+"label": "How many years of experience do you have as a licensed PMHNP post certification (if applicable):",
+"type": "text",
+"options": [],
+"intent": "years_experience"
+},
+{
+"company": "includedhealth",
+"label": "Do you have a minimum of three years of experience independently managing your own patient panel?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Which employment types are you most interested in?",
+"type": "text",
+"options": [],
+"intent": "employment_type"
+},
+{
+"company": "includedhealth",
+"label": "Please review the schedule information in this posting and select all options you’d be open to working. These are typical schedules by service line and FTE status, but not all options are currently available.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "includedhealth",
+"label": "Who referred you to Included Health?",
+"type": "text",
+"options": [],
+"intent": "referral"
+},
+{
+"company": "15five",
+"label": "We require that candidates provide proof of their legal right to work in the United States after hiring; will you be able to provide this documentation after you are hired?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Will you now, or in the future require 15Five to commence (sponsor) an immigration case in order to employ you (for example, H-1B or other employment-based immigration case)?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "15five",
+"label": "What is your desired salary range for this role?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "15five",
+"label": "Does your range reflect Base Pay or On-Target Earnings",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Which US time zone do you work from?",
+"type": "text",
+"options": [],
+"intent": "time_zone"
+},
+{
+"company": "15five",
+"label": "A customer asks our AI agent a question and gets a wrong answer, even though a correct Help Center article exists. List the top 2-3 things you’d check first and why.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Which AI support agent have you personally managed in production (Fin, Ada, Forethought, other)? In 2-3 sentences, describe one change you made to its behavior or content and what happened to its resolution rate or quality.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Describe a support or knowledge process you improved using AI, such as drafting or updating help content, triaging tickets, or spotting content gaps. What did you build or change, what did you still check by hand, and what got better? Numbers are encouraged.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Describe your biggest company contribution in your current role. How did you leverage knowledge from past companies/projects?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Tell us about a time you raised the standard of performance on a team (not just met an existing one). What specifically did you change, how did others respond, and what were the measurable results?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Share an instance where you directed a multi-stakeholder project rollout end-to-end. Highlight the initial scope, unforeseen technical or adoption hurdles, realigning stakeholders, and how you tracked success.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "Give a detailed example of how you promoted AI-native development to accelerate productivity and delivery, how did you measure success and resolve bottlenecks.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "15five",
+"label": "This role may require an in-person interview. Please confirm you would be to travel if needed.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "cents",
+"label": "Are you currently located within commuting distance of our NYC office and able to work on-site three days per week?",
+"type": "text",
+"options": [],
+"intent": "located_in"
+},
+{
+"company": "cents",
+"label": "Do you understand this requirement?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "cents",
+"label": "Are you legally authorized to work for any employer in the United States?",
+"type": "text",
+"options": [],
+"intent": "work_auth"
+},
+{
+"company": "cents",
+"label": "Will you now or in the future require sponsorship or transfer of sponsorship for an employment visa to work at Cents?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "cents",
+"label": "Why would you like to work at Cents?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "cents",
+"label": "What types of roles would you be interested in?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "cents",
+"label": "What is your desired compensation?",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "floqast",
+"label": "Do you currently, or will you in the future, require United States visa sponsorship?",
+"type": "text",
+"options": [],
+"intent": "sponsorship"
+},
+{
+"company": "floqast",
+"label": "By applying to this role, I acknowledge that I have read and understood the base pay range for the role. If you would like to provide your desired salary range, please note here.",
+"type": "text",
+"options": [],
+"intent": "consent"
+},
+{
+"company": "floqast",
+"label": "How have you incorporated AI tools or technologies into your daily work or projects to improve efficiency or outcomes? Please provide a specific example, including the tool used and the impact it had on your work.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "This role has a requirement of working in office 3 days per week, which may be subject to change based on team and business needs, as determined by the department leader. Please note that this requirement is subject to ongoing review and may be adjusted in the future.",
+"type": "text",
+"options": [],
+"intent": "onsite"
+},
+{
+"company": "floqast",
+"label": "Do you have experience working for B2B Software as a Service companies?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "Please explain:",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "What are your racial, ethnic and origin identities?",
+"type": "text",
+"options": [],
+"intent": "race"
+},
+{
+"company": "floqast",
+"label": "The core responsibilities of this role is the building and deployment of AI Agents to automate accounting workflows—it is not a traditional accounting position. Please acknowledge that you are interested in building AI solutions rather than performing operational accounting duties.",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "Do you have working experience with SQL and APIs?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "If yes, please explain:",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "Which of the following ERP/accounting systems do you have hands-on experience with? (Check all that apply, or list others)",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "If other, please list:",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "Please briefly explain your past accounting experience:",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "floqast",
+"label": "Are you located in Los Angeles, Chicago, Austin or New York City?",
+"type": "text",
+"options": [],
+"intent": "located_in"
+},
+{
+"company": "floqast",
+"label": "If no, are you willing to relocate?",
+"type": "text",
+"options": [],
+"intent": "relocate"
+},
+{
+"company": "floqast",
+"label": "Please note your desired compensation range (Optional).",
+"type": "text",
+"options": [],
+"intent": "salary"
+},
+{
+"company": "floqast",
+"label": "This role requires someone to be located in Pune, India. Please confirm your location below.",
+"type": "text",
+"options": [],
+"intent": "location"
+},
+{
+"company": "gopuff",
+"label": "Are you 18 or above?",
+"type": "text",
+"options": [],
+"intent": "over_18"
+},
+{
+"company": "gopuff",
+"label": "What days are you available to work?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "gopuff",
+"label": "Are you available to work nights?",
+"type": "text",
+"options": [],
+"intent": "other"
+},
+{
+"company": "gopuff",
+"label": "Are you able to handle alcohol and fresh food items including pork, beef and assorted vegetables?",
+"type": "text",
+"options": [],
+"intent": "other"
+}
+]

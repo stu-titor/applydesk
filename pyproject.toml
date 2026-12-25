@@ -1,0 +1,20 @@
+[project]
+name = "applydesk"
+version = "0.1.0"
+description = "Local-first job application autofill with review and learning"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115", "uvicorn>=0.30", "playwright>=1.48", "onnxruntime>=1.20", "tokenizers>=0.20,<1", "numpy>=2", "scipy>=1.14", "scikit-learn>=1.10", "joblib", "threadpoolctl", "pypdf>=5", "httpx>=0.27", "python-multipart>=0.0.18"]
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
+[project.scripts]
+applydesk = "applydesk.__main__:main"
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+include = ["applydesk*"]
+[tool.setuptools.package-data]
+applydesk = ["data/*.json", "web/*"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

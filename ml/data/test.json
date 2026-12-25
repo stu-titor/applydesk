@@ -1,0 +1,2740 @@
+[
+{
+"label": "What is your anticipated graduation month and year?",
+"options": [
+"December 2027",
+"Spring/Summer 2028",
+"Other"
+],
+"type": "multi_value_single_select",
+"intent": "grad_date"
+},
+{
+"label": "Are you currently enrolled in a PhD program?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Please enter your relevant employment and military service above using the + Add Another Employment link.",
+"options": [
+"Thank you"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "May we contact your current employer?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "contact_employer"
+},
+{
+"label": "Can you perform these essential functions of the job with reasonable accommodation?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Please describe any need for a reasonable accommodation for this hiring process (no documentation required).",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Please review the linked document:",
+"options": [
+"I acknowledge that I have read and understood the terms of the Lyft Candidate Privacy Notice."
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Please share your gender pronouns.",
+"options": [
+"She / Her",
+"He / Him",
+"They / Them",
+"Ae / Aer",
+"Ey / Em",
+"Fae / Faer",
+"Ne / Nem",
+"Per / Per",
+"Ve / Vir",
+"Xe / Xem",
+"Xie / Hir",
+"Yo / Yo"
+],
+"type": "multi_value_multi_select",
+"intent": "pronouns"
+},
+{
+"label": "Have you been employed by Lyft, or any subsidiary, affiliate, or business unit of Lyft, in the past (whether on a full-time or part-time basis)?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Zip / postal code",
+"options": [],
+"type": "input_text",
+"intent": "zip"
+},
+{
+"label": "This position is based in the United States. Do you currently reside in commutable proximity to our Lyft Office located in San Francisco or are you open to relocating?",
+"options": [
+"I am willing to relocate before starting employment.",
+"I am not willing to relocate before starting employment.",
+"I already reside near a Lyft office and I am able to work at a Lyft On-site Office."
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "I certify that the facts set forth in this Application for Employment are true and complete to the best of my knowledge. I understand that if I am employed, false statements, omissions or misrepresentations may result in my dismissal. I authorize the Employer to make an investigation of any of the facts set forth in this application and release the Employer from any liability. The employer may contact any provided references.",
+"options": [],
+"type": "input_text",
+"intent": "consent"
+},
+{
+"label": "This position is required to work out of a Lyft Office in Toronto, if you do not reside within the country and within commutable proximity to the office, are you open to relocating?",
+"options": [
+"I am willing to relocate before starting employment.",
+"I am not willing to relocate before starting employment.",
+"I already reside within commutable distance to Toronto and am able to work at an On-site Office."
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "This position is based in the United States. Do you currently reside in commutable proximity to a Lyft Office located in San Francisco or are you open to relocating?",
+"options": [
+"I am willing to relocate before starting employment.",
+"I am not willing to relocate before starting employment.",
+"I already reside near a Lyft office and I am able to work at a Lyft On-site Office."
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "How are you using AI today in your current role? If applicable, show us your last AI experiment.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Optional: Upload your AI example.",
+"options": [],
+"type": "input_file",
+"intent": "other"
+},
+{
+"label": "Do you have permanent work authorization to work in the U.S?",
+"options": [],
+"type": "input_text",
+"intent": "work_auth"
+},
+{
+"label": "Do you have a minimum of one to three years of experience closing sales in a SaaS (Software as a Service) environment?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "What are your compensation expectations?",
+"options": [],
+"type": "input_text",
+"intent": "salary"
+},
+{
+"label": "Do you currently have 3+ years of experience leading an Enterprise sales team?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If not, please provide information regarding your sponsorship needs.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Do you have 3+ years of quota-carrying SaaS sales experience within a SaaS company selling software solutions to multiple industries?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "In a few sentences, what interests you about this BDR role at Airtable? If you’re new to sales, share what excites you about starting a career in sales.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "In 1–2 sentences, share how you’ve used AI in sales or prospecting. If you’re new to sales, how might you use AI to find and connect with potential customers?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Have you used Airtable before? If so, briefly share how you’ve used it or what you’ve built. (Airtable experience is a plus, but not required!)",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Are you comfortable with the requirement to be in our Austin office three days per week?",
+"options": [],
+"type": "input_text",
+"intent": "onsite"
+},
+{
+"label": "Zip Code / Postal Code (Non-U.S. based candidates, please enter \"00000\")",
+"options": [],
+"type": "input_text",
+"intent": "zip"
+},
+{
+"label": "How did you hear about this opportunity? (select all that apply)",
+"options": [
+"LinkedIn",
+"Glassdoor",
+"Indeed",
+"Facebook",
+"Built In Colorado",
+"News Article",
+"Conference or Meetup",
+"Gusto Blog",
+"Gusto Employee",
+"Gusto Website",
+"Billboard/Outdoor Ads"
+],
+"type": "multi_value_multi_select",
+"intent": "hear_about"
+},
+{
+"label": "Do you have at least 5 years experience configuring payroll, time tracking or leave of absence modules in Workday?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Are you legally authorized to work in the country where you are applying?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Will you now or in the future require visa sponsorship for employment?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Have you ever, or are you currently working at Gusto or Symmetry in any capacity (ie: employee or contingent worker)?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Are you currently in or willing to relocate to New York, Denver, or San Francisco",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Give a brief summary of your experience configuring payroll, time tracking, or leave of absence modules in Workday?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "How would you describe your gender identity (please select one)?",
+"options": [
+"Female",
+"Male",
+"Non-binary / third gender (Inclusive of bigender, agender, androgynous, gender fluid, gender non-conforming, two-spirit)",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "gender"
+},
+{
+"label": "I identify as transgender (please select one):",
+"options": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "transgender"
+},
+{
+"label": "I identify my sexual orientation as (please select one):",
+"options": [
+"Asexual",
+"Bisexual, pansexual and/or queer",
+"Gay and/or lesbian",
+"Heterosexual",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "orientation"
+},
+{
+"label": "I identify my race/ethnicity as (mark all that apply):",
+"options": [
+"Alaskan Native / American Indian / Indigenous American / Native American",
+"Black / of African or African-American descent",
+"East Asian (inclusive of Chinese, Japanese, Korean, Mongolian, Tibetan, and Taiwanese)",
+"Latino/a/x/Hispanic (inclusive of the United States of America, South America, Central America, and the Caribbean)",
+"Latino/a/x/Hispanic (inclusive of Canada, South America, Central America, and the Caribbean)",
+"Middle Eastern",
+"Pacific Islander or Native Hawaiian",
+"South Asian (inclusive of Afghani, Bangladeshi, Bhutanese, Indian, Nepali, Pakistani, and Sri Lankan)",
+"Southeast Asian (inclusive of Burmese, Cambodian, Filipino, Hmong, Indonesian, Laotian, Malaysian, Mien, Singaporean, Thai, and Vietnamese)",
+"White",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"type": "multi_value_multi_select",
+"intent": "race"
+},
+{
+"label": "Veteran Status (please select one):",
+"options": [
+"Yes, I am a veteran",
+"No, I am not a veteran",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "veteran"
+},
+{
+"label": "I have a disability (please select one):",
+"options": [
+"Yes",
+"No",
+"I prefer to self-describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "disability"
+},
+{
+"label": "I identify as a first-generation professional (please select one):",
+"options": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "This role is only available in San Francisco, Denver, or New York as a hybrid role based out of a Gusto office. Are you currently based in one of those locations, or able to relocate upon start?",
+"options": [
+"Yes - Denver",
+"Yes - New York City",
+"Yes - San Francisco",
+"Yes - I can relocate upon start",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Portfolio Password",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Which metro area are you located in?",
+"options": [
+"Denver, CO",
+"San Francisco, CA",
+"New York, NY",
+"Toronto, ON",
+"Other"
+],
+"type": "multi_value_single_select",
+"intent": "location"
+},
+{
+"label": "Do you reside in any of the following areas: Denver, CO; or Atlanta, GA?",
+"options": [
+"Yes - Atlanta, Georgia",
+"Yes - Denver, Colorado",
+"No - None of the above"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "Legal Name (if different than above)",
+"options": [],
+"type": "input_text",
+"intent": "full_name"
+},
+{
+"label": "Would you like to include your LinkedIn profile, personal website or blog?",
+"options": [],
+"type": "input_text",
+"intent": "linkedin"
+},
+{
+"label": "Do you now or will you in the future require immigration sponsorship to work at Cloudflare in Singapore?",
+"options": [
+"Yes",
+"No, I'm a Singapore Citizen.",
+"No, I'm a Permanent resident."
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Please review and acknowledge Cloudflare's Candidate Privacy Policy (cloudflare.com/candidate-privacy-notice/).",
+"options": [
+"Acknowledge/Confirm"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "Do you now or will you in the future require immigration sponsorship to work at Cloudflare?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Do you currently live or are you willing to relocate to the job’s location?",
+"options": [
+"I currently live in this job's location.",
+"I am willing to relocate to this job's location.",
+"I do not live and not willing to relocate to this job's location."
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Are you legally authorized to work in the country you reside?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "To the best of your knowledge, do you have any family members / relatives or personal relationships at Okta or at any suppliers, partners, or vendors that have a business relationship with Okta? (For purposes of this question, a “family member / relative or personal relationship” is defined as close personal friends (including sexual and/or romantic relationships), close relatives (spouse, partner, children, cousins, aunts, uncles, nieces, nephews, grandparents or grandchildren), someone who lives in your household, or anyone else with whom you have a close enough personal relationship or connection that it could improperly bias your conduct or decision making or be perceived to be capable of impacting your conduct or decision making.",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If yes, please identify name of person / vendor and describe relationship / association:",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Do you have any outside business activity(ies) (advisory, consulting, or board roles, or side businesses) that you would continue engaging in or plan to engage in if you joined Okta in this role?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If yes, please describe:",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Have you been employed by Okta, Inc. or any of its subsidiaries in the past?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "I acknowledge and agree to the processing of my personal data in accordance with Okta's privacy policy and personnel privacy policy (see below).",
+"options": [
+"I acknowledge"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "By checking this box, you consent to Okta using your data to evaluate your candidacy for this role and any other current or future roles that may be a fit for your profile. You may request the removal of your data at any time by contacting greenhouse@okta.com.",
+"options": [
+"Yes"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "Are you willing to come into the San Francisco office 5 days a week? 100 First Street, 6th Floor San Francisco, CA 94105, USA",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "This role is a fully onsite position in our San Francisco Office. Are you willing to come into the San Francisco Office 5 days a week? 100 First Street, 6th Floor San Francisco, CA 94105, USA",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "How many years of experience do you have in a complex, full-cycle enterprise sales role?",
+"options": [
+"0-1 years",
+"2-4 years",
+"5+ years"
+],
+"type": "multi_value_single_select",
+"intent": "years_experience"
+},
+{
+"label": "I confirm that I reside in the US.",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "Preferred Last Name",
+"options": [],
+"type": "input_text",
+"intent": "last_name"
+},
+{
+"label": "At Samsara, we encourage employees to bring their whole selves to work (this includes applicants too!) Feel free to share your preferred name and pronouns (she/her, they/them, he/him, ze/zir etc.).",
+"options": [],
+"type": "input_text",
+"intent": "pronouns"
+},
+{
+"label": "Processing of Personal Data",
+"options": [
+"Acknowledge/Confirm"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "What is the zip code of your primary residence?",
+"options": [],
+"type": "input_text",
+"intent": "zip"
+},
+{
+"label": "AI Policy for Interviewers",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Where have you learned about Samsara? Select all that apply.",
+"options": [
+"LinkedIn",
+"Samsara blog or website",
+"News or press coverage",
+"Podcast",
+"Industry event or conference",
+"Word of mouth (friend, family, or colleague)",
+"A current Samsara employee",
+"Glassdoor or Blind",
+"X / Twitter",
+"Instagram",
+"Facebook",
+"YouTube"
+],
+"type": "multi_value_multi_select",
+"intent": "hear_about"
+},
+{
+"label": "If you selected 'Other' for where you learned about Samsara, please share additional details.",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Have you previously worked at Samsara?",
+"options": [
+"Yes, as a full-time employee",
+"Yes, as a contractor",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Are you currently legally authorized to work in the country in which this job is based (e.g. you are a citizen, you have a visa, etc.)?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Will you now or in the future require Samsara to commence (“sponsor”) an immigration case in order to employ you?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "If you are based in the US, what is your veteran status?",
+"options": [
+"I am a protected veteran",
+"I am not a protected veteran ",
+"I prefer to self describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "veteran"
+},
+{
+"label": "Do you have a physical or mental disability, impairment, or condition that substantially limits major life activity?",
+"options": [
+"Yes, I have a disability (or previously had a disability) ",
+"No, I don’t have a disability",
+"I prefer to self describe",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "disability"
+},
+{
+"label": "[Relocation] Samsara will not provide relocation assistance for this role. Do you require relocation assistance?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "[Compensation] Do you accept the listed salary range for this position?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Are you OK traveling 50% of the time?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "travel"
+},
+{
+"label": "How many years of experience do you have directly managing a quota carrying sales team?",
+"options": [
+"None",
+"0-1 years",
+"2-3 years",
+"4+ years"
+],
+"type": "multi_value_single_select",
+"intent": "years_experience"
+},
+{
+"label": "How many years of experience do you have in a technology sales role?",
+"options": [
+"None",
+"0-3 years",
+"4-7 years",
+"8+ years"
+],
+"type": "multi_value_single_select",
+"intent": "years_experience"
+},
+{
+"label": "Current Employer (if applicable)",
+"options": [],
+"type": "input_text",
+"intent": "current_company"
+},
+{
+"label": "Are you fluent in French and English?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "language"
+},
+{
+"label": "Legal Name (First and Last)",
+"options": [],
+"type": "input_text",
+"intent": "full_name"
+},
+{
+"label": "Nickname (if available)",
+"options": [],
+"type": "input_text",
+"intent": "preferred_name"
+},
+{
+"label": "Personal website / Blog / Links to Projects",
+"options": [],
+"type": "input_text",
+"intent": "website"
+},
+{
+"label": "Have you used Khan Academy before?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Will you now, or in the future, require sponsorship to work in the U.S.?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "If you answered 'Yes' to the sponsorship question above, please provide additional details.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "This is a one-year contract that compensates at $55/hour. It is 40 hours/week through June 2027, then 30–40 hours/week afterward depending on project needs. Does this work for you?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Please note any scheduling constraints or commitments that could affect your availability.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "This role does hands-on testing and also directs other testers. You will plan test cycles for our external QA partner, review their findings, and decide what gets escalated. Which best describes your experience?",
+"options": [
+"I’ve done hands-on testing myself.",
+"I’ve planned, led and reviewed test cycles for other testers (for example, a team I led or an outside QA vendor).",
+"Both: I’ve done hands-on testing myself, and I’ve planned, led and reviewed test cycles for other testers.",
+"None of these."
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "How many years have you worked in quality assurance for consumer mobile apps?",
+"options": [
+"4 years or more",
+"2–3 years",
+"Less than 2 years",
+"None"
+],
+"type": "multi_value_single_select",
+"intent": "years_experience"
+},
+{
+"label": "Which of these have you done QA for in the jobs on your resume? Select all that apply.",
+"options": [
+"Products for young children (8 and under)",
+"Learning or education products for any age",
+"None of these"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Given the requirements and responsibilities outlined above, what makes you a strong candidate for this role at Khan Academy Kids?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Is there anything else you'd like us to know about you?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "DisabilityStatus",
+"options": [
+"I do not want to answer",
+"No, I do not have a disability and have not had one in the past",
+"Yes, I have a disability, or have had one in the past"
+],
+"type": "multi_value_single_select",
+"intent": "disability"
+},
+{
+"label": "This is a one-year contract that compensates at $69/hour. It is 40 hours/week through June 2027, then 30–40 hours/week afterward depending on project needs. Does this work for you?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "This role has a product manager title, but much of the work is hands-on. Our learning activities are authored in a structured file format with AI coding tools, so technical comfort matters in the role. Which of these have you used in your work? Select all that apply.",
+"options": [
+"A code or text editor such as VS Code, Cursor, or Sublime",
+"Structured content files such as JSON, XML, or YAML",
+"Git or another version control system",
+"An AI coding assistant such as Claude Code, Cursor, or Copilot, to produce code or files",
+"AI chat assistants such as ChatGPT or Claude, for writing, research or analysis",
+"Spreadsheets with formulas or pivot tables",
+"SQL or another query language",
+"None of these"
+],
+"type": "multi_value_multi_select",
+"intent": "other"
+},
+{
+"label": "In 150 words or less, describe something you’ve built in the past 6 months using AI tools, including AI coding assistants. What did you build, which tools did you use, and how did you check that the output was accurate and high quality? Add a link if you can.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "This role involves building interactive learning activities for young children (ages 2–8). Prior experience making learning content for this age group is helpful, though is not required. In 150 words or less, please describe any relevant experience you have creating digital learning experiences for children. If you have none, just say so.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "If you answered 'Yes' above, please provide additional details.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Do you have at least 5 years of software engineering experience?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Do you have a functioning laptop you can use for the duration of the contract?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "This role is a W-2 position employed through a payroll agency, rather than a 1099 independent contractor arrangement. Are you comfortable with this employment arrangement?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Tell us about a technical SEO improvement you personally implemented and shipped. What problem did you identify, what code or system changes did you make, and what impact did you measure?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Describe an initiative or experiment you’ve worked on to improve how content appears in AI-powered search or answer engines. What was your hypothesis, what did you change, and how did you evaluate the results?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Have you used Khan Academy or Khan Academy Kids before?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Tell us about a store listing test you ran, such as Apple Product Page Optimization or a Google Play store listing experiment. What did you change, what was your hypothesis, what happened, and what did you do next?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Which of the following tools do you have experience with(select all that apply):",
+"options": [
+"AppTweak",
+"Sensor Tower",
+"Mobile Action",
+"App Store Connect",
+"Google Play Console",
+"Apple Ads",
+"Google Ads",
+"Meta Ads",
+"Other similar tool (Please describe below)"
+],
+"type": "multi_value_multi_select",
+"intent": "other"
+},
+{
+"label": "If you selected 'Other similar tool' above, please describe the tool.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Do you have at least 2 years of classroom experience teaching high school or college business, entrepreneurship, marketing, economics, or personal finance?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Describe your familiarity with College Board’s AP program’s course and exam design, using 1-2 examples.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Describe your familiarity with best practices for preparing students for AP Test Day.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Did you submit a cover letter describing why you're interested in this role and your most relevant experience, using 1-2 specific examples?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Portfolio or Cover Letter",
+"options": [],
+"type": "input_file",
+"intent": "website"
+},
+{
+"label": "Please specify",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "GPA (Undergraduate)",
+"options": [
+"Not applicable/Do not recall",
+"4.0 out of 4.0",
+"3.9 out of 4.0",
+"3.8 out of 4.0",
+"3.7 out of 4.0",
+"3.6 out of 4.0",
+"3.5 out of 4.0",
+"3.4 out of 4.0",
+"3.3 out of 4.0",
+"3.2 out of 4.0",
+"3.1 out of 4.0",
+"3.0 out of 4.0"
+],
+"type": "multi_value_single_select",
+"intent": "gpa"
+},
+{
+"label": "GPA (Graduate)",
+"options": [
+"Other/Not Applicable",
+"4.0 out of 4.0",
+"3.9 out of 4.0",
+"3.8 out of 4.0",
+"3.7 out of 4.0",
+"3.6 out of 4.0",
+"3.5 out of 4.0",
+"3.4 out of 4.0",
+"3.3 out of 4.0",
+"3.2 out of 4.0",
+"3.1 out of 4.0",
+"3.0 out of 4.0"
+],
+"type": "multi_value_single_select",
+"intent": "gpa"
+},
+{
+"label": "GPA (Doctorate)",
+"options": [
+"Not applicable/Do not recall",
+"4.0 out of 4.0",
+"3.9 out of 4.0",
+"3.8 out of 4.0",
+"3.7 out of 4.0",
+"3.6 out of 4.0",
+"3.5 out of 4.0",
+"3.4 out of 4.0",
+"3.3 out of 4.0",
+"3.2 out of 4.0",
+"3.1 out of 4.0",
+"3.0 out of 4.0"
+],
+"type": "multi_value_single_select",
+"intent": "gpa"
+},
+{
+"label": "SAT Score",
+"options": [
+"Did not take/Do not recall",
+"1600 out of 1600",
+"1590 out of 1600",
+"1580 out of 1600",
+"1570 out of 1600",
+"1560 out of 1600",
+"1550 out of 1600",
+"1540 out of 1600",
+"1530 out of 1600",
+"1520 out of 1600",
+"1510 out of 1600",
+"1500 out of 1600"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "ACT Score",
+"options": [
+"Did not take/Do not recall",
+"36 out of 36",
+"35 out of 36",
+"34 out of 36",
+"33 out of 36",
+"32 out of 36",
+"31 out of 36",
+"30 out of 36",
+"29 out of 36",
+"28 out of 36",
+"27 out of 36",
+"26 out of 36"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "GRE Score",
+"options": [
+"Did not take/Do not recall",
+"Other - did not take",
+"340 out of 340",
+"339 out of 340",
+"338 out of 340",
+"337 out of 340",
+"336 out of 340",
+"335 out of 340",
+"334 out of 340",
+"333 out of 340",
+"332 out of 340",
+"331 out of 340"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Active Security Clearance(s)",
+"options": [
+"Top Secret SCI with Polygraph",
+"Top Secret SCI/SAP",
+"Top Secret",
+"DOE Level Q",
+"Secret",
+"Expired Clearance",
+"Never held a clearance",
+"Do not wish to disclose"
+],
+"type": "multi_value_multi_select",
+"intent": "clearance"
+},
+{
+"label": "SpaceX & SpaceXAI/SI Employment History",
+"options": [
+"I have never worked for SpaceX, SpaceXAI/SI, xAI, X, or Twitter",
+"I am a former SpaceX, SpaceXAI/SI, xAI, X, or Twitter employee",
+"I am a current SpaceX employee",
+"I am a current SpaceXAI/SI employee",
+"I am a current or former SpaceX, SpaceXAI/SI, xAI, X, or Twitter Intern",
+"I am currently working or have worked at a SpaceX, SpaceXAI/SI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Can you perform all of the essential functions of this role with or without reasonable accommodations?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Citizenship Status",
+"options": [
+"(a) U.S. citizen or national of the United States",
+"(b) U.S. lawful permanent resident",
+"(c) Refugee under 8 U.S.C. 1157",
+"(d) Asylee under 8 U.S.C. 1158",
+"(e) Authorized to work in the United States under the Deferred Action for Childhood Arrivals (DACA) program",
+"(f) Other (please explain)"
+],
+"type": "multi_value_single_select",
+"intent": "citizenship"
+},
+{
+"label": "If (f) Other, please explain:",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "SpaceX & SpaceXAI Employment History",
+"options": [
+"I have never worked for SpaceX, SpaceXAI/SI, xAI, X, or Twitter",
+"I am a former SpaceX, SpaceXAI/SI, xAI, X, or Twitter employee",
+"I am a current SpaceX employee",
+"I am a current SpaceXAI/SI employee",
+"I am a current or former SpaceX, SpaceXAI/SI, xAI, X, or Twitter Intern",
+"I am currently working or have worked at a SpaceX, SpaceXAI/SI, xAI, X, or Twitter facility for another employer (i.e. contracted by a third-party employer)"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "What shift(s) are you willing to work?",
+"options": [
+"1st Shift",
+"2nd Shift",
+"3rd Shift",
+"Weekend Day",
+"Weekend Night",
+"All Shifts"
+],
+"type": "multi_value_multi_select",
+"intent": "other"
+},
+{
+"label": "Please attach any additional documents here (if you have multiple files please .zip them).",
+"options": [],
+"type": "input_file",
+"intent": "other"
+},
+{
+"label": "Twitter URL",
+"options": [],
+"type": "input_text",
+"intent": "twitter"
+},
+{
+"label": "Please list the names of any and all friends, family or significant others who currently (or have in the last year) work at Riot Games:",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "What is your current full address?",
+"options": [],
+"type": "input_text",
+"intent": "address"
+},
+{
+"label": "In which language(s) are you business fluent?",
+"options": [
+"Cantonese",
+"Czech",
+"English",
+"French",
+"German",
+"Greek",
+"Hindi",
+"Hungarian",
+"Indonesian",
+"Italian",
+"Japanese",
+"Korean"
+],
+"type": "multi_value_multi_select",
+"intent": "language"
+},
+{
+"label": "At the time of applying, are you 18 years of age or older?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "over_18"
+},
+{
+"label": "Please indicate the option that best describes your race or ethnic identity.",
+"options": [
+"Hispanic or Latino",
+"White (not Hispanic or Latino)",
+"Black or African American (not Hispanic or Latino)",
+"Two or More Races (Not Hispanic or Latino)",
+"Asian (not Hispanic or Latino)",
+"Native American or Alaska Native (Not Hispanic or Latino)",
+"Native Hawaiian or Pacific Islander (Not Hispanic or Latino)",
+"Decline to state"
+],
+"type": "multi_value_single_select",
+"intent": "race"
+},
+{
+"label": "Please indicate your gender.",
+"options": [
+"Male",
+"Female",
+"Decline to state"
+],
+"type": "multi_value_single_select",
+"intent": "gender"
+},
+{
+"label": "Do you now, or will you, require sponsorship to work in the US?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "By submitting an application, I acknowledge that I have read and understand the Riot Games Candidate Privacy Notice.",
+"options": [
+"I Accept / I Agree"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Have you previously worked for Riot Games as a contractor or Full-Time Rioter?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Have you previously applied to Riot Games?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_applied"
+},
+{
+"label": "As we are majority owned by Tencent, we would like to know if you have worked for Tencent or a company owned or otherwise affiliated with Tencent within the last 12 months.",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If yes, can you please indicate the last year you worked for Tencent and/or an affiliate company.",
+"options": [
+"n/a",
+"2026",
+"2025",
+"2024",
+"2023",
+"2022",
+"2021",
+"2020",
+"2019",
+"2018",
+"2017",
+"2016"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If yes, can you please indicate the last month you worked for Tencent and/or an affiliate company.",
+"options": [
+"n/a",
+"January",
+"February",
+"March",
+"April",
+"May",
+"June",
+"July",
+"August",
+"September",
+"October",
+"November"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Riot Games participates in E-Verify and will submit your information to the government for confirmation of your work authorization only after a conditional offer of employment has been made, unless doing so is required by federal law or as a condition of Riot Games' receipt of federal funds. After a condition offer of employment has been made, you will be required to present a document with your photo ID in connection when completing the I-9 form. If the government’s system does not immediately verify your work authorization, you will be provided with instructions and an opportunity to contact the government and resolve any issues. Riot Games may rescind any offer of employment if Riot Games does not receive confirmation of your work authorization through the E-Verify system. By submitting an application, I acknowledge that I have read and understand the E-verify notice.",
+"options": [
+"Yes"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Tell us more about your passion for gaming",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Are you legally authorized to work in Singapore?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Do you now, or will you, require sponsorship to work in Singapore?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "At Riot Games, interviewers may use Metaview (an AI notetaker) to capture notes so they can focus fully on the conversation. Are you happy for Metaview to transcribe your interviews?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Where do you currently live?",
+"options": [
+"Arizona",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"Dublin, Ireland",
+"Florida",
+"Georgia",
+"Hawaii",
+"Ireland",
+"Kansas",
+"Maryland"
+],
+"type": "multi_value_single_select",
+"intent": "location"
+},
+{
+"label": "If you’ve selected \"Other - My location is not listed.” Please list the location by entering it below.",
+"options": [],
+"type": "input_text",
+"intent": "location"
+},
+{
+"label": "Do you plan to move out of the state/country in which you currently reside within the next 6-12 months?",
+"options": [
+"I have no plans to move at this time",
+"Australia",
+"California",
+"Canada",
+"Colorado",
+"Connecticut",
+"Florida",
+"Georgia",
+"Hawaii",
+"Illinois",
+"Ireland",
+"Kansas"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Will you now or in the future require visa sponsorship to obtain work authorization in the country where this job is located?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Have you previously been employed by or worked directly for Squarespace in any capacity? Please choose all that apply. Answering YES means you have worked at Squarespace before. This does not include owning a site.",
+"options": [
+"No - I have not worked at Squarespace before",
+"Yes - Full Time Employee at Squarespace",
+"Yes - Temporary Hire at Squarespace",
+"Yes - Intern at Squarespace",
+"Yes - Consultant or Vendor for Squarespace"
+],
+"type": "multi_value_multi_select",
+"intent": "prev_employed"
+},
+{
+"label": "If you answered ‘Yes - Consultant or Vendor for Squarespace', please elaborate below, provide the name of the employer (including if a sole proprietor/freelancer), dates of your engagement with Squarespace, and briefly describe the nature of your work with Squarespace. If you did not answer this way, please put ‘N/A’.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Are you subject to any contractual obligations or post-employment restrictions that may apply to or would limit your employment at Squarespace? (e.g., non-compete)?",
+"options": [
+"Yes",
+"No",
+"Not Sure"
+],
+"type": "multi_value_single_select",
+"intent": "noncompete"
+},
+{
+"label": "If Yes, or if you are not sure, please elaborate below. If you answered no, please input ‘N/A’.",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "School - Please select your most recently attended school from this list or select the option “My School is not listed” or “I did not attend college.” Please note that unless required, not having a degree will not impact your application.",
+"options": [
+"**My school is not listed",
+"**I did not attend college",
+"Aalborg University",
+"Aalto University",
+"Aarhus University",
+"Abertay University",
+"Aberystwyth University",
+"Abilene Christian University",
+"Abo Akademi University",
+"Abraham Baldwin Agricultural College",
+"Abu Dhabi University",
+"Academy of Art University"
+],
+"type": "multi_value_single_select",
+"intent": "school"
+},
+{
+"label": "Please select your most advanced degree from this list or select “I do not have a degree” or “Other.” Please note that unless required, not having a degree will not impact your application.",
+"options": [
+"**I do not have a degree",
+"**Other",
+"High School",
+"Associate's Degree",
+"Bachelor's Degree",
+"Master's Degree",
+"Master of Business Administration (M.B.A.)",
+"Juris Doctor (J.D.)",
+"Doctor of Medicine (M.D.)",
+"Doctor of Philosophy (Ph.D.)",
+"Engineer's Degree"
+],
+"type": "multi_value_single_select",
+"intent": "degree"
+},
+{
+"label": "What is the name of your current or most recent employer?",
+"options": [],
+"type": "input_text",
+"intent": "current_company"
+},
+{
+"label": "Are you currently still employed with this company?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "employed_now"
+},
+{
+"label": "Candidate Privacy Statement (https://www.squarespace.com/s/Candidate-Privacy.pdf)",
+"options": [
+"I acknowledge the above statement."
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Do you live in Ireland?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "Are you authorized to work in Ireland?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Do you have at least 5 years of experience as a software engineer?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "What is your most proficient programming language?",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Are you authorized to work in the country where this job is located?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Are you legally authorized to work in the country that you are located?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "If you are applying to a role in the US, will you now or in the future require sponsorship for employment visa status (E.G. H-1B visa status)?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "If you would like to provide more work authorization context please specify below.",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "What are your pronouns? (e.g. she/her, he/him, they/them, ze/zir/hir, etc.)",
+"options": [],
+"type": "input_text",
+"intent": "pronouns"
+},
+{
+"label": "Will you need an accommodation for your interview?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "To ensure alignment with this particular team, we are seeking candidates based in the US Or Canada. Are you based in the US or Canada?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "Which best describes your current or most recent level?",
+"options": [
+"Senior Staff",
+"Staff",
+"Senior",
+"Below Senior"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Have you owned experiments from hypothesis through the final product decision?",
+"options": [
+"Yes, I designed them and owned the readout and decision",
+"I analyzed experiments others designed and/or worked closely with a technical PM",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Which best describes how you work with SQL and Python?",
+"options": [
+"I use both independently on large behavioral datasets",
+"I'm strong in one and still building the other",
+"Neither is part of my regular work"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Have you analyzed activation, conversion, or retention for a SaaS product?",
+"options": [
+"Yes, as my primary focus",
+"Yes, alongside sales-led work",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "How are you using AI in your craft? What's working (and not working) for you?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "What's exciting to you about joining our team?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "This role is based out of Boston, MA and requires a weekly in-office hybrid component (4 days on site). Are you either based in the Boston area or are you willing to relocate to the Boston area?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Do you currently have legal work authorization in the country where this position is based?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Would you, now or in the future, require immigration sponsorship* for work authorization?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Pronoun",
+"options": [
+"He/Him/His",
+"She/Her/Hers",
+"They/Them/Theirs",
+"He/They",
+"She/They",
+"He/She/They",
+"Other",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "pronouns"
+},
+{
+"label": "Sexual Orientation",
+"options": [
+"Straight",
+"Gay",
+"Lesbian",
+"Bi-Sexual",
+"I identify as an orientation not listed",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "orientation"
+},
+{
+"label": "Would you be willing to relocate if the role requires it?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "We operate a hybrid working culture here at Klaviyo in APAC whereby people spend their time working from the office and remotely. For this role, the expectation is to be in our Sydney office for 3 days a week. Is this set up something you are comfortable with?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "Would you, now or in the future, require immigration sponsorship for work authorization?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "This role is based out of Boston, MA and requires a weekly in-office hybrid component (3 days on site). Are you either based in the Boston area or are you willing to relocate to the Boston area?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "This role is based in Boston, MA. Would you be willing to relocate to Boston, MA for this position?",
+"options": [
+"Yes",
+"No",
+"N/A, my current location is already Boston"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "This role is based in our Boston, MA office. Will you come into the Boston office five (5) times per week for this role?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "Are you willing to relocate?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Have you previously worked for Fin (formerly Intercom) or Salesforce?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Current or most recent company?",
+"options": [],
+"type": "input_text",
+"intent": "current_company"
+},
+{
+"label": "We work under a hybrid in-office model. Are you willing to work from our office location 3 days per week?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "Do you have 7+ years experience working as a full stack software engineer?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Point of Data Transfer",
+"options": [
+"Acknowledge"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "Are you authorised to work in the country in which this role is located? (Fin sponsors immigration for some roles so we encourage you to still apply if you require sponsorship.)",
+"options": [
+"I am authorised to work in the country which this role is located (citizen, permanent resident etc)",
+"My current work authorisation requires sponsorship or renewal now or in the future.",
+"My authorisation to work in this country is unknown"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "US Export Control laws 2026: Are you a citizen, national or permanent resident of Iran, Cuba, North Korea or Syria?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "citizenship"
+},
+{
+"label": "US Export Control laws 2026: Do you hold an ADDITIONAL citizenship, nationality, or permanent residency of any other country that is NOT Iran, Cuba, Syria or North Korea?",
+"options": [
+"N/A",
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "citizenship"
+},
+{
+"label": "US Export Control laws 2026: In which country did you obtain citizenship, nationality, or permanent residency first?",
+"options": [
+"N/A",
+"Iran, Cuba, Syria or North Korea",
+"The additional country (NOT Iran, Cuba, Syria or North Korea"
+],
+"type": "multi_value_single_select",
+"intent": "citizenship"
+},
+{
+"label": "What excites you most about this opportunity?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Which Fin value resonates most with you and why? (Our values can be found on our Careers Page)",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Are you legally authorized to work in the UK?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Have you previously been employed by Ripple?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Are you legally authorized to work in the U.S.?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Will you now or in the future require employment visa sponsorship from Ripple?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Do you now, or will you in the future, require sponsorship to work in the United States? (e.g. F-1, OPT-EAD, H-1B, etc.)",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "If yes you will require sponsorship: Are you willing to answer questions to help the company evaluate potential sponsorship of a work visa?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Please note that some positions may not be authorized or eligible for sponsorship by the company. Failure to disclose sponsorship requirements may result in disqualification from the application process or withdrawal of any offer of employment. Please select \"Acknowledge\" below to signify that you have read and understand this notice.",
+"options": [
+"Acknowledge"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Are you willing to relocate to the preferred primary location of the position?",
+"options": [
+"Yes",
+"No",
+"Currently living in preferred primary location"
+],
+"type": "multi_value_single_select",
+"intent": "relocate"
+},
+{
+"label": "Our office has a 3 day in office expectation. Are you able to meet this requirement?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "Have you ever worked for Flatiron Health before?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Do you now or have you ever worked for Roche or a Roche subsidiary?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Does your current employer have any restrictions on your ability to work as a part time or full time employee at Flatiron Health?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Do you currently work for an oncology data provider, EMR company, BioPharma company, or contract research organization?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "NOTE TO CALIFORNIA RESIDENTS:",
+"options": [
+"Acknowledge"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "By submitting your application, you acknowledge and agree that you have read, understand, and agree to the terms of our Candidate Privacy Notice, which can be found below. Please select \"Acknowledge\" below to signify that you have read and understand this notice.",
+"options": [
+"Acknowledge"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Do you currently work for an oncology data provider, EMR company, BioPharma company, contract research organization (CRO), or OncoEMR customer?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Which of the following best describes your highest level of completed education?",
+"options": [
+"Bachelor's degree",
+"Master's degree",
+"Doctoral degree",
+"Coding bootcamp",
+"No degree"
+],
+"type": "multi_value_single_select",
+"intent": "degree"
+},
+{
+"label": "Please provide the year in which your most recent university degree (referenced in the previous question) was conferred.",
+"options": [
+"2027",
+"2026",
+"2025",
+"2024",
+"2023",
+"2022",
+"2021",
+"2020 or earlier",
+"I do not hold a university-level degree"
+],
+"type": "multi_value_single_select",
+"intent": "grad_date"
+},
+{
+"label": "Current country of residence",
+"options": [
+"Afghanistan",
+"Albania",
+"Algeria",
+"Andorra",
+"Angola",
+"Antigua and Barbuda",
+"Argentina",
+"Armenia",
+"Australia",
+"Austria",
+"Azerbaijan",
+"Bahrain"
+],
+"type": "multi_value_single_select",
+"intent": "country"
+},
+{
+"label": "State",
+"options": [
+"N/A",
+"Alabama",
+"Alaska",
+"American Samoa",
+"Arizona",
+"Arkansas",
+"California",
+"Colorado",
+"Connecticut",
+"Delaware",
+"Florida",
+"Georgia"
+],
+"type": "multi_value_single_select",
+"intent": "state"
+},
+{
+"label": "LinkedIn URL or personal website",
+"options": [],
+"type": "input_text",
+"intent": "linkedin"
+},
+{
+"label": "Have you ever been employed by New Relic?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Are you currently working at New Relic?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Are you now authorized to work for New Relic in the country where this position is located?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Do you now or will you in the future require sponsorship for or assistance with an employment visa, authorization, or permit to work for or continue to work for New Relic in this role (e.g. U.S. F-1, H-1B, TN, E-3, or other non-immigrant visa category)?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "I agree to the processing of my personal data in accordance with New Relic's Applicant Privacy Policy.",
+"options": [
+"Yes"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Do you now or will you in the future require sponsorship for or assistance with an employment visa (e.g. F-1, H-1B, TN, E-3, or other non-immigrant visa category) for this role?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Are you currently located in one of the following states? CA, OR, WA, NV, AZ, UT, CO, TX",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "If you selected Other please tell us how you learned about this job.",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Do you have the legal right to work in the country where you are applying to work?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Do you, now or in the future, require a work permit, visa, or additional right to work support for the country where you are applying to work?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "If yes, please advise what support is needed:",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "In what city and state is your primary residence? (e.g. San Jose, CA)",
+"options": [],
+"type": "input_text",
+"intent": "location"
+},
+{
+"label": "Do you currently work for, or have you previously worked for Zscaler?",
+"options": [
+"Yes, I currently work for Zscaler",
+"Yes, I have previously worked for Zscaler",
+"No, I have never worked for Zscaler"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Zscaler Confidential Information",
+"options": [
+"I Agree"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "Zscaler Privacy Policy",
+"options": [
+"I Agree"
+],
+"type": "multi_value_multi_select",
+"intent": "consent"
+},
+{
+"label": "Have you been involved in procurement or contract award activities involving Zscaler as a government employee or official?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Home Address",
+"options": [],
+"type": "input_text",
+"intent": "address"
+},
+{
+"label": "Sex",
+"options": [
+"Male",
+"Female",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "gender"
+},
+{
+"label": "Have you ever worked for a Sony company previously?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Will you now, or in the future, require sponsorship to work in the United States?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Will you need relocation assistance to work at this role's specified location?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Are you currently located in the United States?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "located_in"
+},
+{
+"label": "Are you related to, or in a close personal relationship with, anyone who currently works for SIE or any SIE-affiliated studios? (This includes spouses, domestic partners, and significant others.)",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "If yes, please state their name, the department or studio they work for, and their job title (if you know it).",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "By selecting \"Yes\", I am certifying that, to the best of my knowledge, the information I have provided in this employment application is true and correct.",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "Portfolio Website",
+"options": [],
+"type": "input_text",
+"intent": "website"
+},
+{
+"label": "Have you coordinated a paid media campaign as part of a project management, program coordination, or marketing or media operations role?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Have you built and maintained project schedules in Wrike or a comparable project management tool?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Have you tracked budget approvals or financial documentation, such as purchase orders, authorization forms, or invoices, against a project deadline?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Are you Hispanic/Latinx?",
+"options": [
+"Yes",
+"No",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "hispanic"
+},
+{
+"label": "Please identify your race/ethnicity",
+"options": [
+"American Indian or Alaskan Native",
+"Asian",
+"Black or African American",
+"Native Hawaiian or Other Pacific Islander",
+"Two or More Races",
+"White",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "race"
+},
+{
+"label": "Are you a protected veteran?",
+"options": [
+"I identify as one or more of the above categories of “protected veteran”",
+"I do not fall into one of the above categories of “protected veteran”",
+"I previously served in the military (US), but none of the above apply to me.",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "veteran"
+},
+{
+"label": "Do you have a disability?",
+"options": [
+"Yes, I have a disability, or have a history/record of having a disability",
+"No, I don’t have a disability, or a history/record of having a disability ",
+"I don't wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "disability"
+},
+{
+"label": "What is your current notice period?",
+"options": [
+"1 month",
+"2 months",
+"3 months",
+"Available immediately"
+],
+"type": "multi_value_single_select",
+"intent": "start_date"
+},
+{
+"label": "If Employee Referral, please provide the name of the employee who referred you.",
+"options": [],
+"type": "input_text",
+"intent": "referral"
+},
+{
+"label": "Do you hold the right to work in the UK?",
+"options": [
+"I have a current valid British/Irish passport",
+"I am British/Irish but don’t have a current valid passport",
+"I have an unlimited right to work in the UK (Indefinite Leave to Remain or Settled Status)",
+"I have a visa which permits me to work in the UK (unsponsored visa)",
+"I have a UK work visa but will require sponsorship to take up this role",
+"I am outside the UK and require sponsorship to work in the UK",
+"Other"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "If Other, please provide additional information regarding your right to work in the UK.",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Please tick this box to confirm that you explicitly consent to providing the diversity data below, including the below sensitive information on your racial or ethnic origin, your sexual orientation and your gender identity, and to SIEE using this data as",
+"options": [
+"Consent ",
+"Do not consent "
+],
+"type": "multi_value_single_select",
+"intent": "consent"
+},
+{
+"label": "How would you describe your nationality and/or ethnicity?",
+"options": [
+"Asian or Asian British - Indian",
+"Asian or Asian British - Chinese ",
+"Asian or Asian British - Bangladeshi ",
+"Asian or Asian British - Any other Asian background ",
+"Asian or Asian British - Pakistani ",
+"Asian or Asian British - Japanese",
+"White - English, Welsh, Scottish, Northern Irish or British ",
+"White - Irish",
+"White - Gypsy or Irish Traveller ",
+"White - Any other White background ",
+"Mixed or Multiple ethnic groups - White and Black Caribbean ",
+"Mixed or Multiple ethnic groups - White and Black African "
+],
+"type": "multi_value_single_select",
+"intent": "race"
+},
+{
+"label": "How would you describe your sexual orientation?",
+"options": [
+"Heterosexual/ straight",
+"Gay",
+"Bisexual",
+"Lesbian ",
+"Prefer to self-describe",
+"Prefer not to say"
+],
+"type": "multi_value_single_select",
+"intent": "orientation"
+},
+{
+"label": "Have you worked on security architecture for cloud platforms and CI/CD pipelines?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Have you worked on AI or platform security architecture?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "What is your current salary?",
+"options": [],
+"type": "input_text",
+"intent": "current_salary"
+},
+{
+"label": "Do you wish to be considered for other roles?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Do you hold the right to work in Germany?",
+"options": [
+"I have a current valid German/EU Member State passport",
+"I am German/citizen of an EU Member State but don’t have a current valid passport",
+"I have an unlimited right to work in Germany (Erlaubnis zum Daueraufenthalt-EU or Niederlassungserlaubnis)",
+"I have a visa/residence permit which permits me to work in Germany without being limited to a certain employer/position",
+"I have a visa/residence permit for Germany which needs to be amended to take up this role",
+"I am outside Germany and require support to obtain a visa to work in Germany",
+"Other"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "If Other, please provide additional information regarding your right to work in the Germany",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Briefly describe your People Management Experience? How many direct reports did you have?",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Current Mailing Address",
+"options": [],
+"type": "input_text",
+"intent": "address"
+},
+{
+"label": "Are you legally allowed to work in the United States?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Will you now or in the future require sponsorship to be legally authorized to work in the United States?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "Are you currently a ProPublica employee?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Why Do You Want To Be An Assistant Managing Editor, National At ProPublica?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "What do we need to know about you and your hopes for this position that can’t be contained in projects and resumes?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "EXPERIENCE:",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Upload option",
+"options": [],
+"type": "input_file",
+"intent": "other"
+},
+{
+"label": "Project 1 Backstory:",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Project 2",
+"options": [],
+"type": "input_text",
+"intent": "other"
+},
+{
+"label": "Project 2 Backstory:",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Which of the following best describes your racial or ethnic heritage? Select as many as apply.",
+"options": [
+"Black or African American",
+"East Asian or Asian American",
+"Hawaiian/Pacific Islander",
+"Latino or Hispanic",
+"Middle Eastern or Arab American",
+"Native American or Alaskan Native",
+"Non-Hispanic White",
+"South Asian or Indian American",
+"I don't wish to answer",
+"Other"
+],
+"type": "multi_value_multi_select",
+"intent": "race"
+},
+{
+"label": "Which gender identity best describes you?",
+"options": [
+"Agender",
+"Genderqueer or genderfluid",
+"Nonbinary",
+"Man",
+"Woman",
+"My gender identity is not mentioned above. I self identify as:",
+"I do not wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "gender"
+},
+{
+"label": "Are you a military veteran?",
+"options": [
+"Yes",
+"No",
+"I do not wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "veteran"
+},
+{
+"label": "If you’re a member of a community we haven’t mentioned that is underrepresented in journalism, let us know which below. For example: being a first-generation American/immigrant, being involved in a faith community, living with a disability, etc.",
+"options": [
+"I am a member of the following group(s) that are underrepresented in journalism:",
+"I do not wish to answer"
+],
+"type": "multi_value_single_select",
+"intent": "other"
+},
+{
+"label": "Are you a current ProPublica employee?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "prev_employed"
+},
+{
+"label": "Why Do You Want To Be A Senior Editor, LRN At ProPublica?",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Project 3 Backstory:",
+"options": [],
+"type": "textarea",
+"intent": "other"
+},
+{
+"label": "Website/Links to Samples or Portfolio",
+"options": [],
+"type": "input_text",
+"intent": "website"
+},
+{
+"label": "Pronouns (She/Her; He/His; They/Them; etc...)",
+"options": [],
+"type": "input_text",
+"intent": "pronouns"
+},
+{
+"label": "What is your desired salary for this position?",
+"options": [],
+"type": "input_text",
+"intent": "salary"
+},
+{
+"label": "Are you legally authorized to work for any employer in the United States without any restrictions?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "work_auth"
+},
+{
+"label": "Will you now or in the future require sponsorship to maintain that work authorization (e.g., H-1B status)? Note: Responding “Yes” to this question will not preclude you from consideration for employment.",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "sponsorship"
+},
+{
+"label": "This is a hybrid role. Are you able to commute and work within the [XXX] office (located at XXX) on Tuesdays and Wednesdays?",
+"options": [
+"Yes",
+"No"
+],
+"type": "multi_value_single_select",
+"intent": "onsite"
+},
+{
+"label": "Preferred pronoun (She/Her; He/His; They/Their; etc...)",
+"options": [],
+"type": "input_text",
+"intent": "pronouns"
+}
+]

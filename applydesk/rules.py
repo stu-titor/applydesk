@@ -1,0 +1,63 @@
+"""Pattern rules: a second opinion next to the trained classifier.
+Automatic answers need both to agree (see classifier.py)."""
+import re
+R = [
+ ("consent", r"\bi (agree|acknowledge|certify|understand|consent|confirm|have read)|privacy (notice|policy)|arbitrat|attest|do you (consent|acknowledge)|by (selecting|agreeing|checking|submitting)|opt.?in|acknowledge|consent to|email me about future|whatsapp|text messages|point of data transfer|ai policy|please confirm receipt|brighthire"),
+ ("citizenship", r"^(?!.*(sponsor|visa|ethnic|authori[sz]ed to work|work authori[sz]ation|renounce)).*(\bcitizen|nationality|permanent residen(t|cy)\b|green card|u\.?s\.? person\b|export control)"),
+ ("conviction", r"convicted|felony|criminal (record|history|conviction)"),
+ ("clearance", r"security clearance|\bclearance"),
+ ("noncompete", r"non-?compet|non-?solicit|post-employment (restrict|obligat)|restrictive (agreement|covenant)|agreements? with.*(former|past|previous).*(employer).*(restrict|limit)"),
+ ("driver_license", r"driver'?s?'? licen[sc]e|driving licen[sc]e"),
+ ("contact_employer", r"contact your (current|present) employer"),
+ ("employed_now", r"^are you (currently |presently )?(still )?(employed|working)( now)?\W*$|currently still employed"),
+ ("current_salary", r"^(?!.*(expected|desired)).*(current|present) (overall |total |base |annual )?(salary|ctc|compensation|pay)\b"),
+ ("employment_type", r"(employment|job) types?\b|type of employment"),
+ ("time_zone", r"time ?zone"),
+ ("pronunciation", r"pronounce|pronunciation"),
+ ("twitter", r"^(twitter|x)\b.*(url|profile|handle|link)?$"),
+ ("sponsorship", r"\bsponsor|visa (status|support|transfer)|immigration (support|assist)"),
+ ("work_auth", r"authori[sz]ed to work|eligible to (legally )?work|work authori[sz]ation|(entitled|right|eligible|authorized|able) to (legally )?work (legally )?in|legally.*work|permission to work"),
+ ("over_18", r"\b(18|eighteen)\b.*(age|old|older)|over 18"),
+ ("transgender", r"transgender|trans\b"),
+ ("orientation", r"sexual orientation|lgbt|sexuality"),
+ ("pronouns", r"pronoun"),
+ ("hispanic", r"^(are you )?hispanic"),
+ ("gender", r"\bgender\b|your sex\b|^sex$"),
+ ("race", r"\brace\b|ethnic|racial|person of colou?r"),
+ ("veteran", r"veteran|military|armed forces"),
+ ("disability", r"disabilit"),
+ ("prev_employed", r"(ever|previously|currently|before|in the past).*(worked|employed|work) (for|at|by)|(worked|employed) (for|at|by).*(before|past|previously)|former.*employee|been employed by|previously worked"),
+ ("prev_applied", r"(interviewed|applied).*(before|previously|past)|(ever|previously).*(interviewed|applied)"),
+ ("referral", r"referr(ed|al)|who referred"),
+ ("hear_about", r"(hear|learn|find out|heard) about|how did you find"),
+ ("salary", r"salary|compensation (expect|requirement)|expected (pay|compensation)|desired (pay|comp)|pay expectation"),
+ ("start_date", r"earliest.*start|start date|when (can|could|are|would) you.*(start|begin|available)|notice period|available to (start|begin)"),
+ ("onsite", r"(in|from|to)[ -](the |our |one of our )?(office|person)|on-?site|hybrid|days (a|per) week|willing to work from"),
+ ("relocat", r"relocat"),
+ ("travel", r"\btravel"),
+ ("located_in", r"(currently|do you) (located|based|live|reside)|are you (currently )?(located|based|living)|do you (currently )?(live|reside)|commut"),
+ ("language", r"fluent|proficien.*(english|japanese|german|french|spanish)|(english|japanese|german|french|spanish|language).*(proficien|level)|languages? (do you|spoken)"),
+ ("years_experience", r"how many years|years of .*experience.* do you have|total years|^years of"),
+ ("linkedin", r"linked ?in"), ("github", r"github"),
+ ("website", r"website|portfolio|personal (site|url)|other links?"),
+ ("cover_letter", r"cover letter"), ("resume", r"resume|\bcv\b"),
+ ("preferred_name", r"preferred.*name|nickname|name you go by"),
+ ("first_name", r"first name|given name"), ("last_name", r"last name|surname|family name"),
+ ("full_name", r"full name|legal name|^name$"),
+ ("email", r"e-?mail"), ("phone", r"\bphone|mobile number|telephone"),
+ ("zip", r"\bzip|postal code|postcode"),
+ ("country", r"^country|which country|what country|country of residence|country (where )?you (currently |are )"),
+ ("state", r"which.*(state|province)|what.*state|^state"), ("city", r"^city|what city"),
+ ("address", r"address"), ("location", r"location|where are you|where do you"),
+ ("current_company", r"(current|recent|previous).*(company|employer)"),
+ ("current_title", r"(current|recent|previous).*(title|role)"),
+ ("gpa", r"\bgpa\b|grade point"), ("grad_date", r"graduat(e|ion).*(date|year|month|when)|when.*graduat|expected graduation"),
+ ("degree", r"degree|level of education"), ("major", r"\bmajor\b|field of study|discipline"),
+ ("school", r"school|university|college"),
+]
+R = [(("relocate" if k == "relocat" else k), re.compile(p, re.I)) for k, p in R]
+def rule_intent(label: str, opts=()) -> str:
+    for k, p in R:
+        if p.search(label): return k
+    if len(opts) == 1: return "consent"
+    return "other"
